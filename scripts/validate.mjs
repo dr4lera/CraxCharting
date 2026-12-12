@@ -11,6 +11,6 @@ export function validateFeed(feed,catalog){
   if(s.priceStatus==='hidden_offer'&&s.exactPrice)throw Error('Hidden offers cannot have a verified exact price');
   if(!Number.isFinite(Date.parse(s.soldAt))||Date.parse(s.soldAt)>Date.now())throw Error('Invalid sold date');
   if(s.shipping!==null&&(!Number.isFinite(s.shipping)||s.shipping<0))throw Error('Shipping must be a nonnegative number or null');
-  const url=new URL(s.url);if(url.protocol!=='https:'||!['ebay.com','www.ebay.com'].includes(url.hostname)||!url.pathname.startsWith('/itm/'))throw Error('Expected an HTTPS eBay item URL');
+  const url=new URL(s.url);if(url.protocol!=='https:'||!['ebay.com','www.ebay.com'].includes(url.hostname)||!(url.pathname.startsWith('/itm/')||(url.pathname==='/sh/research'&&s.evidenceType==='eBay Product Research')))throw Error('Expected an HTTPS eBay item URL');
  }
 }
