@@ -22,11 +22,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm test
-      - run: |
-          mkdir -p _site/data
-          cp index.html style.css app.js market.js config.js _site/
-          cp data/*.json _site/data/
-          cp -R assets _site/
+      - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

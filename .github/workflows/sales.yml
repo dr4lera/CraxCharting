@@ -31,11 +31,7 @@ jobs:
             git commit -m 'Refresh verified sold history'
             git push
           fi
-      - run: |
-          mkdir -p _site/data
-          cp index.html style.css app.js market.js config.js _site/
-          cp data/*.json _site/data/
-          cp -R assets _site/
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
