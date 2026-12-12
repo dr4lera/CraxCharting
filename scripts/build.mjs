@@ -1,18 +1,21 @@
 import {readFile,writeFile,mkdir,rm,cp} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 export async function buildSite(output=resolve('_site')) {
  const root=fileURLToPath(new URL('../',import.meta.url));
+ const hash=createHash('sha256');for(const file of ['index.html','style.css','app.js','config.js','collection.js','listings.js','market.js','data/catalog.json','data/sales.json','data/listings.json'])hash.update(await readFile(resolve(root,file)));const version=hash.digest('hex').slice(0,12);
  await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
  const seen=new Set();
  async function moduleFile(name){
   if(seen.has(name))return;seen.add(name);
   const source=await readFile(resolve(root,name),'utf8');
-  await mkdir(dirname(resolve(output,name)),{recursive:true});await writeFile(resolve(output,name),source);
+  await mkdir(dirname(resolve(output,name)),{recursive:true});await writeFile(resolve(output,name),source.replace(/(\bfrom\s*|\bimport\s*)(['"])(\.\/[^'"]+\.js)\2/g,(_,prefix,quote,path)=>prefix+quote+path+'?v='+version+quote).replace(/fetch\((['"])(data\/[^'"]+\.json)\1\)/g,(_,quote,path)=>'fetch('+quote+path+'?v='+version+quote+')'));
   for(const m of source.matchAll(/\b(?:from\s*|import\s*)['"](\.\/[^'"]+)['"]/g))await moduleFile(m[1].slice(2));
  }
  await moduleFile('app.js');await moduleFile('config.js');
  for(const file of ['index.html','style.css','assets','data'])await cp(resolve(root,file),resolve(output,file),{recursive:true});
+ const html=await readFile(resolve(output,'index.html'),'utf8');await writeFile(resolve(output,'index.html'),html.replace(/(src|href)="(app.js|config.js|style.css)"/g,(_,attr,file)=>attr+'="'+file+'?v='+version+'"'));
  return [...seen];
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))console.log('Built browser files:',(await buildSite()).join(', '));
