@@ -45,7 +45,10 @@ def base_match(t):
 reject=re.compile(r'taxidermy|new balance|bisque|crab |matchcover|megowen|bazooka|egg opener|keds |rocawear|fuwawa|suriname|kellogg|addams|hot wheels|bird mount|snack|biscuit|cracker|puffs|greyson|piccolo|clarinet|flute|basket|bread box|arakni|flesh|curls|masala|namkeen|polo',re.I)
 def match_preliminary(t):
  low=t.lower()
- if 'silver' in low and ('secret' in low or '1/144' in low) and not ('raider' in low):return 'sns2-silver'
+ if 'spyda' in low and 'trax' not in low:
+  if any(z in low for z in ['chase','secret','/150']):return 'black-spyda-crax-chase'
+  if 'noir' in low or 'black' in low:return 'spyda-noir'
+ if 'silver' in low and not any(z in low for z in ['spyda','spidey','noir','trax','raider']) and ('1/144' in low or ('sit' in low and 'smile' in low)):return 'sns2-silver'
  if reject.search(t):return None
  if ('blind box' in low or 'mystery crax' in low or 'og black crax' in low or 'og inverted' in low or 'le100 black' in low or 'red hoodie' in low) and not ('sit' in low or 'smile' in low):
   if any(w in low for w in ['bundle','full set','all 6']):return 'blindbox1-full-set'
