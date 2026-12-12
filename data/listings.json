@@ -906,7 +906,7 @@
     },
     {
       "id": "ebay:820047979775",
-      "toyId": "symbioticrax",
+      "toyId": "black-spyda-crax-chase",
       "title": "SPYDA Crax Venom Edition Secret Rare",
       "price": 700.0,
       "shipping": 0,
@@ -916,7 +916,8 @@
       "buyNow": true,
       "autographed": false,
       "matchStatus": "matched_by_title",
-      "conditionLabel": "Brand New"
+      "conditionLabel": "Brand New",
+      "reviewNote": "Source photo shows silver/black webbed Spyda chase, not SymbiotiCRAX; corrected after visual review."
     },
     {
       "id": "ebay:117341296855",
