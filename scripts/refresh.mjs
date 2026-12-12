@@ -1,0 +1,15 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {validateFeed} from './validate.mjs';
+const root=new URL('../',import.meta.url),catalog=JSON.parse(await readFile(new URL('data/catalog.json',root),'utf8'));
+const feedUrl=process.env.SOLD_FEED_URL;
+if(!feedUrl)throw Error('Set SOLD_FEED_URL to a trusted normalized sold-data feed. No data was changed.');
+const url=new URL(feedUrl);if(url.protocol!=='https:')throw Error('SOLD_FEED_URL must use HTTPS');
+const response=await fetch(url,{signal:AbortSignal.timeout(60000),redirect:'error'});if(!response.ok)throw Error('Sold feed request failed');
+const incoming=await response.json();validateFeed(incoming,catalog.items);
+const previous=JSON.parse(await readFile(new URL('data/sales.json',root),'utf8'));
+const combined=new Map(previous.sales.map(s=>[s.id,s]));for(const sale of incoming.sales)combined.set(sale.id,sale);
+const result={updatedAt:new Date().toISOString(),status:'Verified sold-data feed connected',sales:[...combined.values()].sort((a,b)=>Date.parse(a.soldAt)-Date.parse(b.soldAt))};
+validateFeed(result,catalog.items);
+const target=new URL('data/sales.json',root);await writeFile(fileURLToPath(target),JSON.stringify(result,null,2)+'\n');
+console.log(`Saved ${result.sales.length} deduplicated sales. Existing history retained.`);
