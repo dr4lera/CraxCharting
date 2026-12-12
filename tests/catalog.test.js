@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFile,access} from 'node:fs/promises';
+const root=new URL('../',import.meta.url),catalog=JSON.parse(await readFile(new URL('data/catalog.json',root),'utf8'));
+test('each toy has a stable unique ID, evidence, and explicit format',async()=>{const ids=new Set();for(const toy of catalog.items){assert.ok(toy.id&&!ids.has(toy.id));ids.add(toy.id);assert.ok(['figure','blind-box','bundle'].includes(toy.format));assert.equal(new URL(toy.source).protocol,'https:');if(toy.image.startsWith('assets/')){await access(new URL(toy.image,root));assert.ok(toy.photoSource);}}});
+test('Sit n Smile editions keep independent colorway identities',()=>{for(const series of ['Sit n Smile Vol 1','Sit n Smile Vol 2']){const figures=catalog.items.filter(c=>c.series===series&&c.format==='figure');assert.equal(figures.length,7);assert.equal(new Set(figures.map(c=>c.id)).size,7);}});
