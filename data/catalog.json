@@ -49,7 +49,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-colombia",
@@ -66,7 +68,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-candy",
@@ -83,7 +87,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-cane",
@@ -100,7 +106,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-fett",
@@ -117,7 +125,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-inverted",
@@ -134,7 +144,9 @@
       "photoType": "Official product render (cropped)",
       "msrp": 50,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns2-silver",
@@ -156,7 +168,9 @@
         "low": 700,
         "high": 900,
         "source": "User report, 2026-12-12; not a verified sold-price estimate"
-      }
+      },
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spidey-crax",
@@ -174,7 +188,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "symbioticrax",
@@ -192,7 +210,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spooky-crax-face",
@@ -210,7 +232,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "og-trax",
@@ -228,7 +254,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "world-cup-crax",
@@ -246,7 +276,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "black-suit-spyda-crax",
@@ -286,7 +320,11 @@
       "photoType": "Archived store product photo",
       "msrp": 250,
       "msrpSource": "User-provided on 2026-12-12",
-      "msrpBasis": "Reported release MSRP"
+      "msrpBasis": "Reported release MSRP",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spyda-noir",
@@ -307,7 +345,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "vice-city-crax",
@@ -325,7 +367,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "killer-crax",
@@ -346,7 +392,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "killer-crax-chase",
@@ -367,7 +417,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "domino-crax-dcon-2026",
@@ -423,7 +477,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-domino",
@@ -443,7 +499,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-vice",
@@ -463,7 +521,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-dodger",
@@ -483,7 +543,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-og",
@@ -503,7 +565,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-stack",
@@ -523,7 +587,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Listing photo; not an official stock image.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "sns1-void",
@@ -543,7 +609,9 @@
       "photoType": "Seller listing photograph",
       "photoNote": "Visually reviewed listing photograph; not official stock art.",
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
-      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging."
+      "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "og-crax-first",
@@ -561,7 +629,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spidey-crax-second",
@@ -579,7 +651,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Edition-specific source explicitly identifies Second Edition 500 pieces; not a reused first-edition reference."
+      "photoNote": "Edition-specific source explicitly identifies Second Edition 500 pieces; not a reused first-edition reference.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "Second",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "supercrax-regular",
@@ -597,7 +673,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "supercrax-chase",
@@ -615,7 +695,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "fantasticrax-regular",
@@ -633,7 +717,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Packaging artwork",
-      "photoNote": "Blue regular figure illustrated on its original product box; decorative locker art is derived from this packaging reference."
+      "photoNote": "Blue regular figure illustrated on its original product box; decorative locker art is derived from this packaging reference.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "fantasticrax-chase",
@@ -651,7 +739,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "plumber-crax-regular",
@@ -669,7 +761,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "plumber-crax-chase",
@@ -687,7 +783,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "plumber-trax-regular",
@@ -705,7 +805,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "plumber-trax-chase",
@@ -723,7 +827,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "world-cup-crax-gold",
@@ -741,7 +849,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "og-trax-chase",
@@ -759,7 +871,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spyda-trax-noir-chase",
@@ -777,7 +893,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "spooky-crax-bloody",
@@ -795,7 +915,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "vice-city-crax-chase",
@@ -813,7 +937,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "domino-crax-chase",
@@ -855,7 +983,11 @@
       "msrpSource": null,
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "vegas-crax-2025",
@@ -873,7 +1005,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "vegas-crax-2026",
@@ -894,7 +1030,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "vegas-crax-2026-chase",
@@ -914,7 +1054,11 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Explicit secret rare /50 source selected after comparing conflicting seller references."
+      "photoNote": "Explicit secret rare /50 source selected after comparing conflicting seller references.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "blindbox1-inverted",
@@ -932,7 +1076,11 @@
       "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "blindbox1-gold",
@@ -950,7 +1098,11 @@
       "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis."
+      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "jumbo-crax-og-1000%",
@@ -968,7 +1120,11 @@
       "msrpSource": null,
       "msrpBasis": "Reported release MSRP",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "blindbox1-pink",
@@ -985,9 +1141,12 @@
       "msrp": 200,
       "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
       "msrpBasis": "Reported release MSRP",
-      "reviewNote": "User-reported colorway; official name, edition and photo need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoType": "Seller listing photograph",
-      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis."
+      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "blindbox1-green",
@@ -1004,9 +1163,12 @@
       "msrp": 200,
       "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
       "msrpBasis": "Reported release MSRP",
-      "reviewNote": "User-reported colorway; official name, edition and photo need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoType": "Seller listing photograph",
-      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis."
+      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "blindbox1-black",
@@ -1023,9 +1185,12 @@
       "msrp": 200,
       "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
       "msrpBasis": "Reported release MSRP",
-      "reviewNote": "User-reported colorway; official name, edition and photo need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoType": "Seller listing photograph",
-      "photoNote": "Listing photo; not an official stock image."
+      "photoNote": "Listing photo; not an official stock image.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "crax-unidentified",
@@ -1067,7 +1232,9 @@
       "aliases": [],
       "photoSource": "https://www.ebay.com/itm/236952005342",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist."
     },
     {
       "id": "crax-flower-pillow",
@@ -1083,7 +1250,9 @@
       "aliases": [],
       "photoSource": "https://www.ebay.com/itm/407365930242",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist."
     },
     {
       "id": "blindbox1-red",
@@ -1098,10 +1267,13 @@
       "format": "figure",
       "aliases": [],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
-      "reviewNote": "Discovered in Product Research. Official release name and photograph need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoType": "Seller listing photograph",
       "photoSource": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax+red&dayRange=1095&tabName=SOLD",
-      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis."
+      "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "dcon-la-blue",
@@ -1118,10 +1290,13 @@
         "West Coast CRAX DCON 2026"
       ],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
-      "reviewNote": "Discovered in Product Research. Official release name and photograph need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoSource": "https://www.ebay.com/itm/800958973584",
       "photoType": "Seller listing photograph",
-      "photoNote": "Compared against regular and secret-chase source photos."
+      "photoNote": "Compared against regular and secret-chase source photos.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "dcon-la-sunset",
@@ -1138,10 +1313,13 @@
         "CRAX DCON \u00b7 LA Chase /50"
       ],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
-      "reviewNote": "Discovered in Product Research. Official release name and photograph need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoSource": "https://www.ebay.com/itm/800958982723",
       "photoType": "Seller listing photograph",
-      "photoNote": "Compared against regular and secret-chase source photos."
+      "photoNote": "Compared against regular and secret-chase source photos.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
     },
     {
       "id": "dcon-la-chase",
@@ -1172,10 +1350,11 @@
       "format": "blind-box",
       "aliases": [],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
-      "reviewNote": "Discovered in Product Research. Official release name and photograph need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoSource": "https://www.ebay.com/itm/147427500084",
       "photoType": "Seller listing photograph",
-      "photoNote": "Visually reviewed listing photograph; not official stock art."
+      "photoNote": "Visually reviewed listing photograph; not official stock art.",
+      "catalogStatus": "photo-matched"
     },
     {
       "id": "sns1-sealed-case",
@@ -1190,9 +1369,10 @@
       "format": "bundle",
       "aliases": [],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
-      "reviewNote": "Discovered in Product Research. Official release name and photograph need verification.",
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "photoSource": "https://www.ebay.com/itm/800958135038",
-      "photoType": "Seller listing photograph"
+      "photoType": "Seller listing photograph",
+      "catalogStatus": "photo-matched"
     },
     {
       "id": "blindbox1-full-set",
@@ -1238,7 +1418,33 @@
         "Spyda CRAX Chase",
         "Black Spyda Chase"
       ],
-      "reviewNote": "Chase identified by explicit /150 listing and source photo; conflicting seller photos remain under review."
+      "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
+      "catalogStatus": "photo-matched",
+      "edition": "First",
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+    },
+    {
+      "id": "sns1-full-seven-set",
+      "name": "Sit n Smile 1 \u00b7 Seven-figure Collector Set",
+      "series": "Sit n Smile Vol 1",
+      "variant": "All seven figures including Void",
+      "format": "bundle",
+      "msrp": null,
+      "retail": null,
+      "image": "",
+      "galleryIds": [
+        "sns1-parker",
+        "sns1-domino",
+        "sns1-vice",
+        "sns1-dodger",
+        "sns1-og",
+        "sns1-stack",
+        "sns1-void"
+      ],
+      "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=craxtoys&dayRange=1095",
+      "verified": false,
+      "catalogStatus": "photo-matched",
+      "reviewNote": "Aftermarket collector bundle; distinct from the six-box retail case. Title and sold date precede Volume 2."
     }
   ]
 }

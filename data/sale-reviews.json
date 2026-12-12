@@ -1,0 +1,602 @@
+{
+  "ebay-research:a172cf92b02bb6d0e4d3": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:2283901dd6a1e9966eb5": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:8774be05cffd16c7f7ae": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:4198c19d8d42eb220911": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=100&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:482430bcca27e2eba06b": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:a7eeef392622877c3d57": {
+    "previousToyId": "fantasticrax-regular",
+    "toyId": "fantasticrax-regular",
+    "decision": "needs_review",
+    "reason": "Generic Fantastic Four title does not establish blue regular versus white chase.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=100&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:b8866d021998b6b3c39e": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=100&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:49252756d04479e96ea2": {
+    "previousToyId": "spooky-crax-face",
+    "toyId": "spooky-crax-face",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:3411a83ecd32d4364e40": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Convention title/photo does not establish the specific release and variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:c0397612f003b51b0c21": {
+    "previousToyId": "spooky-crax-face",
+    "toyId": "spooky-crax-face",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:8e5415647b354440e57c": {
+    "previousToyId": "sns1-void",
+    "toyId": "sns1-void",
+    "decision": "matched_by_title",
+    "reason": "VOID is explicitly named; 1:36 pull chance describes rarity, not an unknown chase variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:30e77a8d6a856e80afa6": {
+    "previousToyId": "sns1-void",
+    "toyId": "sns1-void",
+    "decision": "matched_by_title",
+    "reason": "VOID is explicitly named; 1:36 pull chance describes rarity, not an unknown chase variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=100&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:1f9ed795143da0bf3bee": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:dad55643b8a6f83fa960": {
+    "previousToyId": "fantasticrax-regular",
+    "toyId": "fantasticrax-chase",
+    "decision": "matched_by_title",
+    "reason": "White Suit Secret Rare explicitly identifies Future Foundation chase.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:2249fd6b421d195d53d3": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Convention title/photo does not establish the specific release and variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:aa57773178a2871450f5": {
+    "previousToyId": "spooky-crax-face",
+    "toyId": "spooky-crax-face",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:3ad12566b385a2d259e5": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Convention title/photo does not establish the specific release and variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:d77930f8c4d53cd7b98e": {
+    "previousToyId": "lucky-gold-crax",
+    "toyId": "lucky-gold-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:9454b60ed64220b86b49": {
+    "previousToyId": "sns1-void",
+    "toyId": "sns1-void",
+    "decision": "matched_by_title",
+    "reason": "VOID is explicitly named; 1:36 pull chance describes rarity, not an unknown chase variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:84034f2b0b9dcb5e6457": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:eb6f62b7cebd410fd9cd": {
+    "previousToyId": "sns1-void",
+    "toyId": "sns1-void",
+    "decision": "matched_by_title",
+    "reason": "VOID is explicitly named; 1:36 pull chance describes rarity, not an unknown chase variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:c1f3112353640360022d": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:f2f262a01197992e0cd4": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=50&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:a23658498e56757dc111": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:d72fb7d5551ebeeb1bee": {
+    "previousToyId": "sns1-void",
+    "toyId": "sns1-void",
+    "decision": "matched_by_title",
+    "reason": "VOID is explicitly named; 1:36 pull chance describes rarity, not an unknown chase variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:271f6ede4e3ba85bb735": {
+    "previousToyId": "plumber-crax-chase",
+    "toyId": "plumber-crax-chase",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=50&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:b585679e85a55be13b09": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:bb4849a1734f5644ac81": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:d585ad9e8e6bd5c8bbee": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:0844a1747f16ce766f23": {
+    "previousToyId": "dcon-la-sunset",
+    "toyId": "dcon-la-sunset",
+    "decision": "matched_by_title",
+    "reason": "Explicit Los Angeles Design Con /50 identifies the LA chase; packaging remains unknown.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:0c7c86bc2bdb3891fa6e": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=450&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:1f6211080fdb3cdd7654": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:5e9fcb24868f346fb1c0": {
+    "previousToyId": "world-cup-crax-gold",
+    "toyId": "world-cup-crax-gold",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=450&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:d7702b77a47738045308": {
+    "previousToyId": "dcon-la-sunset",
+    "toyId": "dcon-la-sunset",
+    "decision": "matched_by_release_date",
+    "reason": "DCON /50 record sold July 11, before the November Las Vegas 2026 /50 release. Assigned to LA /50 using title and release chronology; packaging remains unknown.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:2335838cf4a36053abe4": {
+    "previousToyId": "sns1-dodger",
+    "toyId": "sns1-dodger",
+    "decision": "needs_review",
+    "reason": "Potential duplicate of an item-linked sale on the same date. Preserve history but count only the item-linked record.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:83f560611633b427e7b5": {
+    "previousToyId": "og-trax",
+    "toyId": "og-trax",
+    "decision": "needs_review",
+    "reason": "Potential duplicate of an item-linked sale on the same date. Preserve history but count only the item-linked record.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:6bf3c74088b00d2b62af": {
+    "previousToyId": "spidey-crax",
+    "toyId": "spidey-crax",
+    "decision": "needs_review",
+    "reason": "Potential duplicate of an item-linked sale on the same date. Preserve history but count only the item-linked record.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:3abce0acfc2906dffa62": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:903c2bb81f45b7bfdd0e": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Insufficient release/variant evidence in the available title and image; kept out of figure estimates.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:bcef109fcd657acba8da": {
+    "previousToyId": "spyda-noir",
+    "toyId": "spyda-noir",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=450&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:8f461c8c6c945da97c20": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:90d05b4edb6838c76d50": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Generic Spider-Man/Spidey title does not distinguish first edition, second edition or another format.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:178250164825:sold-2026-08-19": {
+    "previousToyId": "dcon-la-blue",
+    "toyId": "dcon-la-blue",
+    "decision": "needs_review",
+    "reason": "Accepted offer amount is hidden; retained in history without contributing a price.",
+    "source": "https://www.ebay.com/itm/178250164825",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:fe965e938a73393b7b81": {
+    "previousToyId": "world-cup-crax-gold",
+    "toyId": "world-cup-crax-gold",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=50&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:8d4983caad559b79b71e": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=50&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:fb475c631bb7e29c8d8f": {
+    "previousToyId": "spyda-trax-noir-chase",
+    "toyId": "spyda-trax-noir-chase",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=100&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:278384993066:sold-2026-09-17": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "blindbox1-green",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/278384993066",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:366689423090:sold-2026-09-27": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "sns1-vice",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/366689423090",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:397476530967:sold-2026-09-29": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/397476530967",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:178460033322:sold-2026-09-30": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/178460033322",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:168779745859:sold-2026-10-09": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/168779745859",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:117084355020:sold-2026-10-15": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/117084355020",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:318783071893:sold-2026-10-20": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/318783071893",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:147552062251:sold-2026-10-22": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "spyda-trax",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/147552062251",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:377608815503:sold-2026-10-30": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/377608815503",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:b5ed264a276960187a69": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Potential duplicate of an item-linked sale on the same date. Preserve history but count only the item-linked record.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=500&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:cd49dbfb06ca0682a52e": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Potential duplicate of an item-linked sale on the same date. Preserve history but count only the item-linked record.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=500&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:900052107226:sold-2026-11-06": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/900052107226",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:920089225524:sold-2026-11-06": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/920089225524",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:407329740979:sold-2026-11-10": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/407329740979",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:377644634334:sold-2026-11-14": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "vegas-crax-2026",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/377644634334",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:377646854259:sold-2026-11-14": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "vegas-crax-2026",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/377646854259",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:820358073024:sold-2026-11-17": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "vegas-crax-2026",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/820358073024",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:377651020662:sold-2026-11-20": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "vegas-crax-2026",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/377651020662",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:820378086824:sold-2026-11-20": {
+    "previousToyId": "vice-city-crax-chase",
+    "toyId": "vice-city-crax-chase",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/820378086824",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay-research:0a2eaab959951ed047e6": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Convention title/photo does not establish the specific release and variant.",
+    "source": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:800943834941:sold-2026-11-21": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "sns2-fett",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/800943834941",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:860098610500:sold-2026-11-21": {
+    "previousToyId": "killer-crax",
+    "toyId": "killer-crax",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/860098610500",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:366601078793:sold-2026-11-26": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/366601078793",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:407384003934:sold-2026-11-26": {
+    "previousToyId": "vice-city-crax-chase",
+    "toyId": "vice-city-crax-chase",
+    "decision": "needs_review",
+    "reason": "Listing sells a presale or an unspecified chance at a chase; final delivered variant cannot be established.",
+    "source": "https://www.ebay.com/itm/407384003934",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:366520133730:sold-2026-12-03": {
+    "previousToyId": "plumber-trax-regular",
+    "toyId": "plumber-trax-regular",
+    "decision": "matched_by_title",
+    "reason": "Named Plumber TRAX with no chase designation; matches the regular listing title used by the source.",
+    "source": "https://www.ebay.com/itm/366520133730",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:147716042055:sold-2026-12-06": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "og-crax-first",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph. Seller states no box and scratches; excluded from sealed/complete values.",
+    "source": "https://www.ebay.com/itm/147716042055",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:147716044645:sold-2026-12-06": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "crax-unidentified",
+    "decision": "needs_review",
+    "reason": "Convention title/photo does not establish the specific release and variant.",
+    "source": "https://www.ebay.com/itm/147716044645",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:407384064623:sold-2026-12-06": {
+    "previousToyId": "crax-unidentified",
+    "toyId": "sit-n-smile-vol-2-single-box",
+    "decision": "matched_by_photo",
+    "reason": "Source listing photo reviewed against the canonical figure photograph.",
+    "source": "https://www.ebay.com/itm/407384064623",
+    "reviewedAt": "2026-12-12"
+  },
+  "ebay:206602595741:sold-2026-12-11": {
+    "previousToyId": "crax-mixed-bundle",
+    "toyId": "crax-mixed-bundle",
+    "decision": "needs_review",
+    "reason": "Multiple figures or products sold together; retained as bundle history and excluded from individual-figure values.",
+    "source": "https://www.ebay.com/itm/206602595741",
+    "reviewedAt": "2026-12-12"
+  }
+}

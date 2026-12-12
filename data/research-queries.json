@@ -1,0 +1,14 @@
+{
+  "queries": [
+    "crax",
+    "craxtoys",
+    "supercrax",
+    "fantasticrax",
+    "spideycrax",
+    "symbioticrax",
+    "spookycrax"
+  ],
+  "dayRange": 1095,
+  "conditions": "All conditions",
+  "excludeUnrelatedProducts": true
+}

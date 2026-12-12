@@ -7,7 +7,7 @@ import {validateFeed} from './validate.mjs';
 const root=new URL('../',import.meta.url);
 const normalize=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
 const money=s=>{if(typeof s==='number')return s;const m=String(s).match(/\$([\d,]+\.\d{2})/);return m?Number(m[1].replaceAll(',','')):NaN;};
-export function mergeCapture(feed,catalog,archive,capture){
+export function mergeCapture(feed,catalog,archive,capture,reviewedTitles={}){
  if(capture?.evidenceType!=='eBay Product Research'||capture.currency!=='USD'||!Array.isArray(capture.rows)||!capture.completePagination)throw Error('Expected a complete, visible USD Product Research capture');
  const source=new URL(capture.source);if(source.protocol!=='https:'||source.hostname!=='www.ebay.com'||source.pathname!=='/sh/research')throw Error('Invalid research evidence URL');
  const observedAt=new Date(capture.observedAt).toISOString().slice(0,10);
@@ -18,7 +18,7 @@ export function mergeCapture(feed,catalog,archive,capture){
  for(const raw of capture.rows){
   const title=String(raw.title||'').trim(),price=money(raw.price),quantity=Number(raw.quantity),soldAt=new Date(raw.lastSold).toISOString().slice(0,10);
   if(!title||!Number.isFinite(price)||price<=0||!Number.isInteger(quantity)||quantity<1||soldAt>observedAt)throw Error('Malformed research row; capture was not saved');
-  const ids=titleIds.get(normalize(title));let toyId=ids?.size===1?[...ids][0]:'crax-unidentified';
+  const ids=titleIds.get(normalize(title));let toyId=reviewedTitles[normalize(title)]?.toyId??(ids?.size===1?[...ids][0]:'crax-unidentified');
   if(!known.has(toyId))throw Error('Missing research review-queue catalog entry');
   const row={title,price:raw.price,shipping:raw.shipping,quantity:String(quantity),total:raw.total,lastSold:raw.lastSold,toyId,source:source.href};
   if(!archived.has(fingerprint(row))){archiveRows.push(row);archived.add(fingerprint(row));}
@@ -40,8 +40,8 @@ export function mergeCapture(feed,catalog,archive,capture){
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const args=process.argv.slice(2),input=args.find(x=>x!=='--dry-run');if(!input)throw Error('Usage: node scripts/import-research-capture.mjs capture.json [--dry-run]');
  const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
- const [feed,cat,archive,capture]=await Promise.all([read(new URL('data/sales.json',root)),read(new URL('data/catalog.json',root)),read(new URL('data/research.json',root)),read(input)]);
- const result=mergeCapture(feed,cat.items,archive,capture);
+ const [feed,cat,archive,capture,reviewedTitles]=await Promise.all([read(new URL('data/sales.json',root)),read(new URL('data/catalog.json',root)),read(new URL('data/research.json',root)),read(input),read(new URL('data/title-overrides.json',root))]);
+ const result=mergeCapture(feed,cat.items,archive,capture,reviewedTitles);
  if(!args.includes('--dry-run')){for(const [name,data]of [['sales',result.feed],['research',result.archive]]){const dest=new URL('data/'+name+'.json',root),tmp=new URL('data/'+name+'.json.tmp',root);await fs.writeFile(tmp,JSON.stringify(data,null,2)+'\n');await fs.rename(tmp,dest);}}
  process.stdout.write(JSON.stringify({...result.summary,dryRun:args.includes('--dry-run')})+'\n');
 }
