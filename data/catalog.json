@@ -13,7 +13,10 @@
       "verified": true,
       "format": "bundle",
       "photoSource": "https://crax.store/products/sit-n-smile-vol2-bundle",
-      "aliases": []
+      "aliases": [],
+      "msrp": 300,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "sit-n-smile-vol-2-single-box",
@@ -26,7 +29,10 @@
       "verified": true,
       "format": "blind-box",
       "photoSource": "https://crax.store/products/sit-n-smile-vol-2-single-box",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "sns2-cool-gray",
@@ -40,7 +46,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-colombia",
@@ -54,7 +63,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-candy",
@@ -68,7 +80,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-cane",
@@ -82,7 +97,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-fett",
@@ -96,7 +114,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-inverted",
@@ -110,7 +131,10 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/Drops_November_22_2026_12_00pm_pst_8.5_x_8.5_in_1.png?v=1796273708",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "sns2-silver",
@@ -124,7 +148,15 @@
       "format": "figure",
       "photoSource": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/front.png?v=1796273776",
       "aliases": [],
-      "photoType": "Official product render (cropped)"
+      "photoType": "Official product render (cropped)",
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "reportedRange": {
+        "low": 700,
+        "high": 900,
+        "source": "User report, 2026-12-12; not a verified sold-price estimate"
+      }
     },
     {
       "id": "spidey-crax",
@@ -132,12 +164,17 @@
       "series": "Spidey CRAX",
       "variant": "First Edition",
       "retail": null,
-      "image": "",
+      "image": "assets/spidey-crax.jpg",
       "source": "https://www.ebay.com/itm/366363770583",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "photoSource": "https://www.ebay.com/itm/147560996077",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "symbioticrax",
@@ -145,12 +182,17 @@
       "series": "Archive",
       "variant": "Archive entry",
       "retail": null,
-      "image": "",
+      "image": "assets/symbioticrax.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=SymbiotiCRAX",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "photoSource": "https://www.ebay.com/itm/147560241314",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "spooky-crax-face",
@@ -158,12 +200,17 @@
       "series": "Spooky CRAX Face",
       "variant": "Regular",
       "retail": null,
-      "image": "",
+      "image": "assets/spooky-crax-face.jpg",
       "source": "https://joincheckmate.com/products/crax.store/spooky-crax-face-single-box-preorder/01k8y2j0j6p5sqm4jrejwzq87y/b96b00cc1ae1ff68c9fcb69d70b6b648",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "photoSource": "https://www.ebay.com/itm/366702496464",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "og-trax",
@@ -171,12 +218,17 @@
       "series": "TRAX",
       "variant": "OG Regular",
       "retail": null,
-      "image": "",
+      "image": "assets/og-trax.jpg",
       "source": "https://www.ebay.com/itm/117084355020",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "photoSource": "https://www.ebay.com/itm/800607915509",
+      "aliases": [],
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "world-cup-crax",
@@ -184,12 +236,17 @@
       "series": "World Cup CRAX",
       "variant": "Regular",
       "retail": null,
-      "image": "",
+      "image": "assets/world-cup-crax.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=World+Cup+CRAX",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "photoSource": "https://www.ebay.com/itm/800330134543",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "black-suit-spyda-crax",
@@ -197,15 +254,20 @@
       "series": "Spyda CRAX",
       "variant": "Black Suit",
       "retail": null,
-      "image": "",
+      "image": "assets/black-suit-spyda-crax.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=Black+Suit+Spyda+CRAX",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
+      "photoSource": "https://www.ebay.com/itm/147561026349",
       "aliases": [
         "Black Spyda Crax",
         "Spyda Crax Chase"
-      ]
+      ],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "spyda-trax",
@@ -219,7 +281,10 @@
       "format": "figure",
       "photoSource": "https://joincheckmate.com/products/crax.store/spyda-trax-og-edition-13-vinyl-figure/01k8y2j0j6p5sqm4jrejwzq87y/41ac2c03f390231787758bc09c4ded41",
       "aliases": [],
-      "photoType": "Archived store product photo"
+      "photoType": "Archived store product photo",
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "spyda-noir",
@@ -234,7 +299,10 @@
       "photoSource": null,
       "aliases": [
         "Spydy Crax Noir"
-      ]
+      ],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "vice-city-crax",
@@ -247,7 +315,10 @@
       "verified": false,
       "format": "figure",
       "photoSource": null,
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "killer-crax",
@@ -255,15 +326,20 @@
       "series": "Killa CRAX",
       "variant": "Regular",
       "retail": null,
-      "image": "",
+      "image": "assets/killer-crax.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=Killer+CRAX",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
+      "photoSource": "https://www.ebay.com/itm/860158360997",
       "aliases": [
         "Killer Crax",
         "Jason Crax"
-      ]
+      ],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "killer-crax-chase",
@@ -271,15 +347,20 @@
       "series": "Killa CRAX",
       "variant": "Chase",
       "retail": null,
-      "image": "",
+      "image": "assets/killer-crax-chase.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=Killer+CRAX+Chase",
       "verified": false,
       "format": "figure",
-      "photoSource": null,
+      "photoSource": "https://www.ebay.com/itm/137940499553",
       "aliases": [
         "Killer Crax Chase",
         "Jason Crax Chase"
-      ]
+      ],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "domino-crax-dcon-2026",
@@ -292,7 +373,10 @@
       "verified": false,
       "format": "figure",
       "photoSource": null,
-      "aliases": []
+      "aliases": [],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "west-coast-crax-dcon-2026",
@@ -305,20 +389,10 @@
       "verified": false,
       "format": "figure",
       "photoSource": null,
-      "aliases": []
-    },
-    {
-      "id": "jumbo-crax-og-1000%",
-      "name": "Jumbo CRAX OG 1000%",
-      "series": "Archive",
-      "variant": "Archive entry",
-      "retail": null,
-      "image": "",
-      "source": "https://www.ebay.com/sch/i.html?_nkw=Jumbo+CRAX+OG+1000%",
-      "verified": false,
-      "format": "figure",
-      "photoSource": null,
-      "aliases": []
+      "aliases": [],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "sns1-parker",
@@ -328,10 +402,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-parker.jpg",
+      "photoSource": "https://www.ebay.com/itm/820164330385",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-domino",
@@ -341,10 +420,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-domino.jpg",
+      "photoSource": "https://www.ebay.com/itm/407171884715",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-vice",
@@ -354,10 +438,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-vice.jpg",
+      "photoSource": "https://www.ebay.com/itm/407171876269",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-dodger",
@@ -367,10 +456,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-dodger.jpg",
+      "photoSource": "https://www.ebay.com/itm/298709449194",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-og",
@@ -380,10 +474,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-og.jpg",
+      "photoSource": "https://www.ebay.com/itm/147574056111",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-stack",
@@ -393,10 +492,15 @@
       "source": "https://www.mercari.com/us/item/m73811346798/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/sns1-stack.jpg",
+      "photoSource": "https://www.ebay.com/itm/278366295277",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "sns1-void",
@@ -409,7 +513,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 50,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Blind-box retail basis; figure not individually guaranteed"
     },
     {
       "id": "og-crax-first",
@@ -419,10 +526,15 @@
       "source": "https://www.ebay.com/itm/389587334390",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/og-crax-first.jpg",
+      "photoSource": "https://www.ebay.com/itm/158210174161",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "spidey-crax-second",
@@ -435,7 +547,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "supercrax-regular",
@@ -445,10 +560,15 @@
       "source": "https://www.ebay.com/itm/147595227972",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/supercrax-regular.jpg",
+      "photoSource": "https://www.ebay.com/itm/147718991821",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "supercrax-chase",
@@ -458,10 +578,15 @@
       "source": "https://www.ebay.com/itm/336138325673",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/supercrax-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/188921688135",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "fantasticrax-regular",
@@ -471,10 +596,15 @@
       "source": "https://www.nitter.cf/craxtoys?cursor=DAAHCgABHXtntdR__-8LAAIAAAATMTk4NDM4NDQ4MDY2MTE1OTk3NAgAAwAAAAIAAA",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/fantasticrax-regular.jpg",
+      "photoSource": "https://www.ebay.com/itm/397476530967",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "fantasticrax-chase",
@@ -487,7 +617,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "plumber-crax-regular",
@@ -497,10 +630,15 @@
       "source": "https://www.ebay.com/itm/127881032449",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/plumber-crax-regular.jpg",
+      "photoSource": "https://www.ebay.com/itm/287418675561",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "plumber-crax-chase",
@@ -510,10 +648,15 @@
       "source": "https://www.ebay.com/itm/318881050777",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/plumber-crax-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/318893279697",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "plumber-trax-regular",
@@ -526,7 +669,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "plumber-trax-chase",
@@ -539,7 +685,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "world-cup-crax-gold",
@@ -549,10 +698,15 @@
       "source": "https://www.ebay.com/shop/crax-toy?_nkw=crax+toy",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/world-cup-crax-gold.jpg",
+      "photoSource": "https://www.ebay.com/itm/800646714083",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "og-trax-chase",
@@ -562,10 +716,15 @@
       "source": "https://www.ebay.com/itm/117084355020",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/og-trax-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/168597068422",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "spyda-trax-noir-chase",
@@ -575,10 +734,15 @@
       "source": "https://www.mercari.com/us/item/m53716879794/",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/spyda-trax-noir-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/366687508949",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 250,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "spooky-crax-bloody",
@@ -588,10 +752,15 @@
       "source": "https://joincheckmate.com/products/crax.store/spooky-crax-face-single-box-preorder/01k8y2j0j6p5sqm4jrejwzq87y/b96b00cc1ae1ff68c9fcb69d70b6b648",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/spooky-crax-bloody.jpg",
+      "photoSource": "https://www.ebay.com/itm/147560238058",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "vice-city-crax-chase",
@@ -601,10 +770,15 @@
       "source": "https://www.ebay.com/sch/i.html?_nkw=crax+toys&_sop=12",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/vice-city-crax-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/257872748135",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "domino-crax-chase",
@@ -614,10 +788,15 @@
       "source": "https://br.ebay.com/b/Designer-Urban-Vinyl-Action-Figures/261068/bn_1906633",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/domino-crax-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/840184618129",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "lucky-gold-crax",
@@ -627,14 +806,19 @@
       "source": "https://www.ebay.com/itm/188003055536",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/lucky-gold-crax.jpg",
+      "photoSource": "https://www.ebay.com/itm/147558188215",
       "format": "figure",
       "aliases": [
         "Lucky Crax",
         "Gold Lucky Crax",
         "Crax Gang Exclusive"
-      ]
+      ],
+      "msrp": null,
+      "msrpSource": null,
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "vegas-crax-2025",
@@ -644,10 +828,15 @@
       "source": "https://www.ebay.com/itm/389539737325",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/vegas-crax-2025.jpg",
+      "photoSource": "https://www.ebay.com/itm/147560239848",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "vegas-crax-2026",
@@ -657,12 +846,17 @@
       "source": "https://www.ebay.com/sch/i.html?_nkw=crax+toys&_sop=12",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/vegas-crax-2026.jpg",
+      "photoSource": "https://www.ebay.com/itm/800959001897",
       "format": "figure",
       "aliases": [
         "SPAX \u2014 identity to verify"
-      ]
+      ],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "vegas-crax-2026-chase",
@@ -672,10 +866,15 @@
       "source": "https://www.ebay.com/shop/crax-toy?_nkw=crax+toy",
       "verified": false,
       "retail": null,
-      "image": "",
-      "photoSource": null,
+      "image": "assets/vegas-crax-2026-chase.jpg",
+      "photoSource": "https://www.ebay.com/itm/377644642171",
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 150,
+      "msrpSource": "User-provided on 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
     },
     {
       "id": "blindbox1-inverted",
@@ -688,7 +887,10 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
-      "aliases": []
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
     },
     {
       "id": "blindbox1-gold",
@@ -701,6 +903,132 @@
       "image": "",
       "photoSource": null,
       "format": "figure",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
+      "msrpBasis": "Reported release MSRP"
+    },
+    {
+      "id": "jumbo-crax-og-1000%",
+      "name": "Jumbo CRAX OG 1000%",
+      "series": "Archive",
+      "variant": "Archive entry",
+      "retail": null,
+      "image": "assets/jumbo-crax-og-1000.jpg",
+      "source": "https://www.ebay.com/sch/i.html?_nkw=Jumbo+CRAX+OG+1000%",
+      "verified": false,
+      "format": "figure",
+      "photoSource": "https://www.ebay.com/itm/800719103038",
+      "aliases": [],
+      "msrp": null,
+      "msrpSource": null,
+      "msrpBasis": "Reported release MSRP",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
+    },
+    {
+      "id": "blindbox1-pink",
+      "name": "CRAX Blind Box Vol. 1 \u00b7 Pink",
+      "series": "Full-size Blind Box Vol 1",
+      "variant": "Pink",
+      "source": "https://crax.store",
+      "verified": false,
+      "retail": null,
+      "image": "",
+      "photoSource": null,
+      "format": "figure",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "reviewNote": "User-reported colorway; official name, edition and photo need verification."
+    },
+    {
+      "id": "blindbox1-green",
+      "name": "CRAX Blind Box Vol. 1 \u00b7 Green",
+      "series": "Full-size Blind Box Vol 1",
+      "variant": "Green",
+      "source": "https://crax.store",
+      "verified": false,
+      "retail": null,
+      "image": "",
+      "photoSource": null,
+      "format": "figure",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "reviewNote": "User-reported colorway; official name, edition and photo need verification."
+    },
+    {
+      "id": "blindbox1-black",
+      "name": "CRAX Blind Box Vol. 1 \u00b7 Black",
+      "series": "Full-size Blind Box Vol 1",
+      "variant": "Black",
+      "source": "https://crax.store",
+      "verified": false,
+      "retail": null,
+      "image": "assets/blindbox1-black.jpg",
+      "photoSource": "https://www.ebay.com/itm/147594998786",
+      "format": "figure",
+      "aliases": [],
+      "msrp": 200,
+      "msrpSource": "User-provided 10-inch release MSRP, 2026-12-12",
+      "msrpBasis": "Reported release MSRP",
+      "reviewNote": "User-reported colorway; official name, edition and photo need verification.",
+      "photoType": "Seller listing photograph",
+      "photoNote": "Listing photo; not an official stock image."
+    },
+    {
+      "id": "crax-unidentified",
+      "name": "Unidentified CRAX \u00b7 Review queue",
+      "series": "Research queue",
+      "variant": "Needs review",
+      "format": "figure",
+      "image": "",
+      "source": "https://www.ebay.com",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
+      "aliases": []
+    },
+    {
+      "id": "crax-mixed-bundle",
+      "name": "CRAX Mixed / Multi-figure Bundle",
+      "series": "Research queue",
+      "variant": "Needs review",
+      "format": "bundle",
+      "image": "",
+      "source": "https://www.ebay.com",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
+      "aliases": []
+    },
+    {
+      "id": "crax-og-plush",
+      "name": "CRAX OG Plushie",
+      "series": "Research queue",
+      "variant": "Needs review",
+      "format": "figure",
+      "image": "",
+      "source": "https://www.ebay.com",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
+      "aliases": []
+    },
+    {
+      "id": "crax-flower-pillow",
+      "name": "CRAX Flower Plush Pillow",
+      "series": "Research queue",
+      "variant": "Needs review",
+      "format": "figure",
+      "image": "",
+      "source": "https://www.ebay.com",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
       "aliases": []
     }
   ]
