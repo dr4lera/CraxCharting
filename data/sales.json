@@ -1,5 +1,19 @@
 {
-  "updatedAt": null,
-  "status": "Awaiting verified sold-data feed",
-  "sales": []
+  "updatedAt": "2026-12-12",
+  "status": "One manually reviewed historical sale; automatic feed not connected",
+  "sales": [
+    {
+      "id": "ebay:287221094114:sold-2026-07-16",
+      "toyId": "og-trax",
+      "condition": "sealed",
+      "currency": "USD",
+      "price": 279.99,
+      "shipping": null,
+      "soldAt": "2026-07-16",
+      "url": "https://www.ebay.com/itm/287221094114",
+      "verified": true,
+      "exactPrice": true,
+      "reviewNote": "Listing marked sold; displayed price has no accepted-offer indicator. Original unopened packaging, regular OG Orange TRAX. This old sale is outside the current 90-day valuation window."
+    }
+  ]
 }

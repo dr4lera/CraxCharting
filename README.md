@@ -1,5 +1,5 @@
 # CraxCharting
-Independent CRAX Toys price and collection tracker. Dependency-free static frontend for GitHub Pages, Supabase Auth + private collection storage, and scheduled normalized sales imports. No fabricated market prices or demo sales are included.
+Independent CRAX Toys price and collection tracker. Dependency-free static frontend for GitHub Pages, Supabase Auth + private collection storage, and scheduled normalized sales imports. One manually reviewed historical eBay sale is included with its evidence URL. No fabricated prices or demo sales are included.
 
 ## Publish
 1. Repository Settings → Pages → Source: **GitHub Actions**.
@@ -33,7 +33,7 @@ Matching needs review: do not assign a multi-toy lot to one figure, confuse edit
 Market value = median of same-condition verified USD sales over the trailing 90 days. 1–2 sales = low confidence. Zero sales = unpriced. Older history stays visible under All time. Charts show individual sold prices. Collection totals exclude unpriced pieces and label their count; purchase costs are separate. Store retail prices never stand in for resale values.
 
 ## Catalog coverage
-The current Shopify catalog exposes only two products. Those products and seven named Volume 2 colorways are sourced from https://crax.store/products.json?limit=250 and the full-set product description, retrieved 2026-12-12. The working index has 50 individual figure records plus two current store products, not a complete verified inventory. Archive names are preliminary discovery entries from public brand posts and marketplace results, not a complete verified list. Archive placeholders are text, not invented product photos. Verify and expand every historical drop/colorway/chase before advertising full coverage. Edit `data/catalog.json` to add stable IDs and source evidence. Do not reuse IDs after imports begin.
+The current Shopify catalog exposes only two products. The OG TRAX sale at $279.99 on July 16, 2026 is historical; it does not generate a current 90-day value. Those products and seven named Volume 2 colorways are sourced from https://crax.store/products.json?limit=250 and the full-set product description, retrieved 2026-12-12. The working index has 50 individual figure records plus two current store products, not a complete verified inventory. Archive names are preliminary discovery entries from public brand posts and marketplace results, not a complete verified list. Archive placeholders are text, not invented product photos. Verify and expand every historical drop/colorway/chase before advertising full coverage. Edit `data/catalog.json` to add stable IDs and source evidence. Do not reuse IDs after imports begin.
 
 ## Local preview and checks
 Node 22+: `npm test`. Serve this folder with `python3 -m http.server 8000`, then visit http://localhost:8000 . `node --check app.js` checks syntax. Backend integration requires a configured Supabase project and is not tested by the local unit tests.
