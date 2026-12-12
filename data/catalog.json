@@ -51,7 +51,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-cool-gray.webp"
     },
     {
       "id": "sns2-colombia",
@@ -70,7 +71,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-colombia.webp"
     },
     {
       "id": "sns2-candy",
@@ -89,7 +91,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-candy.webp"
     },
     {
       "id": "sns2-cane",
@@ -108,7 +111,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-cane.webp"
     },
     {
       "id": "sns2-fett",
@@ -127,7 +131,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-fett.webp"
     },
     {
       "id": "sns2-inverted",
@@ -146,7 +151,8 @@
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Blind-box retail basis; figure not individually guaranteed",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-inverted.webp"
     },
     {
       "id": "sns2-silver",
@@ -170,7 +176,8 @@
         "source": "User report, 2026-12-12; not a verified sold-price estimate"
       },
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns2-silver.webp"
     },
     {
       "id": "spidey-crax",
@@ -192,7 +199,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spidey-crax.webp"
     },
     {
       "id": "symbioticrax",
@@ -214,7 +222,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/symbioticrax.webp"
     },
     {
       "id": "spooky-crax-face",
@@ -236,7 +245,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spooky-crax-face.webp"
     },
     {
       "id": "og-trax",
@@ -258,7 +268,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/og-trax.webp"
     },
     {
       "id": "world-cup-crax",
@@ -280,7 +291,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/world-cup-crax.webp"
     },
     {
       "id": "black-suit-spyda-crax",
@@ -324,7 +336,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spyda-trax.webp"
     },
     {
       "id": "spyda-noir",
@@ -349,7 +362,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spyda-noir.webp"
     },
     {
       "id": "vice-city-crax",
@@ -371,7 +385,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/vice-city-crax.webp"
     },
     {
       "id": "killer-crax",
@@ -396,7 +411,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/killer-crax.webp"
     },
     {
       "id": "killer-crax-chase",
@@ -479,7 +495,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-parker.webp"
     },
     {
       "id": "sns1-domino",
@@ -501,7 +518,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-domino.webp"
     },
     {
       "id": "sns1-vice",
@@ -523,7 +541,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-vice.webp"
     },
     {
       "id": "sns1-dodger",
@@ -545,7 +564,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-dodger.webp"
     },
     {
       "id": "sns1-og",
@@ -567,7 +587,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-og.webp"
     },
     {
       "id": "sns1-stack",
@@ -589,7 +610,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-stack.webp"
     },
     {
       "id": "sns1-void",
@@ -611,7 +633,8 @@
       "catalogEvidenceSource": "https://www.ebay.com/itm/800958135038",
       "verificationNote": "Names and colorways confirmed against the labeled manufacturer packaging.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/sns1-void.webp"
     },
     {
       "id": "og-crax-first",
@@ -633,7 +656,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/og-crax-first.webp"
     },
     {
       "id": "spidey-crax-second",
@@ -655,7 +679,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "Second",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spidey-crax-second.webp"
     },
     {
       "id": "supercrax-regular",
@@ -677,7 +702,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/supercrax-regular.webp"
     },
     {
       "id": "supercrax-chase",
@@ -699,7 +725,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/supercrax-chase.webp"
     },
     {
       "id": "fantasticrax-regular",
@@ -743,7 +770,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/fantasticrax-chase.webp"
     },
     {
       "id": "plumber-crax-regular",
@@ -765,7 +793,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/plumber-crax-regular.webp"
     },
     {
       "id": "plumber-crax-chase",
@@ -787,7 +816,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/plumber-crax-chase.webp"
     },
     {
       "id": "plumber-trax-regular",
@@ -809,7 +839,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/plumber-trax-regular.webp"
     },
     {
       "id": "plumber-trax-chase",
@@ -831,7 +862,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/plumber-trax-chase.webp"
     },
     {
       "id": "world-cup-crax-gold",
@@ -853,7 +885,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/world-cup-crax-gold.webp"
     },
     {
       "id": "og-trax-chase",
@@ -875,7 +908,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/og-trax-chase.webp"
     },
     {
       "id": "spyda-trax-noir-chase",
@@ -897,7 +931,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spyda-trax-noir-chase.webp"
     },
     {
       "id": "spooky-crax-bloody",
@@ -919,7 +954,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/spooky-crax-bloody.webp"
     },
     {
       "id": "vice-city-crax-chase",
@@ -941,7 +977,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/vice-city-crax-chase.webp"
     },
     {
       "id": "domino-crax-chase",
@@ -987,7 +1024,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/lucky-gold-crax.webp"
     },
     {
       "id": "vegas-crax-2025",
@@ -1009,7 +1047,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/vegas-crax-2025.webp"
     },
     {
       "id": "vegas-crax-2026",
@@ -1034,7 +1073,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/vegas-crax-2026.webp"
     },
     {
       "id": "vegas-crax-2026-chase",
@@ -1058,7 +1098,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/vegas-crax-2026-chase.webp"
     },
     {
       "id": "blindbox1-inverted",
@@ -1080,7 +1121,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-inverted.webp"
     },
     {
       "id": "blindbox1-gold",
@@ -1102,7 +1144,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-gold.webp"
     },
     {
       "id": "jumbo-crax-og-1000%",
@@ -1124,7 +1167,8 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/jumbo-crax-og-1000.webp"
     },
     {
       "id": "blindbox1-pink",
@@ -1146,7 +1190,8 @@
       "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-pink.webp"
     },
     {
       "id": "blindbox1-green",
@@ -1168,7 +1213,8 @@
       "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-green.webp"
     },
     {
       "id": "blindbox1-black",
@@ -1190,7 +1236,8 @@
       "photoNote": "Listing photo; not an official stock image.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-black.webp"
     },
     {
       "id": "crax-unidentified",
@@ -1273,7 +1320,8 @@
       "photoNote": "Original full-size Blind Box photo recovered from visible Product Research preview; separate from Sit n Smile minis.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/blindbox1-red.webp"
     },
     {
       "id": "dcon-la-blue",
@@ -1296,7 +1344,8 @@
       "photoNote": "Compared against regular and secret-chase source photos.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/dcon-la-blue.webp"
     },
     {
       "id": "dcon-la-sunset",
@@ -1319,7 +1368,8 @@
       "photoNote": "Compared against regular and secret-chase source photos.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/dcon-la-sunset.webp"
     },
     {
       "id": "dcon-la-chase",
@@ -1421,7 +1471,8 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "catalogStatus": "photo-matched",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "lockerImage": "assets/locker/black-spyda-crax-chase.webp"
     },
     {
       "id": "sns1-full-seven-set",
