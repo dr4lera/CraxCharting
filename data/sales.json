@@ -505,7 +505,8 @@
       "autographed": false,
       "observedAt": "2026-12-12",
       "evidenceType": "eBay Product Research",
-      "reviewNote": "Research reports 1 sold unit(s). Single sale actual price; condition needs review unless explicit."
+      "reviewNote": "Research reports 1 sold unit(s). Single sale actual price; condition needs review unless explicit. Generic F4 title does not establish regular/chase identity.",
+      "matchStatus": "needs_review"
     },
     {
       "id": "ebay-research:5932a0a5faffbd4366a1",
@@ -1612,7 +1613,8 @@
       "autographed": false,
       "observedAt": "2026-12-12",
       "evidenceType": "eBay Product Research",
-      "reviewNote": "Research reports 1 sold unit(s). Single sale actual price; condition needs review unless explicit."
+      "reviewNote": "Research reports 1 sold unit(s). Single sale actual price; condition needs review unless explicit. Generic F4 title does not establish regular/chase identity.",
+      "matchStatus": "needs_review"
     },
     {
       "id": "ebay-research:2249fd6b421d195d53d3",
@@ -4249,7 +4251,7 @@
     },
     {
       "id": "ebay-research:0844a1747f16ce766f23",
-      "toyId": "dcon-la-chase",
+      "toyId": "dcon-la-sunset",
       "title": "Crax Toys Los Angeles Design Con #42/50",
       "condition": "unknown",
       "currency": "USD",
@@ -4589,7 +4591,7 @@
     },
     {
       "id": "ebay-research:d7702b77a47738045308",
-      "toyId": "dcon-la-chase",
+      "toyId": "dcon-la-sunset",
       "title": "Crax Toys Designer Con Exclusive 44/50!",
       "condition": "unknown",
       "currency": "USD",
@@ -5164,7 +5166,7 @@
     },
     {
       "id": "ebay-research:64b176d9548c4d19a17c",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX (10\" VINYL FIGURE) Limited Edition New condition",
       "condition": "unknown",
       "currency": "USD",
@@ -5265,7 +5267,7 @@
     },
     {
       "id": "ebay-research:bcef109fcd657acba8da",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Black Spidey Crax Toy First Edition Chance Of Chase 1/500 Total",
       "condition": "unknown",
       "currency": "USD",
@@ -5306,7 +5308,7 @@
     },
     {
       "id": "ebay-research:25b18a7d5972d5948090",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX (10\" VINYL FIGURE) Limited Edition ( IN HAND )",
       "condition": "unknown",
       "currency": "USD",
@@ -5326,7 +5328,7 @@
     },
     {
       "id": "ebay-research:374a6a9c863d162d59d3",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX (10\" VINYL FIGURE) Limited Edition",
       "condition": "unknown",
       "currency": "USD",
@@ -5366,7 +5368,7 @@
     },
     {
       "id": "ebay-research:48a80ccb31d6ecfa190d",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX 10\" VINYL FIGURE Limited #350 New ((IN HAND!)) RARE!",
       "condition": "unknown",
       "currency": "USD",
@@ -5545,7 +5547,7 @@
     },
     {
       "id": "ebay-research:38e83589258881a895a5",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX 10\" VINYL FIGURE Limited #350 New ((IN HAND!)) RARE!",
       "condition": "unknown",
       "currency": "USD",
@@ -5625,7 +5627,7 @@
     },
     {
       "id": "ebay-research:faa4da906065d9d1e3e2",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "black-spyda-crax-chase",
       "title": "Crax Toys Black Spyda Crax CHASE 1/150 Limited Edition CHASE *IN HAND*",
       "condition": "unknown",
       "currency": "USD",
@@ -5746,7 +5748,7 @@
     },
     {
       "id": "ebay-research:5b91038f02564c223854",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX (10\" VINYL FIGURE) Limited Edition New condition",
       "condition": "unknown",
       "currency": "USD",
@@ -5766,7 +5768,7 @@
     },
     {
       "id": "ebay-research:8fc19a4211082973fd7e",
-      "toyId": "spyda-noir",
+      "toyId": "black-spyda-crax-chase",
       "title": "Black Noir Spyda Crax Chase Action Figure 96/150 Limited Edition Brand New Mint",
       "condition": "unknown",
       "currency": "USD",
@@ -5886,7 +5888,7 @@
     },
     {
       "id": "ebay-research:b3b6b25f0cbc2a71de30",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Black Spyda Crax Toy #224/350",
       "condition": "unknown",
       "currency": "USD",
@@ -5926,7 +5928,7 @@
     },
     {
       "id": "ebay:178250164825:sold-2026-08-19",
-      "toyId": "west-coast-crax-dcon-2026",
+      "toyId": "dcon-la-blue",
       "title": "Signed DesignerCon LA Blue \u00b7 no card",
       "condition": "unknown",
       "currency": "USD",
@@ -6087,7 +6089,7 @@
     },
     {
       "id": "ebay-research:e63869bab70175af23a0",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "black-spyda-crax-chase",
       "title": "Crax Toys Black Spyda Crax CHASE 1/150 Limited Edition CHASE *IN HAND* 143/150",
       "condition": "unknown",
       "currency": "USD",
@@ -6167,7 +6169,7 @@
     },
     {
       "id": "ebay-research:85abed19ed51b099e659",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "black-spyda-crax-chase",
       "title": "Crax Toys BLACK SPYDA CRAX (10\" VINYL FIGURE) Limited Edition CHASEE",
       "condition": "unknown",
       "currency": "USD",
@@ -6287,7 +6289,7 @@
     },
     {
       "id": "ebay-research:db9cfb3bdd0986e42e7f",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Black Spyda Crax Toy #300/350",
       "condition": "unknown",
       "currency": "USD",
@@ -6367,7 +6369,7 @@
     },
     {
       "id": "ebay-research:2e616c818586bc381023",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys BLACK SPYDA CRAX 10\" VINYL FIGURE Limited #350 New ((IN HAND!)) RARE!",
       "condition": "unknown",
       "currency": "USD",
@@ -6826,7 +6828,7 @@
     },
     {
       "id": "ebay:147561026349:sold-2026-09-15",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "CRAXTOYS Spider Crax (BLACK) 233/350 Vinyl",
       "condition": "unknown",
       "currency": "USD",
@@ -7244,7 +7246,7 @@
     },
     {
       "id": "ebay:397476530967:sold-2026-09-29",
-      "toyId": "fantasticrax-regular",
+      "toyId": "crax-mixed-bundle",
       "title": "F4 Crax Toy",
       "condition": "unknown",
       "currency": "USD",
@@ -7259,7 +7261,8 @@
       "autographed": false,
       "observedAt": "2026-12-12",
       "evidenceType": "Signed-in eBay sold-results page",
-      "reviewNote": "Captured from signed-in eBay sold search. Displayed sold auction/fixed price; packaging needs review unless explicitly stated."
+      "reviewNote": "Captured from signed-in eBay sold search. Displayed sold auction/fixed price; packaging needs review unless explicitly stated. Source image contains two boxes; excluded from single-figure values.",
+      "matchStatus": "needs_review"
     },
     {
       "id": "ebay:178460033322:sold-2026-09-30",
@@ -7404,7 +7407,7 @@
     },
     {
       "id": "ebay:287579480536:sold-2026-10-04",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys Black Spyda Crax 10in Vinyl Figure Limited 185/350 in Box",
       "condition": "unknown",
       "currency": "USD",
@@ -7525,7 +7528,7 @@
     },
     {
       "id": "ebay:398293346361:sold-2026-10-10",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "spyda-noir",
       "title": "Crax Toys Black Spyda Crax 10in Vinyl Figure Limited 231/350 in Box",
       "condition": "unknown",
       "currency": "USD",
@@ -8957,7 +8960,7 @@
     },
     {
       "id": "ebay:158335489781:sold-2026-12-02",
-      "toyId": "black-suit-spyda-crax",
+      "toyId": "black-spyda-crax-chase",
       "title": "Spyda Crax Chase #/150 98/150 Rare Secret Crax Toys",
       "condition": "unknown",
       "currency": "USD",
@@ -9221,7 +9224,7 @@
     },
     {
       "id": "ebay:840184618129:sold-2026-12-08",
-      "toyId": "domino-crax-chase",
+      "toyId": "vegas-crax-2026-chase",
       "title": "Crax Toys Domino Secret Rare Chase 10\" Vinyl Art Toy Figure Limited Edition COA",
       "condition": "unknown",
       "currency": "USD",

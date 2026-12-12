@@ -1,0 +1,4 @@
+import test from'node:test';import assert from'node:assert/strict';import{cheapestListings}from'../listings.js';
+const offer=(n,price,shipping=0,extra={})=>({id:String(n),toyId:'toy',price,shipping,buyNow:true,matchStatus:'matched_by_title',currency:'USD',url:'https://www.ebay.com/itm/'+n,...extra});
+test('three cheapest active offers sort by item plus shipping, unknown delivery last',()=>{const rows=[offer(1,100,30),offer(2,110,0),offer(3,90,null),offer(4,105,10),offer(5,120,0)];assert.deepEqual(cheapestListings(rows,'toy').map(x=>x.id),['2','4','5']);});
+test('wrong variants, auctions, uncertain matches and unsafe links never appear as cheapest offers',()=>{const rows=[offer(1,1,0,{toyId:'other'}),offer(2,2,0,{buyNow:false}),offer(3,3,0,{matchStatus:'needs_review'}),offer(4,4,0,{url:'javascript:alert(1)'})];assert.equal(cheapestListings(rows,'toy').length,0);});
