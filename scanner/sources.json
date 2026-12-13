@@ -22,14 +22,22 @@
     },
     {
       "name": "Depop",
-      "enabled": false,
-      "reason": "Public-page collection not validated; partner access or seller exports needed",
+      "enabled": true,
+      "reason": "Known public figure watchlist; host currently receives 403; broad search crawling is not enabled",
       "hosts": [
         "www.depop.com",
         "depop.com"
       ],
       "item_pattern": "/products/[^/]+/?",
-      "search_urls": []
+      "search_urls": [],
+      "seed_items": [
+        "https://www.depop.com/products/meratico-crax-toys-regular-trax-og-0063/",
+        "https://www.depop.com/products/roansells-crax-toys-killa-crax-chase-2b98/",
+        "https://www.depop.com/products/roamsell9-killa-crax-toys-brand-new-432e/",
+        "https://www.depop.com/products/fara6aba19-crax-toys-killa-crax-jason-3347/",
+        "https://www.depop.com/products/roam2ells-crax-toy-plumber-trax-567f/",
+        "https://www.depop.com/products/db2closets-killa-crax-vinyl-figure-friday-f1c6/"
+      ]
     },
     {
       "name": "Whatnot",
@@ -61,14 +69,26 @@
     },
     {
       "name": "Grailed",
-      "enabled": false,
-      "reason": "Final transaction-price collection not validated",
+      "enabled": true,
+      "reason": "Exact Crax discovery in the intentionally public search service; sold candidates require admin review",
       "hosts": [
         "www.grailed.com",
         "grailed.com"
       ],
       "item_pattern": "/listings/[^/]+/?",
-      "search_urls": []
+      "search_urls": [
+        "https://www.grailed.com/shop?query=crax%20toys"
+      ],
+      "use_proxy": false,
+      "adapter": "grailed_public_search",
+      "queries": [
+        "crax",
+        "craxtoys",
+        "symbioticrax",
+        "supercrax",
+        "fantasticrax",
+        "sit n smile"
+      ]
     },
     {
       "name": "eBay",

@@ -17,6 +17,15 @@ class Tests(unittest.TestCase):
    self.assertNotIn('privatepass',bot.safe_error(Exception('privatepass privateuser http://privateuser:privatepass@proxy.example.com:1234')))
  def test_anchor_discovery_preserves_visible_titles(self):
   p=bot.Page();p.feed('<a href="/listing/a"><span>Crax Toys figure</span></a>');self.assertEqual(p.anchors,[('/listing/a','Crax Toys figure')])
+ def test_disappeared_active_listing_remains_watched_and_becomes_candidate(self):
+  with tempfile.TemporaryDirectory() as d:
+   c=bot.Collector({},d);url='https://www.mercari.com/us/item/m123/';c.observe(bot.parse_listing(SOURCE,url,page('Buy now')));c.permitted=lambda *_:None
+   c.fetch=lambda source,target:'<a href="/us/item/m999/">Vintage picnic tin</a>' if target==SOURCE['search_urls'][0] else page('Item sold')
+   c.scan(SOURCE);v=json.loads((Path(d)/'candidates.json').read_text());self.assertEqual(len(v['candidates']),1);self.assertEqual(v['candidates'][0]['url'],url)
+ def test_valid_irrelevant_results_are_not_a_failed_scan_or_a_sale(self):
+  with tempfile.TemporaryDirectory() as d:
+   c=bot.Collector({},d);c.permitted=lambda *_:None;c.fetch=lambda *_:'<a href="/us/item/m999/">Vintage picnic tin</a>'
+   c.scan(SOURCE);v=json.loads((Path(d)/'status.json').read_text());self.assertEqual(v['sources'][0]['status'],'no_matches');self.assertEqual(v['saleCandidates'],0)
  def test_restart_dedup_and_block_does_not_erase(self):
   with tempfile.TemporaryDirectory() as d:
    c=bot.Collector({'interval_seconds':21600},d);r=bot.parse_listing(SOURCE,'https://www.mercari.com/us/item/m123/',page());c.observe(r);c.observe(r);c=bot.Collector({'interval_seconds':21600},d);c.observe(r);c.permitted=lambda *_:None

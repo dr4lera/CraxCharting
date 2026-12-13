@@ -77,11 +77,14 @@ def item_url(source,url):
  if re.fullmatch(source['item_pattern'],path):return 'https://'+u.hostname+path
  return None
 
+def crax_title(title):
+ return bool(re.search(r'\b(?:crax(?:toys)?|symbioti(?:crax)?|supercrax|fantasticrax)\b|\bsit\s*(?:n|and|&)\s*smile\b',title,re.I)) and not re.search(r'vintage|antique|cracker|picnic|candle|shirt|hoodie|shorts|pants|gucci|pendant|diamond|taxidermy|snack|biscuit',title,re.I)
+
 def parse_listing(source,url,html):
  p=Page();p.feed(html);all_nodes=[n for value in p.jsonld for n in nodes(value)]
  product=next((n for n in all_nodes if n.get('@type')=='Product' or isinstance(n.get('@type'),list) and 'Product' in n['@type']),{})
  title=product.get('name') or p.meta.get('og:title','');title=str(title).strip()
- if not re.search(r'crax|symbioti|supercrax|fantasticrax',title,re.I):return None
+ if not crax_title(title):return None
  if re.search(r'vintage|antique|cracker|picnic|candle|shirt|gucci|pendant|diamond|taxidermy|snack|biscuit',title,re.I):return None
  visible=' '.join(p.text);offers=product.get('offers',{});offers=offers[0] if isinstance(offers,list) and offers else offers
  if not isinstance(offers,dict):offers={}
@@ -107,7 +110,7 @@ class SafeRedirect(HTTPRedirectHandler):
 class Collector:
  def __init__(self,config,state):
   self.config=config;self.state=Path(state);self.state.mkdir(parents=True,exist_ok=True);self.db_path=self.state/'scanner.sqlite3';connection(self.db_path).close();self.robots={};self.previous_request={}
- def fetch(self,source,url):
+ def fetch(self,source,url,data=None,headers=None):
   u=urlsplit(url)
   if u.scheme!='https' or u.hostname not in source['hosts'] or u.username or u.password or u.port not in (None,443):raise Blocked('URL outside source allowlist')
   gap=max(10,float(self.config.get('request_delay_seconds',15)));wait=gap-(time.monotonic()-self.previous_request.get(u.hostname,0))
@@ -115,7 +118,7 @@ class Collector:
   self.previous_request[u.hostname]=time.monotonic()
   try:
    proxy=proxy_url() if source.get('use_proxy',True) else '';handlers=[SafeRedirect(source['hosts'])]+([ProxyHandler({'http':proxy,'https':proxy})] if proxy else [])
-   with build_opener(*handlers).open(Request(url,headers={'User-Agent':AGENT,'Accept':'text/html,application/json;q=0.8,text/plain;q=0.5'}),timeout=25) as response:
+   with build_opener(*handlers).open(Request(url,data=data,headers={'User-Agent':AGENT,'Accept':'text/html,application/json;q=0.8,text/plain;q=0.5',**(headers or {})}),timeout=25) as response:
     final=urlsplit(response.url)
     if final.hostname not in source['hosts'] or final.scheme!='https':raise Blocked('Redirect outside source allowlist')
     raw=response.read(MAX_BYTES+1)
@@ -136,7 +139,7 @@ class Collector:
   with db:
    old=db.execute('select * from observations where id=?',(id,)).fetchone();first=old['first_found_at'] if old else now;sold_seen=old['first_sold_seen_at'] if old else None
    if record['status']=='sold' and not sold_seen:sold_seen=now
-   db.execute('insert into observations values(?,?,?,?,?,?,?,?,?,?,?,?,?) on conflict(id) do update set title=excluded.title,status=excluded.status,price=excluded.price,currency=excluded.currency,last_seen_at=excluded.last_seen_at,first_sold_seen_at=excluded.first_sold_seen_at,raw_hash=excluded.raw_hash',(id,record['source'],record['url'],record['title'],record['status'],record['price'],record['currency'],first,now,sold_seen,None,None,record['raw_hash']))
+   db.execute('insert into observations values(?,?,?,?,?,?,?,?,?,?,?,?,?) on conflict(id) do update set title=excluded.title,status=excluded.status,price=excluded.price,currency=excluded.currency,last_seen_at=excluded.last_seen_at,first_sold_seen_at=excluded.first_sold_seen_at,raw_hash=excluded.raw_hash,actual_sold_at=COALESCE(excluded.actual_sold_at,observations.actual_sold_at)',(id,record['source'],record['url'],record['title'],record['status'],record['price'],record['currency'],first,now,sold_seen,record.get('actual_sold_at'),None,record['raw_hash']))
    if not old or (old['status'],old['price'])!=(record['status'],record['price']):db.execute('insert into changes(listing_id,observed_at,status,price,raw_hash) values(?,?,?,?,?)',(id,now,record['status'],record['price'],record['raw_hash']))
   db.close()
  def scan(self,source):
@@ -144,15 +147,27 @@ class Collector:
   try:
    if not source.get('enabled',False):status='disabled';error=source.get('reason','Source not enabled')
    else:
-    urls=set(source.get('seed_items',[]))
-    for search in source.get('search_urls',[]):
-     self.permitted(source,search);p=Page();p.feed(self.fetch(source,search))
-     urls.update(v for href,title in p.anchors if re.search(r'crax|symbioti|fantasticrax|supercrax',title,re.I) and not re.search(r'vintage|antique|cracker|picnic|candle|shirt|gucci|pendant|diamond|taxidermy|snack|biscuit',title,re.I) and (v:=item_url(source,urljoin(search,href))))
-    if not urls:raise Blocked('No item links found; page may require JavaScript. No empty-success reported.')
-    for url in sorted(urls)[:int(self.config.get('max_items_per_scan',80))]:
-     if STOP.is_set():break
-     self.permitted(source,url);record=parse_listing(source,url,self.fetch(source,url))
-     if record:self.observe(record);count+=1;logging.info('%s observed %s %s',source['name'],record['status'],record['title'])
+    if source.get('adapter')=='grailed_public_search':
+     from grailed import collect
+     records=collect(self,source)
+     for record in records:self.observe(record);count+=1
+     if not records:status='no_matches'
+    else:
+     db=connection(self.db_path);watched={r['url']:r['last_seen_at'] for r in db.execute('select url,last_seen_at from observations where source=?',(source['name'],))};db.close()
+     urls={v for url in [*source.get('seed_items',[]),*watched] if (v:=item_url(source,url))};result_ui=False
+     for search in source.get('search_urls',[]):
+      self.permitted(source,search);p=Page();p.feed(self.fetch(source,search))
+      result_ui=result_ui or any(item_url(source,urljoin(search,href)) for href,_ in p.anchors) or bool(re.search(r'no (?:listings|results|items) (?:found|match)',' '.join(p.text),re.I))
+      urls.update(v for href,title in p.anchors if crax_title(title) and (v:=item_url(source,urljoin(search,href))))
+     if not urls:
+      if not result_ui:raise Blocked('No item links found; page may require JavaScript. No empty-success reported.')
+      status='no_matches'
+     # Keep checking previously found items after they disappear from active search.
+     # Oldest observations rotate first; a page limit cannot permanently starve later URLs.
+     for url in sorted(urls,key=lambda v:(watched.get(v,''),v))[:int(self.config.get('max_items_per_scan',80))]:
+      if STOP.is_set():break
+      self.permitted(source,url);record=parse_listing(source,url,self.fetch(source,url))
+      if record:self.observe(record);count+=1;logging.info('%s observed %s %s',source['name'],record['status'],record['title'])
     success=utc()
   except Blocked as e:status='blocked';error=str(e)
   except Exception as e:status='error';error=type(e).__name__+': '+safe_error(e)
@@ -162,9 +177,9 @@ class Collector:
  def export(self):
   db=connection(self.db_path);scans=[dict(r) for r in db.execute('select * from scans order by source')];candidates=[dict(r) for r in db.execute("select id,source,url,title,status,price,currency,first_found_at,last_seen_at,first_sold_seen_at,actual_sold_at from observations where status='sold' order by first_sold_seen_at desc")];observed=db.execute('select count(*) from observations').fetchone()[0];db.close()
   for row in candidates:
-   for key in ('first_found_at','first_sold_seen_at'):
+   for key in ('first_found_at','first_sold_seen_at','actual_sold_at'):
     row[key.replace('_at','_date')]=dt.datetime.fromisoformat(row[key]).astimezone(__import__('zoneinfo').ZoneInfo('America/New_York')).date().isoformat() if row[key] else None
-  for name,value in [('status.json',{'updatedAt':utc(),'sources':scans,'observedListings':observed,'saleCandidates':len(candidates),'version':'1.1.0','publishing':'Review required; candidates do not change market prices'}),('candidates.json',{'updatedAt':utc(),'candidates':candidates})]:
+  for name,value in [('status.json',{'updatedAt':utc(),'sources':scans,'observedListings':observed,'saleCandidates':len(candidates),'version':'1.2.0','publishing':'Review required; candidates do not change market prices'}),('candidates.json',{'updatedAt':utc(),'candidates':candidates})]:
    tmp=self.state/(name+'.tmp');tmp.write_text(json.dumps(value,indent=2));tmp.replace(self.state/name)
  def loop(self):
   while not STOP.is_set():
