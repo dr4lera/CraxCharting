@@ -12,8 +12,8 @@
       ],
       "item_pattern": "/us/item/m[0-9]+/?",
       "search_urls": [
-        "https://www.mercari.com/us/shop/crax/",
-        "https://www.mercari.com/us/shop/craxtoys/"
+        "https://www.mercari.com/search/?itemStatuses=2-3&keyword=crax",
+        "https://www.mercari.com/search/?itemStatuses=2-3&keyword=craxtoys"
       ],
       "seed_items": [
         "https://www.mercari.com/us/item/m16815498181/",
@@ -51,10 +51,13 @@
         "www.poshmark.com"
       ],
       "item_pattern": "/listing/[^/]+/?",
-      "search_urls": [],
+      "search_urls": [
+        "https://poshmark.com/brand/Crax%20Toys"
+      ],
       "seed_items": [
         "https://poshmark.com/listing/CRAX-Toys-Sit-n-Smile-Blind-Box-V2-Boxed-Figure-Inverted-Signed-6b1304e200a65a2e5ffa39c5"
-      ]
+      ],
+      "use_proxy": false
     },
     {
       "name": "Grailed",

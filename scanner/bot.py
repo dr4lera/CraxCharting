@@ -7,13 +7,30 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
-from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.request import Request, build_opener, HTTPRedirectHandler, ProxyHandler
 from urllib.robotparser import RobotFileParser
 
 ROOT=Path(__file__).resolve().parent
 AGENT='CraxCharting/1.0 (public collectible listing monitor)'
 STOP=threading.Event()
 MAX_BYTES=4_000_000
+
+def proxy_url():
+ value=os.environ.get('CRAX_PROXY_URL','')
+ if not value and (ROOT/'.proxy.json').is_file():value=json.loads((ROOT/'.proxy.json').read_text()).get('url','')
+ if value:
+  u=urlsplit(value)
+  if u.scheme not in ('http','https') or not u.hostname or not u.port:raise ValueError('Invalid private proxy configuration')
+ return value
+
+def safe_error(error):
+ message=str(error)
+ value=proxy_url()
+ if value:
+  u=urlsplit(value)
+  for secret in (value,u.password,u.username):
+   if secret:message=message.replace(secret,'[redacted]')
+ return message[:500]
 
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def day():return dt.datetime.now(dt.timezone.utc).astimezone(__import__('zoneinfo').ZoneInfo('America/New_York')).date().isoformat()
@@ -26,17 +43,19 @@ def connection(path):
  ''');return db
 
 class Page(HTMLParser):
- def __init__(self):super().__init__();self.links=[];self.text=[];self.meta={};self.jsonld=[];self.script=False;self.capture=False;self.chunks=[];self.skip=0
+ def __init__(self):super().__init__();self.links=[];self.anchors=[];self.anchor=None;self.anchor_text=[];self.text=[];self.meta={};self.jsonld=[];self.script=False;self.capture=False;self.chunks=[];self.skip=0
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
-  if tag=='a' and a.get('href'):self.links.append(a['href'])
+  if tag=='a' and a.get('href'):self.links.append(a['href']);self.anchor=a['href'];self.anchor_text=[]
   if tag=='meta':self.meta[a.get('property',a.get('name',''))]=a.get('content','')
   if tag in ('style','script'):self.skip+=1
   if tag=='script':self.script=True;self.capture=a.get('type','').split(';')[0]=='application/ld+json';self.chunks=[]
  def handle_data(self,data):
+  if self.anchor and not self.skip:self.anchor_text.append(data)
   if self.script and self.capture:self.chunks.append(data)
   if not self.skip:self.text.append(data)
  def handle_endtag(self,tag):
+  if tag=='a' and self.anchor:self.anchors.append((self.anchor,' '.join(self.anchor_text)));self.anchor=None;self.anchor_text=[]
   if tag=='script':
    if self.capture:
     try:self.jsonld.append(json.loads(''.join(self.chunks)))
@@ -63,6 +82,7 @@ def parse_listing(source,url,html):
  product=next((n for n in all_nodes if n.get('@type')=='Product' or isinstance(n.get('@type'),list) and 'Product' in n['@type']),{})
  title=product.get('name') or p.meta.get('og:title','');title=str(title).strip()
  if not re.search(r'crax|symbioti|supercrax|fantasticrax',title,re.I):return None
+ if re.search(r'vintage|antique|cracker|picnic|candle|shirt|gucci|pendant|diamond|taxidermy|snack|biscuit',title,re.I):return None
  visible=' '.join(p.text);offers=product.get('offers',{});offers=offers[0] if isinstance(offers,list) and offers else offers
  if not isinstance(offers,dict):offers={}
  # Explicit transaction-status UI only. "Sold out" in a seller title is not evidence.
@@ -94,7 +114,8 @@ class Collector:
   if wait>0 and STOP.wait(wait):raise Blocked('Stopping')
   self.previous_request[u.hostname]=time.monotonic()
   try:
-   with build_opener(SafeRedirect(source['hosts'])).open(Request(url,headers={'User-Agent':AGENT,'Accept':'text/html,application/json;q=0.8,text/plain;q=0.5'}),timeout=25) as response:
+   proxy=proxy_url() if source.get('use_proxy',True) else '';handlers=[SafeRedirect(source['hosts'])]+([ProxyHandler({'http':proxy,'https':proxy})] if proxy else [])
+   with build_opener(*handlers).open(Request(url,headers={'User-Agent':AGENT,'Accept':'text/html,application/json;q=0.8,text/plain;q=0.5'}),timeout=25) as response:
     final=urlsplit(response.url)
     if final.hostname not in source['hosts'] or final.scheme!='https':raise Blocked('Redirect outside source allowlist')
     raw=response.read(MAX_BYTES+1)
@@ -126,15 +147,15 @@ class Collector:
     urls=set(source.get('seed_items',[]))
     for search in source.get('search_urls',[]):
      self.permitted(source,search);p=Page();p.feed(self.fetch(source,search))
-     urls.update(v for href in p.links if (v:=item_url(source,urljoin(search,href))))
+     urls.update(v for href,title in p.anchors if re.search(r'crax|symbioti|fantasticrax|supercrax',title,re.I) and not re.search(r'vintage|antique|cracker|picnic|candle|shirt|gucci|pendant|diamond|taxidermy|snack|biscuit',title,re.I) and (v:=item_url(source,urljoin(search,href))))
     if not urls:raise Blocked('No item links found; page may require JavaScript. No empty-success reported.')
     for url in sorted(urls)[:int(self.config.get('max_items_per_scan',80))]:
      if STOP.is_set():break
      self.permitted(source,url);record=parse_listing(source,url,self.fetch(source,url))
-     if record:self.observe(record);count+=1
+     if record:self.observe(record);count+=1;logging.info('%s observed %s %s',source['name'],record['status'],record['title'])
     success=utc()
   except Blocked as e:status='blocked';error=str(e)
-  except Exception as e:status='error';error=type(e).__name__+': '+str(e)[:240]
+  except Exception as e:status='error';error=type(e).__name__+': '+safe_error(e)
   next_at=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=max(3600,int(self.config.get('interval_seconds',21600))))).isoformat();db=connection(self.db_path)
   with db:db.execute('insert into scans values(?,?,?,?,?,?,?) on conflict(source) do update set status=excluded.status,checked_at=excluded.checked_at,last_success_at=excluded.last_success_at,next_scan_at=excluded.next_scan_at,error=excluded.error,discovered=excluded.discovered',(source['name'],status,utc(),success,next_at,error,count))
   db.close();self.export();logging.info('%s scan=%s observed=%s %s',source['name'],status,count,error)
@@ -143,7 +164,7 @@ class Collector:
   for row in candidates:
    for key in ('first_found_at','first_sold_seen_at'):
     row[key.replace('_at','_date')]=dt.datetime.fromisoformat(row[key]).astimezone(__import__('zoneinfo').ZoneInfo('America/New_York')).date().isoformat() if row[key] else None
-  for name,value in [('status.json',{'updatedAt':utc(),'sources':scans,'observedListings':observed,'saleCandidates':len(candidates),'version':'1.0.1','publishing':'Review required; candidates do not change market prices'}),('candidates.json',{'updatedAt':utc(),'candidates':candidates})]:
+  for name,value in [('status.json',{'updatedAt':utc(),'sources':scans,'observedListings':observed,'saleCandidates':len(candidates),'version':'1.1.0','publishing':'Review required; candidates do not change market prices'}),('candidates.json',{'updatedAt':utc(),'candidates':candidates})]:
    tmp=self.state/(name+'.tmp');tmp.write_text(json.dumps(value,indent=2));tmp.replace(self.state/name)
  def loop(self):
   while not STOP.is_set():
