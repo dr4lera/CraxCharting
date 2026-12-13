@@ -16,9 +16,9 @@ export function validateReport(r,catalog,now=new Date()){
  const source_url=listingURL(r.source_url,r.marketplace);if(source_url.length>2000)throw Error('Listing link is too long.');
  return {...r,source_url};
 }
-export function sourceLabel(row){return row.community?row.marketplace+' · DIE reviewed':'eBay';}
+export function sourceLabel(row){return row.community?row.marketplace+' · Reviewed sale':'eBay';}
 export function mergeApprovedSales(base,reports,catalog){
  const seen=new Set(base.map(r=>{try{return listingURL(r.url,'eBay');}catch{return r.url;}}));const joined=[...base];
- for(const r of reports){if(r.status!=='approved')continue;try{const v=validateReport({...r,price:Number(r.price)},catalog);if(seen.has(v.source_url))continue;seen.add(v.source_url);joined.push({id:'community:'+r.id,toyId:r.toy_id,condition:r.condition,price:v.price,soldAt:r.sold_at,currency:'USD',verified:true,exactPrice:true,priceStatus:'exact',matchStatus:'reviewed',quantitySold:1,url:v.source_url,marketplace:r.marketplace,community:true,autographed:!!r.signed,title:r.marketplace+' community-reported sale',reviewNote:'Reviewed by DIE · '+r.marketplace});}catch{/* Reject malformed public feed records without affecting the static feed. */}}
+ for(const r of reports){if(r.status!=='approved')continue;try{const v=validateReport({...r,price:Number(r.price)},catalog);if(seen.has(v.source_url))continue;seen.add(v.source_url);joined.push({id:'community:'+r.id,toyId:r.toy_id,condition:r.condition,price:v.price,soldAt:r.sold_at,currency:'USD',verified:true,exactPrice:true,priceStatus:'exact',matchStatus:'reviewed',quantitySold:1,url:v.source_url,marketplace:r.marketplace,community:true,autographed:!!r.signed,title:r.marketplace+' community-reported sale',reviewNote:'Reviewed sale · '+r.marketplace});}catch{/* Reject malformed public feed records without affecting the static feed. */}}
  return joined;
 }

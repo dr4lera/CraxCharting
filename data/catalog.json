@@ -177,7 +177,13 @@
       },
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/sns2-silver.webp"
+      "lockerImage": "assets/locker/sns2-silver.webp",
+      "productionRun": 144,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX Silver SECRET Art Toy Figure Limited 1/144 w/ COA",
+        "url": "https://www.ebay.com/itm/840188305708"
+      }
     },
     {
       "id": "spidey-crax",
@@ -438,7 +444,13 @@
       "catalogStatus": "photo-matched",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
-      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12"
+      "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX Killa Crax Secret Rare Limited Edition Vinyl Art Toy Figure 30/150",
+        "url": "https://www.ebay.com/itm/820382757252"
+      }
     },
     {
       "id": "domino-crax-dcon-2026",
@@ -727,7 +739,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/supercrax-chase.webp"
+      "lockerImage": "assets/locker/supercrax-chase.webp",
+      "productionRun": 100,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Super Crax Toy Chase Variant 81/100",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=450&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "fantasticrax-regular",
@@ -772,7 +790,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/fantasticrax-chase.webp"
+      "lockerImage": "assets/locker/fantasticrax-chase.webp",
+      "productionRun": 100,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX TOYS Fantaticrax Limited Edition Chase Version #51/100",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "plumber-crax-regular",
@@ -818,7 +842,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/plumber-crax-chase.webp"
+      "lockerImage": "assets/locker/plumber-crax-chase.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "PLUMBER CRAX TOY # 103/150 - BRAND NEW IN HAND \u2705",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "plumber-trax-regular",
@@ -864,7 +894,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/plumber-trax-chase.webp"
+      "lockerImage": "assets/locker/plumber-trax-chase.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CraxToys \u201cPlumber TRAX\u201d Luigi Inspired First Edition SECRET RARE* 1/150",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=craxtoys&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "world-cup-crax-gold",
@@ -887,7 +923,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/world-cup-crax-gold.webp"
+      "lockerImage": "assets/locker/world-cup-crax-gold.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX TOYS Secret Rare Gold World Cup Soccer Figurine Boxed Collectible 142/150",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=250&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "og-trax-chase",
@@ -910,7 +952,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/og-trax-chase.webp"
+      "lockerImage": "assets/locker/og-trax-chase.webp",
+      "productionRun": 100,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "SECRET RARE SHINY Crax Toys (CHASE) TRAX OG EDITION 13\" Inch LE 54/100 US Seller",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=400&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "spyda-trax-noir-chase",
@@ -933,7 +981,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/spyda-trax-noir-chase.webp"
+      "lockerImage": "assets/locker/spyda-trax-noir-chase.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX Toys Spyda Trax CHASE OG Spider-Man Noir 137/150 (BLACK ONLY)",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "spooky-crax-bloody",
@@ -957,7 +1011,13 @@
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
       "sourceImage": "assets/spooky-crax-bloody-source-v2.jpg",
-      "lockerImage": "assets/locker/spooky-crax-bloody-mask.webp"
+      "lockerImage": "assets/locker/spooky-crax-bloody-mask.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Crax Toys Spooky Crax SECRET RARE BLOODY CHASE 42/150 with COA IN HAND!!!",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "vice-city-crax-chase",
@@ -980,7 +1040,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/vice-city-crax-chase.webp"
+      "lockerImage": "assets/locker/vice-city-crax-chase.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX Vice City Limited Edition Figurine Boxed w/ Certificate 048/150",
+        "url": "https://www.ebay.com/itm/366836094344"
+      }
     },
     {
       "id": "domino-crax-chase",
@@ -1027,7 +1093,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/lucky-gold-crax.webp"
+      "lockerImage": "assets/locker/lucky-gold-crax.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX TOY LUCKY CRAX TOY - DISCORD EXCLUSIVE 81 Out Of 150 Pieces In Hand",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "vegas-crax-2025",
@@ -1050,7 +1122,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/vegas-crax-2025.webp"
+      "lockerImage": "assets/locker/vegas-crax-2025.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Crax Hangover DCON Exclusive #34/150",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "vegas-crax-2026",
@@ -1076,7 +1154,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/vegas-crax-2026.webp"
+      "lockerImage": "assets/locker/vegas-crax-2026.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX DesignerCon 2026 Exclusive Signed Limited Edition Figurine 005/150",
+        "url": "https://www.ebay.com/itm/377644634334"
+      }
     },
     {
       "id": "vegas-crax-2026-chase",
@@ -1101,7 +1185,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/vegas-crax-2026-chase.webp"
+      "lockerImage": "assets/locker/vegas-crax-2026-chase.webp",
+      "productionRun": 50,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX DesignerCon Exclusive 2026 Autographed Limited Edition 11/50 Silver Raider",
+        "url": "https://www.ebay.com/itm/377644642171"
+      }
     },
     {
       "id": "blindbox1-inverted",
@@ -1124,7 +1214,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/blindbox1-inverted.webp"
+      "lockerImage": "assets/locker/blindbox1-inverted.webp",
+      "productionRun": 75,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "*RARE* Mystery Crax - Inverted ONLY 75 MADE 10 inch",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "blindbox1-gold",
@@ -1147,7 +1243,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/blindbox1-gold.webp"
+      "lockerImage": "assets/locker/blindbox1-gold.webp",
+      "productionRun": 50,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "CRAX TOY BLIND BOX VOL.1 IN GOLD COLOR WAY! HYPER RARE ONLY 50 Made!",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=300&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "jumbo-crax-og-1000%",
@@ -1170,7 +1272,13 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/jumbo-crax-og-1000.webp"
+      "lockerImage": "assets/locker/jumbo-crax-og-1000.webp",
+      "productionRun": 125,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "OG CRAX JUMBO 81/125",
+        "url": "https://www.ebay.com/itm/198669341475"
+      }
     },
     {
       "id": "blindbox1-pink",
@@ -1347,7 +1455,13 @@
       "catalogStatus": "photo-matched",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/dcon-la-blue.webp"
+      "lockerImage": "assets/locker/dcon-la-blue.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Crax Toys DCON Pasadena Exclusive LA Blue 5/150 Designer 10\u201d Figure And Pillow",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "dcon-la-sunset",
@@ -1371,7 +1485,13 @@
       "catalogStatus": "photo-matched",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/dcon-la-sunset.webp"
+      "lockerImage": "assets/locker/dcon-la-sunset.webp",
+      "productionRun": 50,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Crax Toys Los Angeles Design Con #42/50",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "dcon-la-chase",
@@ -1474,7 +1594,13 @@
       "catalogStatus": "photo-matched",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/black-spyda-crax-chase.webp"
+      "lockerImage": "assets/locker/black-spyda-crax-chase.webp",
+      "productionRun": 150,
+      "productionRunEvidence": {
+        "basis": "Curated marketplace listing evidence; not inferred from pull odds",
+        "title": "Crax Toys Black Spyda Crax CHASE 1/150 Limited Edition CHASE *IN HAND*",
+        "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=450&limit=50&tabName=SOLD&tz=America%2FNew_York"
+      }
     },
     {
       "id": "sns1-full-seven-set",

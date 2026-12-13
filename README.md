@@ -89,3 +89,11 @@ The Community sales tab accepts completed listing links from eBay, Mercari, Depo
 Mercari/Depop automated market-wide sales feeds are not connected. Depop's official Selling API requires partner access and exposes authorized shop operations; it is not an unrestricted market-wide sold-price feed. Community reports support these apps now. eBay collection continues through the existing scheduled workflow.
 
 Validation: `node --test tests/*.test.js`; `supabase/community-isolation-check.sql` was run successfully against the live project on 2026-12-12, with every fixture rolled back. It checks non-reviewer isolation, blocked direct writes, DIE approval and anonymous approved-feed access. No persistent QA accounts were created.
+
+### Collection ranks
+
+Ranks are computed from each collector's own complete locker, across boxes, without changing market values or requiring ownership verification. The six ranks are Newbie (stone), Crax Owner (bronze, 1 figure), Crax Head (silver, 4 figures or 1 rare), Crax Collector (gold, 8 figures or 2 rare), Rare Crax (platinum, every indexed /50 and /150 figure plus Sit n Smile Silver), and Crax God (holographic crystal, every canonical indexed figure). A rare figure has a curated documented production run of 150 or fewer; Silver Sit n Smile is explicitly included. Production-run evidence is stored with catalog entries rather than inferred from live titles or blind-box pull odds. Unknown runs do not qualify automatically.
+
+Quantity counts toward the Head/Collector thresholds, while set completion requires distinct variants. Aliases resolve to the canonical figure; signed/unsigned or different-condition copies do not create new variants. Named sets with explicit gallery contents count those members. Unidentified sealed boxes/cases, plush and research-queue entries do not imply identified figure ownership. The rank guide lists missing variants and the current catalog scope. Badges reuse the page's face outline without lettering; crystal motion respects reduced-motion settings.
+
+The public Community sales UI uses neutral reviewer wording and the button **Submit for review**. Regular accounts see only their own reports/statuses; the review desk and moderation controls remain conditional on the backend reviewer check. Reviewer authorization remains bound to the existing designated account UUID.
