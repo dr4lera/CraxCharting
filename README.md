@@ -79,3 +79,13 @@ The add form preserves signature, quantity, cost and box while changing conditio
 Bloody Spooky Chase now uses the actual mask-holding figure photo, matching the owner’s reference; SymbiotiCRAX uses the actual resin figure photo. Their inaccurate prepared cutouts were removed.
 
 The corrected Bloody Spooky Chase and SymbiotiCRAX images now have transparent backgrounds. Their poses and accessories are retained, including the bloody mask, and the SymbiotiCRAX card serial is blurred. These are used for catalog images and locker cards.
+
+### Community sale reports
+
+Apply `supabase/community-sales.sql` after the base schema. It binds review privileges to DIE's existing account UUID, not mutable profile names or unverified emails. Private report rows are visible only to their submitter and DIE. Only the submit RPC may create pending reports, and only the reviewer RPC may approve or reject them. Review decisions have a private audit trail. No collection permissions are broadened.
+
+The Community sales tab accepts completed listing links from eBay, Mercari, Depop, Whatnot, Poshmark, Grailed and other HTTPS marketplaces. Reports require an exact catalog variant, USD price, sold date and condition. No screenshot upload is currently provided. Pending/rejected reports and private collection costs never affect values. Approved reports are loaded from Supabase on page load or Refresh reports, labeled by app and DIE review, and merged into charts/values. Existing eBay item links are deduplicated. Rejecting an approved report removes it from the next feed refresh. This community feed is separate from the static eBay importer, so scheduled eBay updates cannot overwrite it.
+
+Mercari/Depop automated market-wide sales feeds are not connected. Depop's official Selling API requires partner access and exposes authorized shop operations; it is not an unrestricted market-wide sold-price feed. Community reports support these apps now. eBay collection continues through the existing scheduled workflow.
+
+Validation: `node --test tests/*.test.js`; `supabase/community-isolation-check.sql` was run successfully against the live project on 2026-12-12, with every fixture rolled back. It checks non-reviewer isolation, blocked direct writes, DIE approval and anonymous approved-feed access. No persistent QA accounts were created.
