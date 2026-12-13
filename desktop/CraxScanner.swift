@@ -27,10 +27,10 @@ func safariScript(_ text:String)->String? {
     var error:NSDictionary?
     let result=NSAppleScript(source:text)?.executeAndReturnError(&error)
     if let error=error {FileHandle.standardError.write(Data("Safari automation needs permission or a readable page (\(error[NSAppleScript.errorNumber] ?? "error")).".utf8));return nil}
-    return result?.stringValue
+    return result?.stringValue ?? ""
 }
-if let command=CommandLine.arguments.dropFirst().first,command.hasPrefix("--safari-") {
-    let args=Array(CommandLine.arguments.dropFirst(2));var code=""
+func safariOperation(_ command:String,_ args:[String])->String? {
+    var code=""
     if command=="--safari-create",let url=args.first,safariAllowed(url) {
         code="tell application \"Safari\"\nmake new document with properties {URL:"+appleQuote(url)+"}\nreturn id of front window\nend tell"
     }else if args.count>=1,let id=Int(args[0]) {
@@ -38,18 +38,22 @@ if let command=CommandLine.arguments.dropFirst().first,command.hasPrefix("--safa
         if command=="--safari-navigate",args.count==2,safariAllowed(args[1]) {code="tell application \"Safari\" to set URL of current tab of \(window) to "+appleQuote(args[1])}
         else {
             let check="tell application \"Safari\" to get URL of current tab of \(window)"
-            guard let current=safariScript(check),safariAllowed(current) else{exit(2)}
+            guard let current=safariScript(check),safariAllowed(current) else{return nil}
             if command=="--safari-close" {code="tell application \"Safari\"\nif (count of tabs of \(window)) is 1 then close \(window)\nend tell"}
             else if ["--safari-text","--safari-source","--safari-url"].contains(command) {let property=command=="--safari-text" ? "text" : command=="--safari-source" ? "source" : "URL";code="tell application \"Safari\" to get \(property) of current tab of \(window)"}
         }
     }
-    guard !code.isEmpty,let output=safariScript(code) else{exit(2)}
+    guard !code.isEmpty else{return nil}
+    return safariScript(code)
+}
+if let command=CommandLine.arguments.dropFirst().first,command.hasPrefix("--safari-") {
+    guard let output=safariOperation(command,Array(CommandLine.arguments.dropFirst(2))) else{exit(2)}
     FileHandle.standardOutput.write(Data(output.utf8));exit(0)
 }
 
 final class ScannerApp: NSObject, NSApplicationDelegate {
     let folder=FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/Application Support/CraxScanner")
-    var statusItem:NSStatusItem!;var window:NSWindow!;var text:NSTextView!;var process:Process?;var timer:Timer?;var indicator:NSProgressIndicator!;var quitting=false
+    var statusItem:NSStatusItem!;var window:NSWindow!;var text:NSTextView!;var process:Process?;var timer:Timer?;var indicator:NSProgressIndicator!;var quitting=false;var bridgeTimer:Timer?
     func applicationDidFinishLaunching(_ notification:Notification) {
         try? FileManager.default.createDirectory(at:folder,withIntermediateDirectories:true)
         statusItem=NSStatusBar.system.statusItem(withLength:NSStatusItem.variableLength)
@@ -59,9 +63,22 @@ final class ScannerApp: NSObject, NSApplicationDelegate {
             let item=NSMenuItem(title:title,action:action,keyEquivalent:"");item.target=self;menu.addItem(item)
         }
         statusItem.menu=menu
+        try? FileManager.default.createDirectory(at:folder.appendingPathComponent("bridge"),withIntermediateDirectories:true,attributes:[.posixPermissions:0o700])
+        bridgeTimer=Timer.scheduledTimer(withTimeInterval:0.25,repeats:true){[weak self] _ in self?.bridgeRequests()}
         buildWindow();startWorker();refresh()
         timer=Timer.scheduledTimer(withTimeInterval:3,repeats:true){[weak self] _ in self?.refresh()}
         if !CommandLine.arguments.contains("--background"){showWindow()}
+    }
+    func bridgeRequests() {
+        let dir=folder.appendingPathComponent("bridge")
+        for file in (try? FileManager.default.contentsOfDirectory(at:dir,includingPropertiesForKeys:nil)) ?? [] where file.pathExtension=="request" {
+            guard let data=try? Data(contentsOf:file),let request=try? JSONSerialization.jsonObject(with:data) as? [String:Any],let action=request["action"] as? String,let args=request["args"] as? [String],let created=request["created"] as? Double else{try? FileManager.default.removeItem(at:file);continue}
+            try? FileManager.default.removeItem(at:file)
+            if Date().timeIntervalSince1970-created>100 {continue}
+            let output=safariOperation("--safari-"+action,args)
+            let response:[String:Any]=output.map{["ok":true,"output":$0]} ?? ["ok":false,"error":"Safari access unavailable. Allow CraxScanner in System Settings > Privacy & Security > Automation."]
+            if let encoded=try? JSONSerialization.data(withJSONObject:response) {try? encoded.write(to:file.deletingPathExtension().appendingPathExtension("response"),options:.atomic)}
+        }
     }
     func buildWindow() {
         window=NSWindow(contentRect:NSRect(x:0,y:0,width:640,height:500),styleMask:[.titled,.closable,.miniaturizable,.resizable],backing:.buffered,defer:false)

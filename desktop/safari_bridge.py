@@ -1,5 +1,5 @@
 """Normal Safari Apple Events through the signed native app. No injected JavaScript."""
-import datetime as dt,json,re,subprocess,time,html as html_tools
+import datetime as dt,json,re,subprocess,time,html as html_tools,os,uuid
 from pathlib import Path
 from urllib.parse import quote,urlsplit,urljoin,parse_qs
 from html.parser import HTMLParser
@@ -7,6 +7,21 @@ from core import canonical,parse_ui,ZONE
 class Safari:
  def __init__(self,executable):self.executable=str(executable);self.window=None
  def call(self,action,*args):
+  if os.environ.get('CRAX_PARENT_PID'):
+   folder=Path(os.environ.get('CRAX_APP_STATE',str(Path.home()/'Library/Application Support/CraxScanner')))/'bridge';folder.mkdir(mode=0o700,parents=True,exist_ok=True)
+   key=uuid.uuid4().hex;request=folder/(key+'.request');response=folder/(key+'.response');temp=folder/(key+'.tmp')
+   temp.write_text(json.dumps({'action':action,'args':list(map(str,args)),'created':time.time()}));temp.chmod(0o600);temp.replace(request)
+   try:
+    deadline=time.monotonic()+90
+    while time.monotonic()<deadline:
+     if response.exists():
+      result=json.loads(response.read_text())
+      if not result.get('ok'):raise RuntimeError(result.get('error','Safari permission required'))
+      return result['output']
+     time.sleep(.15)
+    raise RuntimeError('Safari did not respond; check the app’s Automation permission')
+   finally:
+    request.unlink(missing_ok=True);response.unlink(missing_ok=True)
   p=subprocess.run([self.executable,'--safari-'+action,*map(str,args)],capture_output=True,text=True,timeout=45)
   if p.returncode and not(action in ('navigate','close') and p.returncode==2 and not p.stderr.strip()):raise RuntimeError('Safari permission or page access needs attention: '+p.stderr.strip()[:150])
   return p.stdout
