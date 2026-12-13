@@ -73,7 +73,7 @@ def match_preliminary(t):
   if '/50' in low and 'silver raider' not in low:return 'dcon-la-chase'
   if '2026' in low and 'vegas' in low:return 'vegas-crax-2026-chase' if any(z in low for z in ['chase','secret','/50']) else 'vegas-crax-2026'
   if '2025' in low and 'vegas' in low or 'tyson' in low:return 'vegas-crax-2025'
- if any(w in low for w in ['second gen','second edition','500 made','second edition']):return 'spidey-crax-second'
+ if re.search(r'spidey|spidy|spider|spydacrax',low) and 'trax' not in low and any(w in low for w in ['second gen','second edition','500 made']):return 'spidey-crax-second'
  if 'super crax' in low or 'superman' in low:return 'supercrax-chase' if 'chase' in low else 'supercrax-regular'
  if 'fantaticrax' in low:return 'fantasticrax-chase' if 'chase' in low else 'fantasticrax-regular'
  if 'original crax' in low or 'very first edition' in low or 'og crax limited' in low:return 'og-crax-first'

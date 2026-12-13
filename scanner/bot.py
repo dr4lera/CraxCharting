@@ -193,9 +193,16 @@ class Collector:
 def serve(collector,port):
  class Handler(BaseHTTPRequestHandler):
   def do_GET(self):
-   name={'/':'status.json','/health':'status.json','/status.json':'status.json','/candidates.json':'candidates.json'}.get(urlsplit(self.path).path)
+   name={'/':'status.json','/health':'status.json','/status.json':'status.json','/candidates.json':'candidates.json','/laptop-feed.json':'laptop-feed.json'}.get(urlsplit(self.path).path)
    if not name:self.send_error(404);return
-   data=(collector.state/name).read_bytes();self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+   if name=='candidates.json':
+    from laptop_feed import candidates
+    feed=json.loads((collector.state/name).read_text());rows={r['url']:r for r in feed['candidates']};rows.update({r['url']:r for r in candidates(collector.state)});feed['candidates']=list(rows.values());data=json.dumps(feed).encode()
+   elif name=='laptop-feed.json':
+    path=collector.state/name
+    data=path.read_bytes() if path.is_file() and path.stat().st_size<=8_000_000 else b'{"version":1,"ebay":{"sales":[]},"marketplace":{"sales":[]}}'
+   else:data=(collector.state/name).read_bytes()
+   self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def log_message(self,*args):pass
  server=ThreadingHTTPServer(('0.0.0.0',port),Handler)
  def shutdown_when_stopped():STOP.wait();server.shutdown()

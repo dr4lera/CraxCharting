@@ -1,6 +1,8 @@
 # Laptop browser collection
 
-The existing **Refresh CraxCharting marketplace sales** Codex automation runs every six hours. Its browser route uses normal Safari through CUA on this Mac; keep the Mac awake, online, and Codex running. This is a device fallback, not a standalone server daemon. No cookie/session export, private browser API extraction, proxy rotation, stealth modification, or challenge solving is needed.
+**Superseded for routine scans:** the owner requested zero AI usage. The Codex automation is now deleted; the standalone app described in [desktop/README.md](../desktop/README.md) runs scheduled Python/browser checks and starts at sign-in. The CUA workflow below is retained only as manual reference.
+
+The former **Refresh CraxCharting marketplace sales** Codex automation ran every six hours. Its browser route uses normal Safari through CUA on this Mac; keep the Mac awake, online, and Codex running. This is a device fallback, not a standalone server daemon. No cookie/session export, private browser API extraction, proxy rotation, stealth modification, or challenge solving is needed.
 
 ## Source routing
 

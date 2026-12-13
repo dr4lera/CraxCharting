@@ -1,3 +1,4 @@
+import {mergeLaptopFeed,laptopOffers} from './laptop-feed.js';
 import {marketplaceSales,historyPriority} from './marketplace.js';
 import {TIERS,collectionRank} from './rarity.js';
 import {MARKETPLACES,listingURL,validateReport,sourceLabel,mergeApprovedSales} from './community.js';
@@ -70,6 +71,9 @@ $('#lockerSearch').addEventListener('input',renderCollection);$('#lockerSort').o
 $('#deleteBox').onclick=async()=>{try{if(!activeBox||boxes.length<2||holdings.some(h=>h.boxId===activeBox))throw Error('Only an empty box can be deleted, and one box must remain.');if(session){if(!cloudReady)throw Error('Wait for your collection to load.');await api('/rest/v1/collection_boxes?id=eq.'+activeBox+'&user_id=eq.'+session.user.id,{method:'DELETE',token:await token()});activeBox='';await loadCloud();}else{boxes=boxes.filter(b=>b.id!==activeBox);activeBox='';await persist();render();}$('#boxStatus').textContent='Empty box removed.';}catch(e){$('#boxStatus').textContent=e.message;}};
 
 $('#retryCloud').onclick=async()=>{try{await loadCloud();}catch{}};
+
+async function loadLaptopFeed(){try{const response=await fetch('https://fwdww91qqb.apps.bot-hosting.cloud/laptop-feed.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)return;const live=await response.json(),combined=mergeLaptopFeed(baseSales,live,catalog),offers=laptopOffers(live,catalog),changed=JSON.stringify(combined)!==JSON.stringify(baseSales);let offerChanged=false;if(offers&&Date.parse(offers.updatedAt)>Date.parse(listingsUpdated||0)){listings=offers.listings;listingsUpdated=offers.updatedAt;offerChanged=true;}if(changed){baseSales=combined;if(Number.isFinite(Date.parse(live.updatedAt))&&Date.parse(live.updatedAt)<=Date.now())$('#notice').textContent=$('#notice').textContent.replace(/^Sales updated [^.]+\./,'Sales updated '+date(live.updatedAt)+'.');await refreshCommunity();}else if(offerChanged){render();if($('#detail').open)detail();}}catch{/* Preserve last known data; failures stay off the public site. */}}
+loadLaptopFeed();setInterval(()=>{if(document.visibilityState==='visible')loadLaptopFeed();},300000);
 
 async function refreshCommunity(){
  if(!configured)return;const epoch=++communityEpoch,user=session?.user.id;$('#communityStatus').textContent='Loading reports…';

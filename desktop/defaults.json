@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "enabled": true,
+  "times": [
+    "00:15",
+    "06:15",
+    "12:15",
+    "18:15"
+  ],
+  "timezone": "America/New_York",
+  "request_delay_seconds": 15,
+  "max_items_per_source": 100,
+  "enable_ebay": true,
+  "browser": "Safari"
+}
