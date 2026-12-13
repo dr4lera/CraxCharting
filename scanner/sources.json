@@ -1,0 +1,82 @@
+{
+  "interval_seconds": 21600,
+  "request_delay_seconds": 15,
+  "max_items_per_scan": 80,
+  "sources": [
+    {
+      "name": "Mercari",
+      "enabled": true,
+      "hosts": [
+        "www.mercari.com",
+        "mercari.com"
+      ],
+      "item_pattern": "/us/item/m[0-9]+/?",
+      "search_urls": [
+        "https://www.mercari.com/us/shop/crax/",
+        "https://www.mercari.com/us/shop/craxtoys/"
+      ],
+      "seed_items": [
+        "https://www.mercari.com/us/item/m16815498181/",
+        "https://www.mercari.com/us/item/m30957425658/"
+      ]
+    },
+    {
+      "name": "Depop",
+      "enabled": false,
+      "reason": "Public-page collection not validated; partner access or seller exports needed",
+      "hosts": [
+        "www.depop.com",
+        "depop.com"
+      ],
+      "item_pattern": "/products/[^/]+/?",
+      "search_urls": []
+    },
+    {
+      "name": "Whatnot",
+      "enabled": false,
+      "reason": "Public sold-price discovery not validated; purchase/sales exports supported separately",
+      "hosts": [
+        "www.whatnot.com",
+        "whatnot.com"
+      ],
+      "item_pattern": "/listing/[^/]+/?",
+      "search_urls": []
+    },
+    {
+      "name": "Poshmark",
+      "enabled": true,
+      "reason": "Public listing monitoring; sold candidates still require final-price review",
+      "hosts": [
+        "poshmark.com",
+        "www.poshmark.com"
+      ],
+      "item_pattern": "/listing/[^/]+/?",
+      "search_urls": [],
+      "seed_items": [
+        "https://poshmark.com/listing/CRAX-Toys-Sit-n-Smile-Blind-Box-V2-Boxed-Figure-Inverted-Signed-6b1304e200a65a2e5ffa39c5"
+      ]
+    },
+    {
+      "name": "Grailed",
+      "enabled": false,
+      "reason": "Final transaction-price collection not validated",
+      "hosts": [
+        "www.grailed.com",
+        "grailed.com"
+      ],
+      "item_pattern": "/listings/[^/]+/?",
+      "search_urls": []
+    },
+    {
+      "name": "eBay",
+      "enabled": false,
+      "reason": "Existing signed-in device Research schedule remains separate; no hosted API credentials connected",
+      "hosts": [
+        "www.ebay.com",
+        "ebay.com"
+      ],
+      "item_pattern": "/itm/[^/]+/?",
+      "search_urls": []
+    }
+  ]
+}
