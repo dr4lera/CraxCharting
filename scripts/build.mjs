@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 export async function buildSite(output=resolve('_site')) {
  const root=fileURLToPath(new URL('../',import.meta.url));
- const hash=createHash('sha256');for(const file of ['index.html','style.css','app.js','config.js','collection.js','listings.js','market.js','community.js','rarity.js','assets/crax-rank-face.svg','data/catalog.json','data/sales.json','data/listings.json'])hash.update(await readFile(resolve(root,file)));const version=hash.digest('hex').slice(0,12);
+ const hash=createHash('sha256');for(const file of ['index.html','style.css','app.js','config.js','collection.js','listings.js','market.js','community.js','rarity.js','marketplace.js','data/marketplace-sales.json','assets/crax-rank-face.svg','data/catalog.json','data/sales.json','data/listings.json'])hash.update(await readFile(resolve(root,file)));const version=hash.digest('hex').slice(0,12);
  await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
  const seen=new Set();
  async function moduleFile(name){

@@ -1,0 +1,39 @@
+{
+  "updatedAt": "2026-12-12",
+  "sales": [
+    {
+      "id": "mercari:m16815498181",
+      "toyId": "world-cup-crax",
+      "marketplace": "Mercari",
+      "title": "World Cup Crax Toy",
+      "condition": "unknown",
+      "currency": "USD",
+      "price": 97.14,
+      "shipping": 0,
+      "soldAt": null,
+      "firstFoundAt": "2026-12-12",
+      "dateBasis": "found",
+      "starterBackfill": true,
+      "listingStatus": "sold",
+      "url": "https://www.mercari.com/us/item/m16815498181/",
+      "evidenceNote": "Item sold button and sold-out status checked on the listing. Orange-shirt regular figure photo matched; not Gold Chase. Displayed sold-listing price excludes the separate buyer-protection fee. Page shows Posted 08/09/26, not a sale date. Packaging condition is not confirmed by the New label."
+    },
+    {
+      "id": "mercari:m30957425658",
+      "toyId": "killer-crax",
+      "marketplace": "Mercari",
+      "title": "Crax Toys Killer Crax Jason Voorhees Brand New Sealed In Hand",
+      "condition": "sealed",
+      "currency": "USD",
+      "price": 240,
+      "shipping": 0,
+      "soldAt": null,
+      "firstFoundAt": "2026-12-12",
+      "dateBasis": "found",
+      "starterBackfill": true,
+      "listingStatus": "sold",
+      "url": "https://www.mercari.com/us/item/m30957425658/",
+      "evidenceNote": "Item sold button and sold-out status checked on the listing. Green outfit regular Killa photo matched; not black-outfit chase. Sealed condition stated in title. Displayed sold-listing price excludes the separate buyer-protection fee. Page shows Posted 11/12/26, not a sale date."
+    }
+  ]
+}
