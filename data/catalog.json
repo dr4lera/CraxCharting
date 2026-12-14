@@ -969,8 +969,8 @@
       "source": "https://www.mercari.com/us/item/m53716879794/",
       "verified": false,
       "retail": null,
-      "image": "assets/spyda-trax-noir-chase.jpg",
-      "photoSource": "https://www.ebay.com/itm/366687508949",
+      "image": "assets/locker/spyda-trax-noir-chase-real.png",
+      "photoSource": "https://www.ebay.com/itm/800958418965",
       "format": "figure",
       "aliases": [],
       "msrp": 250,
@@ -982,13 +982,14 @@
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",
       "edition": "First",
       "editionBasis": "User-confirmed: only red Spidey has a second edition; 2026-12-12",
-      "lockerImage": "assets/locker/spyda-trax-noir-chase.webp",
+      "lockerImage": "assets/locker/spyda-trax-noir-chase-real.png",
       "productionRun": 150,
       "productionRunEvidence": {
         "basis": "Curated marketplace listing evidence; not inferred from pull odds",
         "title": "CRAX Toys Spyda Trax CHASE OG Spider-Man Noir 137/150 (BLACK ONLY)",
         "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=200&limit=50&tabName=SOLD&tz=America%2FNew_York"
-      }
+      },
+      "photoOriginal": "assets/spyda-trax-noir-chase-real-source.jpg"
     },
     {
       "id": "spooky-crax-bloody",
