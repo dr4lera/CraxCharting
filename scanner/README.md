@@ -21,3 +21,26 @@ Depop has six observed figure links saved as a scheduled watchlist. Product-page
 Previously observed HTTP-source listings remain watched when they disappear from search results, so an active-to-sold transition can be detected. A per-scan item limit rotates the oldest checks first. State survives process restarts. Preserve `state/` when upgrading. Run all Python checks with `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scanner -p 'test_*.py'`.
 
 Public-search transport reference: [Algolia search API](https://www.algolia.com/doc/rest-api/search/search) and [search-only key guidance](https://www.algolia.com/doc/guides/security/api-keys). The adapter uses only the key labeled `publicSearchKey` in Grailed’s unauthenticated public page configuration.
+
+### eBay production activation
+
+`/ebay/account-deletion` answers the SHA-256 challenge using the exact HTTPS
+endpoint and private verification token in `.ebay.json`. POST notifications enter
+a private SQLite inbox with content deduplication and bounded request size. The
+inbox is never exposed by HTTP. The server must be restarted after deployment.
+
+Add `client_id` and `client_secret` to `.ebay.json` after the production keyset is
+active. `ebay_oauth.py` requests application tokens with the client-credentials
+grant and renews them before expiration. Secrets and tokens are never public
+feed fields. Notification signatures are checked against eBay public keys with
+an hour-long cache, following eBay's SHA-1 notification signing protocol. The
+host needs the OpenSSL executable. Pending messages retry after OAuth/network
+failures. Invalid signatures cannot cause deletion.
+
+Current exports deliberately contain no seller/account identifiers. Verified
+account-deletion payloads are securely removed, leaving only a hashed receipt;
+no CraxCharting user collection is linked to an eBay account. If account-linked
+storage is introduced, extend deletion processing before enabling that storage.
+This endpoint does not grant sold-history API access; that remains separate
+from Browse API application-token access. Account-scoped APIs also require a
+separate user-consent authorization-code grant.

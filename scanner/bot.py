@@ -192,7 +192,27 @@ class Collector:
 
 def serve(collector,port):
  class Handler(BaseHTTPRequestHandler):
+  def respond(self,code,value):
+   data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+  def do_POST(self):
+   from ebay_webhook import ROUTE,receive
+   if urlsplit(self.path).path!=ROUTE:self.send_error(404);return
+   try:
+    size=int(self.headers.get('Content-Length','0'))
+    if not 0<size<=65536:self.respond(413,{'error':'Invalid body size'});return
+    self.connection.settimeout(10);body=self.rfile.read(size)
+    if len(body)!=size:raise ValueError('Incomplete body')
+    receive(collector.state,body,self.headers.get('X-EBAY-SIGNATURE',''))
+   except (ValueError,TypeError,KeyError):self.respond(400,{'error':'Invalid notification'});return
+   except Exception:self.respond(503,{'error':'Notification storage unavailable'});return
+   self.respond(202,{'accepted':True})
   def do_GET(self):
+   from ebay_webhook import ROUTE,challenge
+   if urlsplit(self.path).path==ROUTE:
+    try:self.respond(200,challenge(ROOT,self.path))
+    except ValueError:self.respond(400,{'error':'Invalid challenge'})
+    except Exception:self.respond(503,{'error':'Endpoint not configured'})
+    return
    name={'/':'status.json','/health':'status.json','/status.json':'status.json','/candidates.json':'candidates.json','/laptop-feed.json':'laptop-feed.json'}.get(urlsplit(self.path).path)
    if not name:self.send_error(404);return
    if name=='candidates.json':
@@ -204,6 +224,8 @@ def serve(collector,port):
    else:data=(collector.state/name).read_bytes()
    self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def log_message(self,*args):pass
+ from ebay_webhook import processing_loop
+ threading.Thread(target=processing_loop,args=(ROOT,collector.state,STOP),daemon=True).start()
  server=ThreadingHTTPServer(('0.0.0.0',port),Handler)
  def shutdown_when_stopped():STOP.wait();server.shutdown()
  threading.Thread(target=shutdown_when_stopped,daemon=True).start();server.serve_forever();server.server_close()
