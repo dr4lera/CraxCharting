@@ -15,6 +15,7 @@ export function mergeLaptopFeed(base,feed,catalog){
   if(url&&urls.has(url)||!url&&!row.publicMarketplace&&research.has(researchKey(row)))continue;
   joined.push(row);ids.add(row.id);if(url)urls.add(url);if(!row.publicMarketplace)research.add(researchKey(row));
  }
+ for(const review of feed.researchReviews||[]){const index=joined.findIndex(r=>r.id===review.id);if(index<0||joined[index].evidenceType!=='eBay Product Research'||!catalog.some(c=>c.id===review.toyId&&!c.aliasOf)||!['unknown','sealed','complete','loose'].includes(review.condition)||!['approved','rejected'].includes(review.status))continue;joined[index]={...joined[index],toyId:review.toyId,condition:review.condition,verified:review.status==='approved',matchStatus:review.status==='approved'?'reviewed':'rejected',reviewNote:'Catalog review: '+String(review.note||'').slice(0,1000)};}
  return joined;
 }
 export function laptopOffers(feed,catalog){

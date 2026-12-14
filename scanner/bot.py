@@ -193,11 +193,24 @@ class Collector:
 def serve(collector,port):
  class Handler(BaseHTTPRequestHandler):
   def respond(self,code,value):
-   data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+   data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+  def do_OPTIONS(self):
+   if urlsplit(self.path).path!='/ebay/review':self.send_error(404);return
+   self.send_response(204);self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('Access-Control-Allow-Methods','POST, OPTIONS');self.send_header('Access-Control-Allow-Headers','Authorization, Content-Type');self.end_headers()
   def do_POST(self):
    from ebay_webhook import ROUTE,receive
    from ebay_platform import ROUTE as PLATFORM,receive as receive_platform
+   from ebay_review import ROUTE as REVIEW,review
    route=urlsplit(self.path).path
+   if route==REVIEW:
+    try:
+     size=int(self.headers.get('Content-Length','0'))
+     if not 0<size<=8192:raise ValueError('Invalid body')
+     self.respond(200,review(ROOT,collector.state,self.rfile.read(size),self.headers.get('Authorization','')))
+    except PermissionError:self.respond(403,{'error':'Reviewer access required'})
+    except (ValueError,TypeError):self.respond(400,{'error':'Invalid review'})
+    except Exception:self.respond(503,{'error':'Review storage unavailable'})
+    return
    if route not in (ROUTE,PLATFORM):self.send_error(404);return
    try:
     size=int(self.headers.get('Content-Length','0'))
@@ -228,7 +241,8 @@ def serve(collector,port):
     path=collector.state/name
     data=path.read_bytes() if path.is_file() and path.stat().st_size<=8_000_000 else b'{"version":1,"ebay":{"sales":[]},"marketplace":{"sales":[]}}'
     from ebay_live import overlay
-    data=json.dumps(overlay(collector.state,json.loads(data))).encode()
+    from ebay_review import overlay as review_overlay
+    data=json.dumps(review_overlay(collector.state,overlay(collector.state,json.loads(data)))).encode()
    else:data=(collector.state/name).read_bytes()
    self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def log_message(self,*args):pass

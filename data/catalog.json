@@ -1465,9 +1465,9 @@
     },
     {
       "id": "dcon-la-sunset",
-      "name": "West Coast CRAX \u00b7 LA Sunset Chase",
+      "name": "West Coast CRAX \u00b7 LA Sunrise",
       "series": "Convention exclusives",
-      "variant": "Sunset secret chase",
+      "variant": "Sunrise chase",
       "msrp": 150,
       "retail": null,
       "image": "assets/dcon-la-sunset.jpg",
@@ -1475,7 +1475,9 @@
       "verified": false,
       "format": "figure",
       "aliases": [
-        "CRAX DCON \u00b7 LA Chase /50"
+        "CRAX DCON \u00b7 LA Chase /50",
+        "West Coast CRAX \u00b7 LA Sunset Chase",
+        "LA DCON Sunrise"
       ],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
       "reviewNote": "Source photograph matched to this figure; release metadata is based on marketplace evidence, not a certified manufacturer checklist.",

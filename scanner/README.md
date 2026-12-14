@@ -57,3 +57,10 @@ quantity changes, and asking prices never produce a verified sale.
 The standalone Mac app also checks Product Research hourly while enabled and
 running, alongside the existing six-hour multi-marketplace schedule. The Mac
 must be awake and signed in to eBay for that sold-data path. There is no AI usage.
+
+Research records requiring a figure match now appear in the existing private
+review desk. `/ebay/review` checks the caller's current Supabase reviewer role
+on every request, stores only figure/condition decisions, and overlays those
+decisions by stable sale ID. It cannot edit the source price or turn aggregates
+into individual sales. Rejected records are excluded. Normal accounts cannot
+write review decisions, and private collection purchase costs remain separate.
