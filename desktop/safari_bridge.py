@@ -53,9 +53,12 @@ class Safari:
    except Exception:pass
    self.window=None
 
+def research_empty(text):
+ return bool(re.search(r"your search (?:didn[’']t|did not) return any results|no (?:results|sales|data)(?: were)? found",text,re.I)) and 'Date last sold' not in text
+
 def research_rows(text,page):
  marker=re.search(r'Date last sold\s*\n',text,re.I)
- if not marker:raise RuntimeError('Sold Research table not readable; sign in to eBay in Safari')
+ if not marker:raise RuntimeError('Sold Research table not readable; prior sales retained')
  tail=text[marker.end():];dates=list(re.finditer(r'(?m)^\s*([A-Z][a-z]{2} \d{1,2}, \d{4})\s*$',tail));rows=[];start=0
  for ending in dates:
   section=tail[start:ending.start()];start=ending.end();lines=[s.strip() for s in section.splitlines() if s.strip()]
@@ -113,34 +116,39 @@ def run(service,only=None,limit=None):
     info.update(status='ok' if coverage and len(urls)<=maximum else 'partial',last_success_at=service.now(),observed=count,error='' if coverage else 'Known-item watch only; search discovery incomplete')
    except Exception as e:info.update(status='needs_attention',error=str(e)[:220])
    service.write(service.STATE/'listings.json',ledger);service.status(sources=ledger['sources'])
-  if not only and not service.STOP:
+  if (not only or only=='eBayResearch') and not service.STOP:
    info=ledger['sources'].setdefault('eBay',{});info.update(last_attempt_at=service.now(),status='running');service.status(phase='Scanning eBay Research in Safari',sources=ledger['sources'])
    try:
-    captures=[];today=dt.datetime.now(ZONE);day_range=1095 if service.read(service.STATE/'backfill.json',{}).get('month',service.read(service.ROOT/'baseline-sales.json',{}).get('updatedAt','')[:7])!=today.strftime('%Y-%m') else 90
-    start=int(dt.datetime.combine(today.date()-dt.timedelta(days=day_range),dt.time(),ZONE).timestamp()*1000);end=int(dt.datetime.combine(today.date(),dt.time(),ZONE).timestamp()*1000)
+    captures=[];failures=[];completed=0;today=dt.datetime.now(ZONE);day_range=1095 if service.read(service.STATE/'backfill.json',{}).get('month',service.read(service.ROOT/'baseline-sales.json',{}).get('updatedAt','')[:7])!=today.strftime('%Y-%m') else 90
+    start=int(dt.datetime.combine(today.date()-dt.timedelta(days=day_range),dt.time(),ZONE).timestamp()*1000);end=int(today.timestamp()*1000)
     for query in service.read(service.ROOT/'research-queries.json',{})['queries']:
-     rows=[];complete=False
-     for page in range(1,31):
-      if service.STOP:raise RuntimeError('Stopping')
-      url='https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords='+quote(query)+'&dayRange='+str(day_range)+'&startDate='+str(start)+'&endDate='+str(end)+'&offset='+str((page-1)*50)+'&limit=50&sorting=-datelastsold&tabName=SOLD&tz=America%2FNew_York'
-      body=browser.open(url).replace('\t','\n')
-      if re.search(r'no (?:results|sales|data).*found',body,re.I) and 'Date last sold' not in body:complete=True;break
-      batch=research_rows(body,page);rows.extend(r for r in batch if not re.search(r'vintage|\bvtg\b|grocery|picnic|golf|piccolo|namkeen|cracker|corn.*potato|taxidermy',r['title'],re.I))
-      if len(batch)<50:complete=True;break
+     try:
+      rows=[];complete=False
+      for page in range(1,31):
+       if service.STOP:raise RuntimeError('Stopping')
+       url='https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords='+quote(query)+'&dayRange='+str(day_range)+'&startDate='+str(start)+'&endDate='+str(end)+'&offset='+str((page-1)*50)+'&limit=50&sorting=-datelastsold&tabName=SOLD&tz=America%2FNew_York'
+       body=browser.open(url).replace('\t','\n')
+       if research_empty(body):complete=True;break
+       batch=research_rows(body,page);rows.extend(r for r in batch if not re.search(r'vintage|\bvtg\b|grocery|picnic|golf|piccolo|namkeen|cracker|corn.*potato|taxidermy',r['title'],re.I))
+       if len(batch)<50:complete=True;break
+       service.paced()
+      if not complete:raise RuntimeError('Incomplete Research pagination; old sales retained')
+      if rows:
+       path=service.STATE/'captures'/('research-'+query+'-'+today.strftime('%Y%m%d-%H%M%S')+'.json');service.write(path,{'evidenceType':'eBay Product Research','currency':'USD','completePagination':True,'source':url,'observedAt':today.date().isoformat(),'rows':rows});captures.append(path)
       service.paced()
-     if not complete:raise RuntimeError('Incomplete Research pagination; old sales retained')
-     if rows:
-      path=service.STATE/'captures'/('research-'+query+'-'+today.strftime('%Y%m%d-%H%M%S')+'.json');service.write(path,{'evidenceType':'eBay Product Research','currency':'USD','completePagination':True,'source':url,'observedAt':today.date().isoformat(),'rows':rows});captures.append(path)
-     service.paced()
+      completed+=1
+     except Exception as e:failures.append(query+": "+str(e)[:160])
     workspace=service.STATE/'feed-workspace'
+    added=upgraded=duplicates=0
     for path in captures:
      cmd=[str(service.RES/'node'),'scripts/import-research-capture.mjs',str(path)];result=subprocess.run(cmd+['--dry-run'],cwd=workspace,capture_output=True,text=True,timeout=90)
      if result.returncode:raise RuntimeError('Research validation failed; prior sales retained')
-     summary=json.loads(result.stdout)
+     summary=json.loads(result.stdout);added+=summary['added'];upgraded+=summary['upgraded'];duplicates+=summary.get('duplicatesSkipped',0)
      if summary['added'] or summary['upgraded']:
       if subprocess.run(cmd,cwd=workspace,capture_output=True,timeout=90).returncode:raise RuntimeError('Research import failed')
-    if day_range==1095:service.write(service.STATE/'backfill.json',{'month':today.strftime('%Y-%m')})
-    info.update(status='ok',last_success_at=service.now(),captures=len(captures),error='')
+    if day_range==1095 and not failures:service.write(service.STATE/'backfill.json',{'month':today.strftime('%Y-%m')})
+    info.update(status=('partial' if completed else 'needs_attention') if failures else 'ok',captures=len(captures),completedQueries=completed,added=added,upgraded=upgraded,duplicatesSkipped=duplicates,error='; '.join(failures)[:220])
+    if completed:info['last_success_at']=service.now()
    except Exception as e:info.update(status='needs_attention',error=str(e)[:220])
    service.write(service.STATE/'listings.json',ledger);service.status(sources=ledger['sources'])
   if (not only or only=='eBayOffers') and not service.STOP:

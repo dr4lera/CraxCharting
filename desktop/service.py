@@ -284,13 +284,15 @@ def main():
   config=settings()
   if (STATE/'open-browser.flag').exists():
    (STATE/'open-browser.flag').unlink();browser_login()
-  manual=(STATE/'scan-now.flag').exists()
-  if manual:(STATE/'scan-now.flag').unlink()
+  ebay_only=(STATE/'scan-ebay.flag').exists()
+  if ebay_only:(STATE/'scan-ebay.flag').unlink()
+  manual=ebay_only or (STATE/'scan-now.flag').exists()
+  if manual:(STATE/'scan-now.flag').unlink(missing_ok=True)
   try:slot=due_slot(dt.datetime.now(dt.timezone.utc),validate_times(config['times']),read(STATE/'schedule.json',{}).get('lastSlot'))
   except Exception:slot=None;status(phase='Invalid schedule; check app settings')
   if manual or (config.get('enabled',True) and slot):
    if slot:write(STATE/'schedule.json',{'lastSlot':slot})
-   run_once()
+   run_once('eBayResearch' if ebay_only else None)
   for _ in range(30):
    if STOP:break
    time.sleep(1)
