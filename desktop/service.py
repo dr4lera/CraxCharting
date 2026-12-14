@@ -194,6 +194,10 @@ def make_feed(ledger):
   if c and not row.get('baseline'):candidates[c['id']]=c
  offers=read(STATE/'feed-workspace/data/listings.json',None)
  if offers and offers.get('completePagination') is True:existing['offers']=offers
+ from research_images import references
+ photos=references(STATE/'captures',existing['ebay']['sales'])
+ for row in existing['ebay']['sales']:
+  if row['id'] in photos:row.update(photos[row['id']])
  existing.update(updatedAt=now(),candidates=list(candidates.values()));write(STATE/'laptop-feed.json',existing);return existing
 
 def upload(feed):

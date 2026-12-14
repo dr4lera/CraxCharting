@@ -10,7 +10,7 @@ export function mergeLaptopFeed(base,feed,catalog){
  const urls=new Set(joined.flatMap(r=>{try{return [listingURL(r.url,r.marketplace||'eBay')];}catch{return [];}}));
  const research=new Set(joined.filter(r=>!r.publicMarketplace).map(researchKey));
  for(const row of [...feed.ebay.sales,...other]){
-  if(ids.has(row.id)){const index=joined.findIndex(r=>r.id===row.id),prior=joined[index];if(row.evidenceType==='eBay Product Research'&&row.exactPrice===true&&prior.exactPrice===false&&row.toyId===prior.toyId&&row.condition===prior.condition)joined[index]={...prior,...row};continue;}
+  if(ids.has(row.id)){const index=joined.findIndex(r=>r.id===row.id),prior=joined[index];if(row.listingImage&&row.imageListingUrl){try{const u=new URL(row.listingImage);listingURL(row.imageListingUrl,'eBay');if(u.protocol==='https:'&&u.hostname==='i.ebayimg.com'&&!u.username&&!u.password&&u.pathname.startsWith('/images/'))joined[index]={...prior,listingImage:row.listingImage,imageListingUrl:row.imageListingUrl};}catch{}}if(row.evidenceType==='eBay Product Research'&&row.exactPrice===true&&prior.exactPrice===false&&row.toyId===prior.toyId&&row.condition===prior.condition)joined[index]={...prior,...row};continue;}
   let url;try{url=listingURL(row.url,row.marketplace||'eBay');}catch{if(row.evidenceType!=='eBay Product Research')continue;}
   if(url&&urls.has(url)||!url&&!row.publicMarketplace&&research.has(researchKey(row)))continue;
   joined.push(row);ids.add(row.id);if(url)urls.add(url);if(!row.publicMarketplace)research.add(researchKey(row));
