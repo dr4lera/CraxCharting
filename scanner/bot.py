@@ -196,18 +196,24 @@ def serve(collector,port):
    data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def do_POST(self):
    from ebay_webhook import ROUTE,receive
-   if urlsplit(self.path).path!=ROUTE:self.send_error(404);return
+   from ebay_platform import ROUTE as PLATFORM,receive as receive_platform
+   route=urlsplit(self.path).path
+   if route not in (ROUTE,PLATFORM):self.send_error(404);return
    try:
     size=int(self.headers.get('Content-Length','0'))
     if not 0<size<=65536:self.respond(413,{'error':'Invalid body size'});return
     self.connection.settimeout(10);body=self.rfile.read(size)
     if len(body)!=size:raise ValueError('Incomplete body')
-    receive(collector.state,body,self.headers.get('X-EBAY-SIGNATURE',''))
+    if route==PLATFORM:receive_platform(ROOT,collector.state,body)
+    else:receive(collector.state,body,self.headers.get('X-EBAY-SIGNATURE',''))
    except (ValueError,TypeError,KeyError):self.respond(400,{'error':'Invalid notification'});return
    except Exception:self.respond(503,{'error':'Notification storage unavailable'});return
    self.respond(202,{'accepted':True})
   def do_GET(self):
    from ebay_webhook import ROUTE,challenge
+   from ebay_platform import ROUTE as PLATFORM
+   if urlsplit(self.path).path==PLATFORM:
+    self.respond(200,{'service':'eBay Platform Notifications','status':'online'});return
    if urlsplit(self.path).path==ROUTE:
     try:self.respond(200,challenge(ROOT,self.path))
     except ValueError:self.respond(400,{'error':'Invalid challenge'})
