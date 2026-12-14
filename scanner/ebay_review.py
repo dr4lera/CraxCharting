@@ -20,7 +20,8 @@ def review(root,state,body,bearer):
  authorize(bearer);v=json.loads(body)
  if v.get('status') not in ('approved','rejected') or v.get('condition') not in ('unknown','sealed','complete','loose'):raise ValueError('Invalid review')
  catalog=json.loads((Path(root)/'catalog.json').read_text())['items'];known={r['id'] for r in catalog if not r.get('aliasOf') and r.get('series')!='Research queue'}
- if v.get('toyId') not in known:raise ValueError('Choose an exact figure')
+ if v['status']=='rejected' and not v.get('toyId'):v['toyId']='crax-unidentified'
+ if v.get('toyId') not in known and not (v['status']=='rejected' and v['toyId']=='crax-unidentified'):raise ValueError('Choose an exact figure')
  feed=json.loads((Path(state)/'laptop-feed.json').read_text());baseline=json.loads((Path(root)/'baseline-sales.json').read_text())
  record=next((r for r in feed.get('ebay',{}).get('sales',[])+baseline['sales'] if r['id']==v.get('id')),None)
  if not record or record.get('evidenceType')!='eBay Product Research':raise ValueError('Research record not found')

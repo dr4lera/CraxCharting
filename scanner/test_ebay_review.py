@@ -12,4 +12,9 @@ class Reviews(unittest.TestCase):
    self.assertFalse((p/'ebay-reviews.sqlite3').exists())
    with patch.object(r,'authorize'):r.review(p,p,body,'Bearer admin')
    out=r.overlay(p,{})['researchReviews'][0];self.assertEqual(out['toyId'],'sunrise');self.assertNotIn('price',out)
+ def test_reject_needs_no_figure(self):
+  with tempfile.TemporaryDirectory() as folder:
+   p=Path(folder);(p/'catalog.json').write_text('{"items":[]}');(p/'baseline-sales.json').write_text('{"sales":[]}');(p/'laptop-feed.json').write_text('{"ebay":{"sales":[{"id":"unknown","evidenceType":"eBay Product Research"}]}}')
+   with patch.object(r,'authorize'):r.review(p,p,json.dumps({'id':'unknown','status':'rejected','toyId':'','condition':'unknown'}).encode(),'Bearer admin')
+   decision=r.overlay(p,{})['researchReviews'][0];self.assertEqual(decision['status'],'rejected');self.assertEqual(decision['toyId'],'crax-unidentified')
 if __name__=='__main__':unittest.main()
