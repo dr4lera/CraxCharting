@@ -227,9 +227,13 @@ def serve(collector,port):
    elif name=='laptop-feed.json':
     path=collector.state/name
     data=path.read_bytes() if path.is_file() and path.stat().st_size<=8_000_000 else b'{"version":1,"ebay":{"sales":[]},"marketplace":{"sales":[]}}'
+    from ebay_live import overlay
+    data=json.dumps(overlay(collector.state,json.loads(data))).encode()
    else:data=(collector.state/name).read_bytes()
    self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def log_message(self,*args):pass
+ from ebay_live import loop as ebay_live_loop
+ threading.Thread(target=ebay_live_loop,args=(ROOT,collector.state,STOP),daemon=True).start()
  from ebay_webhook import processing_loop
  threading.Thread(target=processing_loop,args=(ROOT,collector.state,STOP),daemon=True).start()
  server=ThreadingHTTPServer(('0.0.0.0',port),Handler)

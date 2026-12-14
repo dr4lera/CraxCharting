@@ -290,9 +290,13 @@ def main():
   if manual:(STATE/'scan-now.flag').unlink(missing_ok=True)
   try:slot=due_slot(dt.datetime.now(dt.timezone.utc),validate_times(config['times']),read(STATE/'schedule.json',{}).get('lastSlot'))
   except Exception:slot=None;status(phase='Invalid schedule; check app settings')
-  if manual or (config.get('enabled',True) and slot):
+  try:
+   prior=read(STATE/'listings.json',{}).get('sources',{}).get('eBay',{}).get('last_attempt_at')
+   research_due=config.get('enabled',True) and config.get('enable_ebay',True) and (not prior or (dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(prior)).total_seconds()>=3600)
+  except (ValueError,TypeError):research_due=False
+  if manual or (config.get('enabled',True) and slot) or research_due:
    if slot:write(STATE/'schedule.json',{'lastSlot':slot})
-   run_once('eBayResearch' if ebay_only else None)
+   run_once('eBayResearch' if ebay_only or research_due and not manual and not slot else None)
   for _ in range(30):
    if STOP:break
    time.sleep(1)

@@ -44,3 +44,16 @@ storage is introduced, extend deletion processing before enabling that storage.
 This endpoint does not grant sold-history API access; that remains separate
 from Browse API application-token access. Account-scoped APIs also require a
 separate user-consent authorization-code grant.
+
+### Continuous Browse API refresh
+
+The backend refreshes all seven Crax searches every 10 minutes with production
+OAuth. Complete paginated snapshots are matched with the same conservative
+catalog matcher and listing overrides used by the desktop importer. The public
+`laptop-feed.json` overlays the newer API offers without altering any sold
+records. Partial scans retain the previous complete snapshot. Listing removal,
+quantity changes, and asking prices never produce a verified sale.
+
+The standalone Mac app also checks Product Research hourly while enabled and
+running, alongside the existing six-hour multi-marketplace schedule. The Mac
+must be awake and signed in to eBay for that sold-data path. There is no AI usage.
