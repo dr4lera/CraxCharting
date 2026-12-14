@@ -135,3 +135,20 @@ Public lockers are opt-in snapshots of selected boxes. Costs and owner photos ne
 In-site wishlist alerts evaluate current Buy It Now prices with known shipping, while the page is open. They do not send emails or background push notifications. Timeline snapshots begin at first use and update on visits/data changes, not retroactively; net holding changes are separated from changes in market/reference estimates. Catalog release dates and run sizes remain unknown when undocumented. Corrections are private to the submitter and existing authorized reviewer; review does not silently modify the catalog or price guide.
 
 Private personal sales use `supabase/personal-sales.sql`. A stable request ID makes retries idempotent; one transaction records proceeds/fees/shipping and removes only the selected quantity from the selected box/condition/signature group. The stored weighted acquisition cost is captured at sale time, so later collection edits do not rewrite realized profit. The rollback suite in `supabase/personal-sales-check.sql` checks partial and final quantity sales, signature-group isolation, rejection of overselling, retry safety and unchanged public reports.
+
+### Search indexing
+
+The Pages build generates a linked `/catalog/`, individual static
+`/figures/<id>/` guides, canonical URLs, descriptive search/social metadata,
+Product/Breadcrumb structured data and `/sitemap.xml`. Static historical tables
+apply current public research reviews at deployment. If that feed is unavailable,
+tables are omitted rather than publishing stale review decisions. Live collection
+accounts, purchase costs, usernames and private portfolios are never exported.
+
+Google Search Console setup: add the URL-prefix property
+`https://dr4lera.github.io/CraxCharting/`, verify with Google's HTML file or meta
+verification token, and submit `sitemap.xml`. Verification requires the owner's
+Google account; technical SEO does not guarantee indexing or ranking. On this
+project Pages URL, the generated `/CraxCharting/robots.txt` is informational:
+crawlers consult the hostname-root `/robots.txt`, which is currently absent
+(and therefore does not block crawling).
