@@ -8,8 +8,8 @@ export const TIERS=[
 ];
 export function collectionRank(holdings,catalog){
  const figures=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'),byId=new Map(catalog.map(c=>[c.id,c])),owned=new Map();
- function add(id,quantity){const toy=byId.get(id);if(!toy)return;if(toy.aliasOf){add(toy.aliasOf,quantity);return;}if(figures.some(c=>c.id===id))owned.set(id,(owned.get(id)||0)+quantity);else if(toy.galleryIds)for(const member of new Set(toy.galleryIds))add(member,quantity);}
- for(const h of holdings)if(Number.isInteger(h.quantity)&&h.quantity>0)add(h.toyId,h.quantity);
+ function add(id,quantity,condition){const toy=byId.get(id);if(!toy)return;if(toy.aliasOf){add(toy.aliasOf,quantity,condition);return;}if(figures.some(c=>c.id===id))owned.set(id,(owned.get(id)||0)+quantity);else if(toy.format==='bundle'&&toy.galleryIds&&['complete','loose'].includes(condition))for(const member of new Set(toy.galleryIds))add(member,quantity,condition);}
+ for(const h of holdings)if(Number.isInteger(h.quantity)&&h.quantity>0)add(h.toyId,h.quantity,h.condition);
  const rare=c=>c.id==='sns2-silver'||Number.isInteger(c.productionRun)&&c.productionRun>0&&c.productionRun<=150;
  const required=figures.filter(c=>c.id==='sns2-silver'||c.productionRun===50||c.productionRun===150),missingRare=required.filter(c=>!owned.has(c.id)),missingAll=figures.filter(c=>!owned.has(c.id));
  const units=[...owned.values()].reduce((a,b)=>a+b,0),rareUnits=figures.filter(rare).reduce((n,c)=>n+(owned.get(c.id)||0),0);
