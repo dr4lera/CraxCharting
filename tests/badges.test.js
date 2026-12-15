@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {rankBadge} from '../badges.js';import {TIERS} from '../rarity.js';
+test('every rank badge is keyboard focusable and describes its actual prerequisite without a native white tooltip',()=>{for(const tier of TIERS){const html=rankBadge(tier);assert.ok(html.includes('data-rank-badge="'+tier.id+'"'));assert.ok(html.includes('tabindex="0"'));assert.ok(html.includes(tier.rule));assert.equal(html.includes(' title='),false);}});
