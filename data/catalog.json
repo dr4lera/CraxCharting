@@ -1629,6 +1629,35 @@
       "verified": false,
       "catalogStatus": "photo-matched",
       "reviewNote": "Aftermarket collector bundle; distinct from the six-box retail case. Title and sold date precede Volume 2."
+    },
+    {
+      "id": "doom-crax-regular",
+      "name": "Doom Crax · Regular",
+      "series": "Doom Crax",
+      "variant": "Regular",
+      "format": "figure",
+      "source": "https://crax.store/",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
+      "image": "assets/locker/doom-crax-regular-cutout.png",
+      "lockerImage": "assets/locker/doom-crax-regular-cutout.png",
+      "photoSource": "https://crax.store/",
+      "photoType": "Reveal image · supplied by collector",
+      "photoNote": "User-supplied regular reveal image. Transparent locker cutout extracted from this reference; original preserved. Public image URL has not been independently located.",
+      "catalogStatus": "announced",
+      "releaseDate": "2026-12-18",
+      "releaseDateBasis": "User-provided announcement on 2026-12-15; drop time unannounced.",
+      "chaseStatus": "unrevealed",
+      "edition": "First",
+      "editionBasis": "Upcoming first release; no additional editions announced.",
+      "aliases": [
+        "DoomCrax",
+        "Doom Crax",
+        "Doctor Doom Crax",
+        "Dr Doom Crax"
+      ],
+      "reviewNote": "Upcoming release. Price and production run unannounced. Chase appearance and edition size unannounced; no chase artwork or placeholder figure has been invented."
     }
   ]
 }

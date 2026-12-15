@@ -1,3 +1,4 @@
+import {isUpcoming} from './releases.js';
 export const TIERS=[
  {id:'newbie',name:'Newbie',finish:'stone',rule:'Start your collection.'},
  {id:'owner',name:'Crax Owner',finish:'bronze',rule:'Own 1 figure.'},
@@ -7,7 +8,7 @@ export const TIERS=[
  {id:'god',name:'Crax God',finish:'crystal',rule:'Own every indexed figure and variant.'}
 ];
 export function collectionRank(holdings,catalog){
- const figures=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'),byId=new Map(catalog.map(c=>[c.id,c])),owned=new Map();
+ const figures=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'&&!isUpcoming(c)),byId=new Map(catalog.map(c=>[c.id,c])),owned=new Map();
  function add(id,quantity,condition){const toy=byId.get(id);if(!toy)return;if(toy.aliasOf){add(toy.aliasOf,quantity,condition);return;}if(figures.some(c=>c.id===id))owned.set(id,(owned.get(id)||0)+quantity);}
  for(const h of holdings)if(Number.isInteger(h.quantity)&&h.quantity>0)add(h.toyId,h.quantity,h.condition);
  const rare=c=>c.id==='sns2-silver'||Number.isInteger(c.productionRun)&&c.productionRun>0&&c.productionRun<=150;

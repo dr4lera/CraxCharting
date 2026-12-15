@@ -1,3 +1,4 @@
+import {isUpcoming} from './releases.js';
 import {estimate,eligible,portfolio} from './market.js';
 import {collectionRank} from './rarity.js';
 export const itemKey=h=>[h.boxId,h.toyId,h.condition,!!h.signed].join('|');
@@ -7,7 +8,7 @@ export function priceConfidence(sales,toy,condition='sealed',now=Date.now()){
  return {...v,label:v.basis==='market'?(rows.length>=10?'Strong recent evidence':rows.length>=3?'Some recent evidence':'Limited recent evidence'):v.basis==='msrp'?'MSRP fallback':v.basis==='unpriced'?'No price evidence':'Reference only',count:rows.length,last,ageDays:last?Math.max(0,Math.floor((now-Date.parse(last))/86400000)):null};
 }
 export function setProgress(holdings,catalog,series=''){
- const rank=collectionRank(holdings,catalog),missing=new Set(rank.missingAll.map(c=>c.id)),items=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'&&(!series||c.series===series));
+ const rank=collectionRank(holdings,catalog),missing=new Set(rank.missingAll.map(c=>c.id)),items=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'&&!isUpcoming(c)&&(!series||c.series===series));
  return {items,missing:items.filter(c=>missing.has(c.id)),owned:items.filter(c=>!missing.has(c.id)).length,total:items.length};
 }
 export function lotValue(rows,sales,catalog,cash=0){
