@@ -79,5 +79,10 @@
   "ebay:820047979775": {
     "toyId": "black-spyda-crax-chase",
     "note": "Source photo shows silver/black webbed Spyda chase despite Venom wording; not SymbiotiCRAX."
+  },
+  "ebay:397108906156": {
+    "toyId": "crax-unidentified",
+    "needsReview": true,
+    "note": "Excluded: Spooky Night flask, not a Crax figure."
   }
 }

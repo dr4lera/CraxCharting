@@ -85,5 +85,6 @@ def match_preliminary(t):
 
 ALIASES={'black-suit-spyda-crax':'spyda-noir','domino-crax-dcon-2026':'vegas-crax-2026','domino-crax-chase':'vegas-crax-2026-chase','west-coast-crax-dcon-2026':'dcon-la-blue','dcon-la-chase':'dcon-la-sunset'}
 def match(t):
+ if re.search(r'\bflasks?\b',t,re.I) or ('spooky' in t.lower() and 'crax' not in t.lower()):return None
  result=match_preliminary(t)
  return ALIASES.get(result,result)
