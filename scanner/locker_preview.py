@@ -71,12 +71,12 @@ def render(locker_id, snapshot, catalog):
     items = items if isinstance(items, list) else []
     card_count = len(rows(snapshot, catalog))
     width, height, _ = dimensions(card_count)
-    revision = hashlib.sha256(str(snapshot.get('updatedAt', '') if isinstance(snapshot, dict) else '').encode()).hexdigest()[:12]
+    revision = hashlib.sha256(('rank-face-v3:' + str(snapshot.get('updatedAt', '') if isinstance(snapshot, dict) else '')).encode()).hexdigest()[:12]
     sheet_url = SHARE + 'locker/' + locker_id + '/sheet.jpg?v=' + revision
     count = len(items)
     title = f"{name}'s CRAX locker | CraxCharting" if profile else 'Locker unavailable | CraxCharting'
     description = f'{count} shared figures in {name}\'s CraxCharting locker.' if profile else 'This shared locker is unavailable.'
-    share_url = SHARE + 'locker/' + locker_id + '?v=2'
+    share_url = SHARE + 'locker/' + locker_id + '?v=3'
     meta = (f'<meta property="og:image" content="{sheet_url}">'
             f'<meta property="og:image:type" content="image/jpeg">'
             f'<meta property="og:image:width" content="{width}">'

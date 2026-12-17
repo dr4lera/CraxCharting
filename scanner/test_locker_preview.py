@@ -7,7 +7,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 from locker_preview import LOCKER_PATH, PHOTO_PATH, SHEET_PATH, published_photo, render
-from locker_sheet import dimensions, render_sheet, rows
+from locker_sheet import dimensions, rank_badge, render_sheet, rows
 
 
 class LockerPreviewTests(unittest.TestCase):
@@ -65,6 +65,7 @@ class LockerPreviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             thumbs = Path(folder) / 'locker_thumbs'
             thumbs.mkdir()
+            (Path(folder) / 'rank_face.png').write_bytes((Path(__file__).parent / 'rank_face.png').read_bytes())
             for toy in catalog['items']:
                 Image.new('RGBA', (100, 100), (220, 0, 0)).save(thumbs / (toy['id'] + '.webp'))
             data = render_sheet(snapshot, catalog, folder)
@@ -73,6 +74,14 @@ class LockerPreviewTests(unittest.TestCase):
             with Image.open(io.BytesIO(data)) as image:
                 self.assertEqual(image.size, dimensions(41)[:2])
                 self.assertGreater(image.getpixel((1370, 1860))[0], 150)
+
+    def test_rank_badge_uses_real_face_mask_and_tier_finish(self):
+        root = Path(__file__).parent
+        rare = rank_badge(root, 'Rare Crax')
+        gold = rank_badge(root, 'Crax Collector')
+        self.assertEqual(rare.getpixel((50, 0))[3], 0)
+        self.assertGreater(rare.getpixel((50, 8))[3], 0)
+        self.assertNotEqual(rare.getpixel((50, 8)), gold.getpixel((50, 8)))
 
 
 if __name__ == '__main__':

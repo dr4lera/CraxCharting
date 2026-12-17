@@ -9,6 +9,34 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
+BADGE_FINISH = {
+    # Match finish() in collection-image.js. It uses the gray finish for platinum.
+    'Newbie': ('#444444', '#777777', '#333333'),
+    'Crax Owner': ('#444444', '#777777', '#333333'),
+    'Crax Head': ('#74808d', '#eff7ff', '#9aabbc'),
+    'Crax Collector': ('#8a642b', '#f4d58a', '#b08a45'),
+    'Rare Crax': ('#444444', '#777777', '#333333'),
+    'Crax God': ('#f4b7ff', '#9fe9ed', '#ffffff', '#c3b5ff', '#ffd8b8'),
+}
+
+
+def rank_badge(root, tier, size=100):
+    """Apply the site's rank finish to a raster mask of crax-rank-face.svg."""
+    mask_path = Path(root) / 'rank_face.png'
+    with Image.open(mask_path) as source:
+        mask = source.getchannel('A').resize((size, size), Image.Resampling.LANCZOS)
+    stops = [tuple(bytes.fromhex(color[1:])) for color in BADGE_FINISH[tier]]
+    gradient = Image.new('RGBA', (size, size))
+    pixels = gradient.load()
+    for y in range(size):
+        for x in range(size):
+            position = (x + y) / (2 * (size - 1)) * (len(stops) - 1)
+            left = min(int(position), len(stops) - 2)
+            blend = position - left
+            pixels[x, y] = tuple(round(stops[left][channel] * (1 - blend) + stops[left + 1][channel] * blend) for channel in range(3)) + (255,)
+    gradient.putalpha(mask)
+    return gradient
+
 
 def rows(snapshot, catalog):
     known = {toy['id']: toy for toy in catalog.get('items', []) if isinstance(toy, dict) and isinstance(toy.get('id'), str)}
@@ -97,10 +125,7 @@ def render_sheet(snapshot, catalog, root):
     tier, unique, total, units = rank(selected, catalog)
     percent = round(100 * unique / total) if total else 0
     draw.rounded_rectangle((35, 36, width - 35, 168), radius=22, fill='#151515', outline='#777777', width=3)
-    draw.ellipse((59, 57, 159, 157), outline='#777777', width=3)
-    draw.arc((78, 82, 103, 106), 195, 345, fill='#999999', width=3)
-    draw.arc((114, 82, 139, 106), 195, 345, fill='#999999', width=3)
-    draw.arc((72, 84, 147, 143), 0, 180, fill='#999999', width=4)
+    canvas.alpha_composite(rank_badge(root, tier), (59, 57))
     clipped(draw, name, (184, 54), width - 470, 40, '#ffffff', 1)
     draw.text((185, 102), tier, font=font(24), fill='#cccccc')
     draw.text((185, 135), f'{units} figures in shared boxes', font=font(18), fill='#999999')
