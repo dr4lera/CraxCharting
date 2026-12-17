@@ -7,7 +7,7 @@
       "name": "Sit n Smile Vol 2 - FULL SET",
       "series": "Sit n Smile Vol 2",
       "variant": "Sealed set",
-      "retail": 300.0,
+      "retail": 300,
       "image": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/krea-44ec3429-fbe1-4968-97b5-7018b0741237.jpg?v=1796273672",
       "source": "https://crax.store/products/sit-n-smile-vol2-bundle",
       "verified": true,
@@ -23,7 +23,7 @@
       "name": "Sit n Smile Vol 2 - Single Box",
       "series": "Sit n Smile Vol 2",
       "variant": "Sealed blind box",
-      "retail": 50.0,
+      "retail": 50,
       "image": "https://cdn.shopify.com/s/files/1/0875/8761/9103/files/make_this_image_into_a_mockup_remove_pink_lines_white_background_same_angle_as_the_box_in_the_secon_7doot450dhvwpusvquc9_0.jpg?v=1796273652",
       "source": "https://crax.store/products/sit-n-smile-vol-2-single-box",
       "verified": true,
@@ -36,7 +36,7 @@
     },
     {
       "id": "sns2-cool-gray",
-      "name": "Sit n Smile 2 \u00b7 Cool Gray",
+      "name": "Sit n Smile 2 · Cool Gray",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -56,7 +56,7 @@
     },
     {
       "id": "sns2-colombia",
-      "name": "Sit n Smile 2 \u00b7 Colombia",
+      "name": "Sit n Smile 2 · Colombia",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -76,7 +76,7 @@
     },
     {
       "id": "sns2-candy",
-      "name": "Sit n Smile 2 \u00b7 Candy",
+      "name": "Sit n Smile 2 · Candy",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -96,7 +96,7 @@
     },
     {
       "id": "sns2-cane",
-      "name": "Sit n Smile 2 \u00b7 Cane",
+      "name": "Sit n Smile 2 · Cane",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -116,7 +116,7 @@
     },
     {
       "id": "sns2-fett",
-      "name": "Sit n Smile 2 \u00b7 Fett",
+      "name": "Sit n Smile 2 · Fett",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -136,7 +136,7 @@
     },
     {
       "id": "sns2-inverted",
-      "name": "Sit n Smile 2 \u00b7 Inverted",
+      "name": "Sit n Smile 2 · Inverted",
       "series": "Sit n Smile Vol 2",
       "variant": "Standard",
       "retail": null,
@@ -156,7 +156,7 @@
     },
     {
       "id": "sns2-silver",
-      "name": "Sit n Smile 2 \u00b7 Silver",
+      "name": "Sit n Smile 2 · Silver",
       "series": "Sit n Smile Vol 2",
       "variant": "Chase",
       "retail": null,
@@ -187,7 +187,7 @@
     },
     {
       "id": "spidey-crax",
-      "name": "Spidey CRAX \u00b7 First Edition",
+      "name": "Spidey CRAX · First Edition",
       "series": "Spidey CRAX",
       "variant": "First Edition",
       "retail": null,
@@ -223,7 +223,7 @@
       "msrp": 200,
       "msrpSource": "User-provided on 2026-12-12",
       "msrpBasis": "Reported release MSRP",
-      "photoType": "Source photo background removed \u00b7 card serial blurred",
+      "photoType": "Source photo background removed · card serial blurred",
       "photoNote": "Background-only extraction from corrected source; pose and accessories retained.",
       "catalogStatus": "photo-matched",
       "reviewNote": "Reviewed against actual figure: actual SymbiotiCRAX resin figure; original pose, hands and tongue retained. No generated replacement.",
@@ -326,7 +326,7 @@
     },
     {
       "id": "spyda-trax",
-      "name": "Spyda TRAX \u00b7 OG Edition",
+      "name": "Spyda TRAX · OG Edition",
       "series": "TRAX",
       "variant": "OG Edition",
       "retail": null,
@@ -348,9 +348,9 @@
     },
     {
       "id": "spyda-noir",
-      "name": "Black Spyda CRAX \u00b7 Noir",
+      "name": "Black Spyda CRAX · Noir",
       "series": "Spyda CRAX",
-      "variant": "Regular \u00b7 10-inch",
+      "variant": "Regular · 10-inch",
       "retail": null,
       "image": "assets/spyda-noir.jpg",
       "source": "https://www.ebay.com/sch/i.html?_nkw=Spyda+Noir",
@@ -397,7 +397,7 @@
     },
     {
       "id": "killer-crax",
-      "name": "Killa CRAX \u00b7 Regular",
+      "name": "Killa CRAX · Regular",
       "series": "Killa CRAX",
       "variant": "Regular",
       "retail": null,
@@ -423,7 +423,7 @@
     },
     {
       "id": "killer-crax-chase",
-      "name": "Killa CRAX \u00b7 Chase",
+      "name": "Killa CRAX · Chase",
       "series": "Killa CRAX",
       "variant": "Chase",
       "retail": null,
@@ -491,7 +491,7 @@
     },
     {
       "id": "sns1-parker",
-      "name": "Sit n Smile 1 \u00b7 Parker",
+      "name": "Sit n Smile 1 · Parker",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -514,7 +514,7 @@
     },
     {
       "id": "sns1-domino",
-      "name": "Sit n Smile 1 \u00b7 Domino",
+      "name": "Sit n Smile 1 · Domino",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -537,7 +537,7 @@
     },
     {
       "id": "sns1-vice",
-      "name": "Sit n Smile 1 \u00b7 Vice",
+      "name": "Sit n Smile 1 · Vice",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -560,7 +560,7 @@
     },
     {
       "id": "sns1-dodger",
-      "name": "Sit n Smile 1 \u00b7 Dodger",
+      "name": "Sit n Smile 1 · Dodger",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -583,7 +583,7 @@
     },
     {
       "id": "sns1-og",
-      "name": "Sit n Smile 1 \u00b7 OG",
+      "name": "Sit n Smile 1 · OG",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -606,7 +606,7 @@
     },
     {
       "id": "sns1-stack",
-      "name": "Sit n Smile 1 \u00b7 Stack",
+      "name": "Sit n Smile 1 · Stack",
       "series": "Sit n Smile Vol 1",
       "variant": "Standard",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -629,7 +629,7 @@
     },
     {
       "id": "sns1-void",
-      "name": "Sit n Smile 1 \u00b7 Void",
+      "name": "Sit n Smile 1 · Void",
       "series": "Sit n Smile Vol 1",
       "variant": "Secret rare",
       "source": "https://www.mercari.com/us/item/m73811346798/",
@@ -652,7 +652,7 @@
     },
     {
       "id": "og-crax-first",
-      "name": "OG CRAX \u00b7 First Edition",
+      "name": "OG CRAX · First Edition",
       "series": "Original CRAX",
       "variant": "First Edition",
       "source": "https://www.ebay.com/itm/389587334390",
@@ -675,7 +675,7 @@
     },
     {
       "id": "spidey-crax-second",
-      "name": "Spidey CRAX \u00b7 Second Edition",
+      "name": "Spidey CRAX · Second Edition",
       "series": "Spidey CRAX",
       "variant": "Second Edition",
       "source": "https://www.mercari.com/us/item/m38679492851/",
@@ -698,7 +698,7 @@
     },
     {
       "id": "supercrax-regular",
-      "name": "SuperCRAX \u00b7 Blue Suit",
+      "name": "SuperCRAX · Blue Suit",
       "series": "SuperCRAX",
       "variant": "Regular",
       "source": "https://www.ebay.com/itm/147595227972",
@@ -721,7 +721,7 @@
     },
     {
       "id": "supercrax-chase",
-      "name": "SuperCRAX \u00b7 Chase",
+      "name": "SuperCRAX · Chase",
       "series": "SuperCRAX",
       "variant": "Chase",
       "source": "https://www.ebay.com/itm/336138325673",
@@ -750,7 +750,7 @@
     },
     {
       "id": "fantasticrax-regular",
-      "name": "Fantasticrax \u00b7 Regular",
+      "name": "Fantasticrax · Regular",
       "series": "Fantasticrax",
       "variant": "Regular",
       "source": "https://www.nitter.cf/craxtoys?cursor=DAAHCgABHXtntdR__-8LAAIAAAATMTk4NDM4NDQ4MDY2MTE1OTk3NAgAAwAAAAIAAA",
@@ -773,7 +773,7 @@
     },
     {
       "id": "fantasticrax-chase",
-      "name": "Fantasticrax \u00b7 Future Foundation Chase",
+      "name": "Fantasticrax · Future Foundation Chase",
       "series": "Fantasticrax",
       "variant": "Chase",
       "source": "https://www.mercari.com/us/item/m45782296354/",
@@ -802,7 +802,7 @@
     },
     {
       "id": "plumber-crax-regular",
-      "name": "Plumber CRAX \u00b7 Regular",
+      "name": "Plumber CRAX · Regular",
       "series": "Plumber CRAX",
       "variant": "Regular",
       "source": "https://www.ebay.com/itm/127881032449",
@@ -825,7 +825,7 @@
     },
     {
       "id": "plumber-crax-chase",
-      "name": "Plumber CRAX \u00b7 Chase",
+      "name": "Plumber CRAX · Chase",
       "series": "Plumber CRAX",
       "variant": "Chase",
       "source": "https://www.ebay.com/itm/318881050777",
@@ -848,13 +848,13 @@
       "productionRun": 150,
       "productionRunEvidence": {
         "basis": "Curated marketplace listing evidence; not inferred from pull odds",
-        "title": "PLUMBER CRAX TOY # 103/150 - BRAND NEW IN HAND \u2705",
+        "title": "PLUMBER CRAX TOY # 103/150 - BRAND NEW IN HAND ✅",
         "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=150&limit=50&tabName=SOLD&tz=America%2FNew_York"
       }
     },
     {
       "id": "plumber-trax-regular",
-      "name": "Plumber TRAX \u00b7 Regular",
+      "name": "Plumber TRAX · Regular",
       "series": "TRAX",
       "variant": "Plumber Regular",
       "source": "https://www.ebay.ie/sch/i.html?_nkw=crax+collectible+toys",
@@ -877,7 +877,7 @@
     },
     {
       "id": "plumber-trax-chase",
-      "name": "Plumber TRAX \u00b7 Luigi Secret Rare",
+      "name": "Plumber TRAX · Luigi Secret Rare",
       "series": "TRAX",
       "variant": "Plumber Chase",
       "source": "https://www.ebay.com/itm/127880998227",
@@ -900,13 +900,13 @@
       "productionRun": 150,
       "productionRunEvidence": {
         "basis": "Curated marketplace listing evidence; not inferred from pull odds",
-        "title": "CraxToys \u201cPlumber TRAX\u201d Luigi Inspired First Edition SECRET RARE* 1/150",
+        "title": "CraxToys “Plumber TRAX” Luigi Inspired First Edition SECRET RARE* 1/150",
         "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=craxtoys&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=0&limit=50&tabName=SOLD&tz=America%2FNew_York"
       }
     },
     {
       "id": "world-cup-crax-gold",
-      "name": "World Cup CRAX \u00b7 Gold Chase",
+      "name": "World Cup CRAX · Gold Chase",
       "series": "World Cup CRAX",
       "variant": "Gold Chase",
       "source": "https://www.ebay.com/shop/crax-toy?_nkw=crax+toy",
@@ -935,7 +935,7 @@
     },
     {
       "id": "og-trax-chase",
-      "name": "OG TRAX \u00b7 Chase",
+      "name": "OG TRAX · Chase",
       "series": "TRAX",
       "variant": "OG Chase",
       "source": "https://www.ebay.com/itm/117084355020",
@@ -964,7 +964,7 @@
     },
     {
       "id": "spyda-trax-noir-chase",
-      "name": "Spyda TRAX \u00b7 Noir Chase",
+      "name": "Spyda TRAX · Noir Chase",
       "series": "TRAX",
       "variant": "Noir Chase",
       "source": "https://www.mercari.com/us/item/m53716879794/",
@@ -994,7 +994,7 @@
     },
     {
       "id": "spooky-crax-bloody",
-      "name": "Spooky CRAX Face \u00b7 Bloody Chase",
+      "name": "Spooky CRAX Face · Bloody Chase",
       "series": "Spooky CRAX Face",
       "variant": "Bloody Chase",
       "source": "https://joincheckmate.com/products/crax.store/spooky-crax-face-single-box-preorder/01k8y2j0j6p5sqm4jrejwzq87y/b96b00cc1ae1ff68c9fcb69d70b6b648",
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "vice-city-crax-chase",
-      "name": "Vice City CRAX \u00b7 Secret Rare",
+      "name": "Vice City CRAX · Secret Rare",
       "series": "Vice City CRAX",
       "variant": "Chase",
       "source": "https://www.ebay.com/sch/i.html?_nkw=crax+toys&_sop=12",
@@ -1053,7 +1053,7 @@
     },
     {
       "id": "domino-crax-chase",
-      "name": "Domino CRAX \u00b7 10-inch Chase",
+      "name": "Domino CRAX · 10-inch Chase",
       "series": "Convention exclusives",
       "variant": "Domino Chase",
       "source": "https://br.ebay.com/b/Designer-Urban-Vinyl-Action-Figures/261068/bn_1906633",
@@ -1073,7 +1073,7 @@
     },
     {
       "id": "lucky-gold-crax",
-      "name": "Lucky Gold CRAX \u00b7 Discord Exclusive",
+      "name": "Lucky Gold CRAX · Discord Exclusive",
       "series": "Community exclusives",
       "variant": "Gold",
       "source": "https://www.ebay.com/itm/188003055536",
@@ -1106,7 +1106,7 @@
     },
     {
       "id": "vegas-crax-2025",
-      "name": "Las Vegas CRAX \u00b7 DCON 2025",
+      "name": "Las Vegas CRAX · DCON 2025",
       "series": "Convention exclusives",
       "variant": "Vegas 2025",
       "source": "https://www.ebay.com/itm/389539737325",
@@ -1135,7 +1135,7 @@
     },
     {
       "id": "vegas-crax-2026",
-      "name": "Domino CRAX \u00b7 Las Vegas DCON 2026",
+      "name": "Domino CRAX · Las Vegas DCON 2026",
       "series": "Convention exclusives",
       "variant": "Regular",
       "source": "https://www.ebay.com/sch/i.html?_nkw=crax+toys&_sop=12",
@@ -1146,7 +1146,7 @@
       "format": "figure",
       "aliases": [
         "Domino CRAX DCON 2026",
-        "SPAX \u2014 identity to verify"
+        "SPAX — identity to verify"
       ],
       "msrp": 150,
       "msrpSource": "User-provided on 2026-12-12",
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "vegas-crax-2026-chase",
-      "name": "Domino CRAX \u00b7 Silver Raider Chase",
+      "name": "Domino CRAX · Silver Raider Chase",
       "series": "Convention exclusives",
       "variant": "Silver Raider secret chase",
       "source": "https://www.ebay.com/shop/crax-toy?_nkw=crax+toy",
@@ -1177,7 +1177,7 @@
       "photoSource": "https://www.ebay.com/itm/800959012421",
       "format": "figure",
       "aliases": [
-        "Domino CRAX \u00b7 10-inch Chase"
+        "Domino CRAX · 10-inch Chase"
       ],
       "msrp": 150,
       "msrpSource": "User-provided on 2026-12-12",
@@ -1198,7 +1198,7 @@
     },
     {
       "id": "blindbox1-inverted",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Inverted",
+      "name": "CRAX Blind Box Vol. 1 · Inverted",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Inverted",
       "source": "https://www.ebay.com/itm/147592616837",
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "blindbox1-gold",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Gold",
+      "name": "CRAX Blind Box Vol. 1 · Gold",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Gold",
       "source": "https://www.ebay.com/itm/366363440696",
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "blindbox1-pink",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Pink",
+      "name": "CRAX Blind Box Vol. 1 · Pink",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Pink",
       "source": "https://crax.store",
@@ -1308,7 +1308,7 @@
     },
     {
       "id": "blindbox1-green",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Green",
+      "name": "CRAX Blind Box Vol. 1 · Green",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Green",
       "source": "https://crax.store",
@@ -1331,7 +1331,7 @@
     },
     {
       "id": "blindbox1-black",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Black",
+      "name": "CRAX Blind Box Vol. 1 · Black",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Black",
       "source": "https://crax.store",
@@ -1354,7 +1354,7 @@
     },
     {
       "id": "crax-unidentified",
-      "name": "Unidentified CRAX \u00b7 Review queue",
+      "name": "Unidentified CRAX · Review queue",
       "series": "Research queue",
       "variant": "Needs review",
       "format": "figure",
@@ -1416,7 +1416,7 @@
     },
     {
       "id": "blindbox1-red",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Red",
+      "name": "CRAX Blind Box Vol. 1 · Red",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Red",
       "msrp": 200,
@@ -1438,7 +1438,7 @@
     },
     {
       "id": "dcon-la-blue",
-      "name": "West Coast CRAX \u00b7 LA Blue",
+      "name": "West Coast CRAX · LA Blue",
       "series": "Convention exclusives",
       "variant": "LA / Dodger Blue regular",
       "msrp": 150,
@@ -1462,13 +1462,13 @@
       "productionRun": 150,
       "productionRunEvidence": {
         "basis": "Curated marketplace listing evidence; not inferred from pull odds",
-        "title": "Crax Toys DCON Pasadena Exclusive LA Blue 5/150 Designer 10\u201d Figure And Pillow",
+        "title": "Crax Toys DCON Pasadena Exclusive LA Blue 5/150 Designer 10” Figure And Pillow",
         "url": "https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=crax&dayRange=1095&endDate=1797062400000&startDate=1702454400000&offset=350&limit=50&tabName=SOLD&tz=America%2FNew_York"
       }
     },
     {
       "id": "dcon-la-sunset",
-      "name": "West Coast CRAX \u00b7 LA Sunrise",
+      "name": "West Coast CRAX · LA Sunrise",
       "series": "Convention exclusives",
       "variant": "Sunrise chase",
       "msrp": 150,
@@ -1478,8 +1478,8 @@
       "verified": false,
       "format": "figure",
       "aliases": [
-        "CRAX DCON \u00b7 LA Chase /50",
-        "West Coast CRAX \u00b7 LA Sunset Chase",
+        "CRAX DCON · LA Chase /50",
+        "West Coast CRAX · LA Sunset Chase",
         "LA DCON Sunrise"
       ],
       "msrpSource": "User-provided size/format MSRP, 2026-12-12",
@@ -1500,9 +1500,9 @@
     },
     {
       "id": "dcon-la-chase",
-      "name": "CRAX DCON \u00b7 LA Chase /50",
+      "name": "CRAX DCON · LA Chase /50",
       "series": "Convention exclusives",
-      "variant": "LA Chase \u2014 name needs review",
+      "variant": "LA Chase — name needs review",
       "msrp": 150,
       "retail": null,
       "image": "",
@@ -1516,7 +1516,7 @@
     },
     {
       "id": "sns1-sealed-single",
-      "name": "Sit n Smile 1 \u00b7 Sealed Single Box",
+      "name": "Sit n Smile 1 · Sealed Single Box",
       "series": "Sit n Smile Vol 1",
       "variant": "Sealed blind box",
       "msrp": 50,
@@ -1535,7 +1535,7 @@
     },
     {
       "id": "sns1-sealed-case",
-      "name": "Sit n Smile 1 \u00b7 Sealed Six-box Case",
+      "name": "Sit n Smile 1 · Sealed Six-box Case",
       "series": "Sit n Smile Vol 1",
       "variant": "Sealed case",
       "msrp": 300,
@@ -1553,7 +1553,7 @@
     },
     {
       "id": "blindbox1-full-set",
-      "name": "CRAX Blind Box Vol. 1 \u00b7 Full Six-figure Set",
+      "name": "CRAX Blind Box Vol. 1 · Full Six-figure Set",
       "series": "Full-size Blind Box Vol 1",
       "variant": "Full set",
       "msrp": null,
@@ -1578,9 +1578,9 @@
     },
     {
       "id": "black-spyda-crax-chase",
-      "name": "Black Spyda CRAX \u00b7 Chase",
+      "name": "Black Spyda CRAX · Chase",
       "series": "SPYDA CRAX",
-      "variant": "Secret chase \u00b7 10-inch",
+      "variant": "Secret chase · 10-inch",
       "format": "figure",
       "image": "assets/black-spyda-crax-chase.jpg",
       "source": "https://www.ebay.com/itm/117347776653",
@@ -1609,7 +1609,7 @@
     },
     {
       "id": "sns1-full-seven-set",
-      "name": "Sit n Smile 1 \u00b7 Seven-figure Collector Set",
+      "name": "Sit n Smile 1 · Seven-figure Collector Set",
       "series": "Sit n Smile Vol 1",
       "variant": "All seven figures including Void",
       "format": "bundle",
@@ -1648,7 +1648,7 @@
       "catalogStatus": "announced",
       "releaseDate": "2026-12-18",
       "releaseDateBasis": "User-provided announcement on 2026-12-15; drop time unannounced.",
-      "chaseStatus": "unrevealed",
+      "chaseStatus": "revealed",
       "edition": "First",
       "editionBasis": "Upcoming first release; no additional editions announced.",
       "aliases": [
@@ -1657,7 +1657,36 @@
         "Doctor Doom Crax",
         "Dr Doom Crax"
       ],
-      "reviewNote": "Upcoming release. Price and production run unannounced. Chase appearance and edition size unannounced; no chase artwork or placeholder figure has been invented."
+      "reviewNote": "Upcoming release. Price and production run unannounced. Chase design revealed in a user-supplied image on 2026-12-17; chase edition size unannounced."
+    },
+    {
+      "id": "doom-crax-chase",
+      "name": "Doom Crax · Chase",
+      "series": "Doom Crax",
+      "variant": "Chase",
+      "format": "figure",
+      "source": "https://crax.store/",
+      "verified": false,
+      "retail": null,
+      "msrp": null,
+      "image": "assets/locker/doom-crax-chase-cutout.png",
+      "lockerImage": "assets/locker/doom-crax-chase-cutout.png",
+      "photoSource": "https://crax.store/",
+      "photoType": "Reveal image · supplied by collector",
+      "photoNote": "User-supplied chase reveal screenshot on 2026-12-17. Background and overlaid text removed; boot surfaces beneath text reconstructed. Public source URL has not been independently located.",
+      "catalogStatus": "announced",
+      "releaseDate": "2026-12-18",
+      "releaseDateBasis": "User-provided announcement on 2026-12-15; drop time unannounced.",
+      "chaseStatus": "revealed",
+      "edition": "First",
+      "editionBasis": "Upcoming first release; no additional editions announced.",
+      "aliases": [
+        "DoomCrax Chase",
+        "Doom Crax Chase",
+        "Doctor Doom Crax Chase",
+        "Dr Doom Crax Chase"
+      ],
+      "reviewNote": "Upcoming chase variant, identified by user. Price, production run, and chase odds unannounced."
     }
   ]
 }
