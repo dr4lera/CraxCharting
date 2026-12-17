@@ -116,7 +116,7 @@ def run(service,only=None,limit=None):
     info.update(status='ok' if coverage and len(urls)<=maximum else 'partial',last_success_at=service.now(),observed=count,error='' if coverage else 'Known-item watch only; search discovery incomplete')
    except Exception as e:info.update(status='needs_attention',error=str(e)[:220])
    service.write(service.STATE/'listings.json',ledger);service.status(sources=ledger['sources'])
-  if (not only or only=='eBayResearch') and not service.STOP:
+  if (not only or only in ('eBayResearch','eBayRelease')) and not service.STOP:
    info=ledger['sources'].setdefault('eBay',{});info.update(last_attempt_at=service.now(),status='running');service.status(phase='Scanning eBay Research in Safari',sources=ledger['sources'])
    try:
     captures=[];failures=[];completed=0;today=dt.datetime.now(ZONE);day_range=1095 if service.read(service.STATE/'backfill.json',{}).get('month',service.read(service.ROOT/'baseline-sales.json',{}).get('updatedAt','')[:7])!=today.strftime('%Y-%m') else 90
@@ -151,7 +151,7 @@ def run(service,only=None,limit=None):
     if completed:info['last_success_at']=service.now()
    except Exception as e:info.update(status='needs_attention',error=str(e)[:220])
    service.write(service.STATE/'listings.json',ledger);service.status(sources=ledger['sources'])
-  if (not only or only=='eBayOffers') and not service.STOP:
+  if (not only or only in ('eBayOffers','eBayRelease')) and not service.STOP:
    info=ledger['sources'].setdefault('eBay offers',{});info.update(last_attempt_at=service.now(),status='running');service.status(phase='Scanning eBay active offers in Safari',sources=ledger['sources'])
    try:
     workspace=service.STATE/'feed-workspace';sys.path.insert(0,str(workspace/'scripts'));spec=spec_from_file_location('active_importer',workspace/'scripts/import-active.py');module=module_from_spec(spec);spec.loader.exec_module(module);paths=[]

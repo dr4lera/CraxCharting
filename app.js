@@ -117,3 +117,17 @@ $('#scannerCandidates').onclick=e=>{const b=e.target.closest('[data-scanner-repo
 loadScanner();setInterval(()=>{if(document.visibilityState==='visible')loadScanner();},300000);
 
 installBadgeTooltips();
+
+// Update release badges at the release instant, even when no feed data changes.
+let releaseTimer;
+let releaseState=catalog.map(c=>isUpcoming(c)).join(',');
+function checkReleaseTimes(){
+ const nextState=catalog.map(c=>isUpcoming(c)).join(',');
+ if(nextState!==releaseState){releaseState=nextState;render();if($('#detail').open)detail();refreshLiveSales();}
+ clearTimeout(releaseTimer);
+ const next=catalog.map(c=>Date.parse(c.releaseAt)).filter(t=>t>Date.now()).sort((a,b)=>a-b)[0];
+ if(next)releaseTimer=setTimeout(checkReleaseTimes,Math.min(2147483647,Math.max(1,next-Date.now())));
+}
+checkReleaseTimes();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkReleaseTimes();});
+window.addEventListener('focus',checkReleaseTimes);

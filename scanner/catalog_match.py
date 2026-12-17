@@ -87,7 +87,8 @@ ALIASES={'black-suit-spyda-crax':'spyda-noir','domino-crax-dcon-2026':'vegas-cra
 def match(t):
  low=t.lower()
  if re.search(r'\bdoom\s*crax\b|\bcrax(?:toys)?\b.*\bdoom\b|\bdoom\b.*\bcrax(?:toys)?\b',low):
-  return 'crax-unidentified' if re.search(r'chase|secret|bundle|lot of',low) else 'doom-crax-regular'
+  if re.search(r'\bbundle\b|\blot of\b|\bset of\b|regular.*chase|chase.*regular',low):return 'crax-unidentified'
+  return 'doom-crax-chase' if re.search(r'\bchase\b|\bsecret\b|\bwhite\b',low) else 'doom-crax-regular'
  if re.search(r'\bflasks?\b',t,re.I) or ('spooky' in t.lower() and 'crax' not in t.lower()):return None
  result=match_preliminary(t)
  return ALIASES.get(result,result)

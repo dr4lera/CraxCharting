@@ -2,6 +2,7 @@
 import argparse,base64,datetime as dt,fcntl,hashlib,json,logging,os,re,signal,subprocess,sys,time,uuid,shutil,threading
 from pathlib import Path
 from urllib.parse import urlsplit,quote
+from release_schedule import due_releases
 from core import canonical,parse_ui,observe,due_slot,validate_times,candidate,now,title_key,ZONE
 ROOT=Path(__file__).resolve().parent;RES=ROOT.parent if ROOT.name=='worker' else ROOT
 STATE=Path(os.environ.get('CRAX_APP_STATE',str(Path.home()/'Library/Application Support/CraxScanner')))
@@ -298,9 +299,14 @@ def main():
    prior=read(STATE/'listings.json',{}).get('sources',{}).get('eBay',{}).get('last_attempt_at')
    research_due=config.get('enabled',True) and config.get('enable_ebay',True) and (not prior or (dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(prior)).total_seconds()>=3600)
   except (ValueError,TypeError):research_due=False
-  if manual or (config.get('enabled',True) and slot) or research_due:
+  release_state=read(STATE/'release-checks.json',{})
+  release_due=due_releases(read(ROOT/'feed-template/data/catalog.json',{}),release_state,dt.datetime.now(dt.timezone.utc)) if config.get('enabled',True) and config.get('enable_ebay',True) else []
+  if manual or (config.get('enabled',True) and slot) or research_due or release_due:
    if slot:write(STATE/'schedule.json',{'lastSlot':slot})
-   run_once('eBayResearch' if ebay_only or research_due and not manual and not slot else None)
+   run_once('eBayRelease' if release_due else 'eBayResearch' if ebay_only or research_due and not manual and not slot else None)
+   if release_due:
+    for key in release_due:release_state[key]=now()
+    write(STATE/'release-checks.json',release_state)
   for _ in range(30):
    if STOP:break
    time.sleep(1)

@@ -1647,7 +1647,7 @@
       "photoNote": "User-supplied regular reveal image. Transparent locker cutout extracted from this reference; original preserved. Public image URL has not been independently located.",
       "catalogStatus": "announced",
       "releaseDate": "2026-12-18",
-      "releaseDateBasis": "User-provided announcement on 2026-12-15; drop time unannounced.",
+      "releaseDateBasis": "User-confirmed December 18, 2026 at 3 PM America/New_York.",
       "chaseStatus": "revealed",
       "edition": "First",
       "editionBasis": "Upcoming first release; no additional editions announced.",
@@ -1657,7 +1657,8 @@
         "Doctor Doom Crax",
         "Dr Doom Crax"
       ],
-      "reviewNote": "Upcoming release. Price and production run unannounced. Chase design revealed in a user-supplied image on 2026-12-17; chase edition size unannounced."
+      "reviewNote": "Upcoming release. Price and production run unannounced. Chase design revealed in a user-supplied image on 2026-12-17; chase edition size unannounced.",
+      "releaseAt": "2026-12-18T15:00:00-05:00"
     },
     {
       "id": "doom-crax-chase",
@@ -1676,7 +1677,7 @@
       "photoNote": "User-supplied chase reveal screenshot on 2026-12-17. Background and overlaid text removed; boot surfaces beneath text reconstructed. Public source URL has not been independently located.",
       "catalogStatus": "announced",
       "releaseDate": "2026-12-18",
-      "releaseDateBasis": "User-provided announcement on 2026-12-15; drop time unannounced.",
+      "releaseDateBasis": "User-confirmed December 18, 2026 at 3 PM America/New_York.",
       "chaseStatus": "revealed",
       "edition": "First",
       "editionBasis": "Upcoming first release; no additional editions announced.",
@@ -1686,7 +1687,8 @@
         "Doctor Doom Crax Chase",
         "Dr Doom Crax Chase"
       ],
-      "reviewNote": "Upcoming chase variant, identified by user. Price, production run, and chase odds unannounced."
+      "reviewNote": "Upcoming chase variant, identified by user. Price, production run, and chase odds unannounced.",
+      "releaseAt": "2026-12-18T15:00:00-05:00"
     }
   ]
 }
