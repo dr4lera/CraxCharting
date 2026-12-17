@@ -2,7 +2,7 @@ import {releaseNote} from '../releases.js';
 import {mergeLaptopFeed} from '../laptop-feed.js';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
-const BASE='https://dr4lera.github.io/CraxCharting/';
+const BASE='https://craxcharting.com/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json=v=>JSON.stringify(v).replace(/</g,'\\u003c');
 const url=path=>new URL(path,BASE).href;
