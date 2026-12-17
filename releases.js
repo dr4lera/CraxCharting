@@ -10,3 +10,6 @@ export function releaseNote(toy,now=Date.now()){
  const day=new Date(toy.releaseDate+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'});
  return `${isUpcoming(toy,now)?'Upcoming drop':'Release date'}: ${day}${Number.isFinite(Date.parse(toy.releaseAt))?' at '+new Date(toy.releaseAt).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' Eastern':''}.${toy.chaseStatus==='unrevealed'?' Chase variant has not been revealed.':''}`;
 }
+
+export function releasedCatalog(catalog,now=Date.now()){return catalog.filter(c=>!isUpcoming(c,now));}
+export function releasedHoldings(holdings,catalog,now=Date.now()){const byId=new Map(catalog.map(c=>[c.id,c]));return holdings.filter(h=>{const toy=byId.get(h.toyId);return !toy||!isUpcoming(byId.get(toy.aliasOf)||toy,now);});}
