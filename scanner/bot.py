@@ -192,11 +192,16 @@ class Collector:
 
 def serve(collector,port):
  class Handler(BaseHTTPRequestHandler):
+  def cors(self):
+   origin=self.headers.get('Origin','')
+   if origin in ('https://craxcharting.com','https://www.craxcharting.com','https://dr4lera.github.io'):
+    self.send_header('Access-Control-Allow-Origin',origin)
+    self.send_header('Vary','Origin')
   def respond(self,code,value):
-   data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+   data=json.dumps(value).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.cors();self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def do_OPTIONS(self):
    if urlsplit(self.path).path!='/ebay/review':self.send_error(404);return
-   self.send_response(204);self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('Access-Control-Allow-Methods','POST, OPTIONS');self.send_header('Access-Control-Allow-Headers','Authorization, Content-Type');self.end_headers()
+   self.send_response(204);self.cors();self.send_header('Access-Control-Allow-Methods','POST, OPTIONS');self.send_header('Access-Control-Allow-Headers','Authorization, Content-Type');self.end_headers()
   def do_POST(self):
    from ebay_webhook import ROUTE,receive
    from ebay_platform import ROUTE as PLATFORM,receive as receive_platform
@@ -244,7 +249,7 @@ def serve(collector,port):
     from ebay_review import overlay as review_overlay
     data=json.dumps(review_overlay(collector.state,overlay(collector.state,json.loads(data)))).encode()
    else:data=(collector.state/name).read_bytes()
-   self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.send_header('Access-Control-Allow-Origin','https://dr4lera.github.io');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+   self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Cache-Control','no-store');self.cors();self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
   def log_message(self,*args):pass
  from ebay_live import loop as ebay_live_loop
  threading.Thread(target=ebay_live_loop,args=(ROOT,collector.state,STOP),daemon=True).start()

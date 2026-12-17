@@ -3,7 +3,7 @@ Independent CRAX Toys price and collection tracker. Dependency-free static front
 
 ## Publish
 1. Repository Settings → Pages → Source: **GitHub Actions**.
-2. Run the **Deploy GitHub Pages** workflow. Expected address: https://dr4lera.github.io/CraxCharting/ (only live after successful deployment).
+2. Run the **Deploy GitHub Pages** workflow. Public address: https://craxcharting.com/ (only live after successful deployment and custom-domain verification).
 
 ## Accounts and private lockers
 The production Supabase project is connected with a public publishable key in `config.js`. Users sign up instantly with email/password, without verification emails, as requested. Custom SMTP is not configured and password-recovery emails are not offered.
@@ -146,7 +146,7 @@ tables are omitted rather than publishing stale review decisions. Live collectio
 accounts, purchase costs, usernames and private portfolios are never exported.
 
 Google Search Console setup: add the URL-prefix property
-`https://dr4lera.github.io/CraxCharting/`, verify with Google's HTML file or meta
+`https://craxcharting.com/`, verify with Google's HTML file or meta
 verification token, and submit `sitemap.xml`. Verification requires the owner's
 Google account; technical SEO does not guarantee indexing or ranking. On this
 project Pages URL, the generated `/CraxCharting/robots.txt` is informational:

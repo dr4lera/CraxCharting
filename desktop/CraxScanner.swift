@@ -117,7 +117,7 @@ final class ScannerApp: NSObject, NSApplicationDelegate {
     @objc func scanNow(){flag("scan-now.flag");showWindow()}
     @objc func openBrowser(){flag("open-browser.flag");showWindow()}
     @objc func showFiles(){NSWorkspace.shared.open(folder)}
-    @objc func openSite(){NSWorkspace.shared.open(URL(string:"https://dr4lera.github.io/CraxCharting/")!)}
+    @objc func openSite(){NSWorkspace.shared.open(URL(string:"https://craxcharting.com/")!)}
     @objc func togglePause(){var c=json("settings.json");c["enabled"] = !(c["enabled"] as? Bool ?? true);save("settings.json",c);refresh()}
     @objc func schedule(){let alert=NSAlert();alert.messageText="Daily scan times";alert.informativeText="New York time, HH:MM separated by commas. Runs once after a missed scheduled time when awake.";let field=NSTextField(frame:NSRect(x:0,y:0,width:350,height:26));field.stringValue=(json("settings.json")["times"] as? [String] ?? ["00:15","06:15","12:15","18:15"]).joined(separator:", ");alert.accessoryView=field;alert.addButton(withTitle:"Save");alert.addButton(withTitle:"Cancel");if alert.runModal() == .alertFirstButtonReturn {let values=field.stringValue.split(separator:",").map{$0.trimmingCharacters(in:.whitespaces)};if !values.isEmpty && values.allSatisfy({$0.range(of:"^(?:[01][0-9]|2[0-3]):[0-5][0-9]$",options:.regularExpression) != nil}) {var c=json("settings.json");c["times"]=Array(Set(values)).sorted();save("settings.json",c)}else{let error=NSAlert();error.messageText="Use times such as 00:15, 06:15, 12:15, 18:15";error.runModal()}};refresh()}
     @objc func quit(){quitting=true;process?.terminate();NSApp.terminate(nil)}
