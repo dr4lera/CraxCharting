@@ -4,6 +4,7 @@ import math
 import re
 from collections import OrderedDict
 from datetime import datetime
+from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -89,17 +90,24 @@ def dimensions(count):
     return 70 + columns * 230 + (columns - 1) * 14, 190 + line_count * 314 + 56, columns
 
 
+@lru_cache(maxsize=32)
 def font(size):
-    return ImageFont.load_default(size=size)
+    return ImageFont.truetype(Path(__file__).parent / 'fonts' / 'DMSans.ttf', size)
 
 
-def clipped(draw, value, xy, width, size, fill, lines=2):
+@lru_cache(maxsize=32)
+def display_font(size):
+    return ImageFont.truetype(Path(__file__).parent / 'fonts' / 'LilitaOne-Regular.ttf', size)
+
+
+def clipped(draw, value, xy, width, size, fill, lines=2, display=False):
+    text_font = display_font(size) if display else font(size)
     words = str(value).split()
     result = []
     line = ''
     for word in words:
         candidate = word if not line else line + ' ' + word
-        if line and draw.textlength(candidate, font=font(size)) > width:
+        if line and draw.textlength(candidate, font=text_font) > width:
             result.append(line)
             line = word
         else:
@@ -108,10 +116,10 @@ def clipped(draw, value, xy, width, size, fill, lines=2):
         result.append(line)
     for index, line in enumerate(result[:lines]):
         if index == lines - 1 and len(result) > lines:
-            while line and draw.textlength(line + '…', font=font(size)) > width:
+            while line and draw.textlength(line + '…', font=text_font) > width:
                 line = line[:-1]
             line += '…'
-        draw.text((xy[0], xy[1] + index * (size + 4)), line, font=font(size), fill=fill)
+        draw.text((xy[0], xy[1] + index * (size + 4)), line, font=text_font, fill=fill)
 
 
 def render_sheet(snapshot, catalog, root):
@@ -126,11 +134,11 @@ def render_sheet(snapshot, catalog, root):
     percent = round(100 * unique / total) if total else 0
     draw.rounded_rectangle((35, 36, width - 35, 168), radius=22, fill='#151515', outline='#777777', width=3)
     canvas.alpha_composite(rank_badge(root, tier), (59, 57))
-    clipped(draw, name, (184, 54), width - 470, 40, '#ffffff', 1)
+    clipped(draw, name, (184, 54), width - 470, 40, '#ffffff', 1, display=True)
     draw.text((185, 102), tier, font=font(24), fill='#cccccc')
     draw.text((185, 135), f'{units} figures in shared boxes', font=font(18), fill='#999999')
     right = width - 62
-    draw.text((right, 55), f'{percent}%', font=font(42), fill='#ffffff', anchor='ra')
+    draw.text((right, 55), f'{percent}%', font=display_font(42), fill='#ffffff', anchor='ra')
     draw.text((right, 108), f'{unique} / {total} figures', font=font(20), fill='#bbbbbb', anchor='ra')
     draw.rounded_rectangle((width - 276, 146, width - 62, 153), radius=3, fill='#444444')
     if percent:
@@ -156,14 +164,18 @@ def render_sheet(snapshot, catalog, root):
                 clipped(draw, 'Photo unavailable', (x + 18, y + 95), 195, 19, '#aaaaaa', 1)
         else:
             clipped(draw, 'Photo unavailable', (x + 18, y + 95), 195, 19, '#aaaaaa', 1)
-        draw.rounded_rectangle((x + 185, y + 12, x + 217, y + 37), radius=5, fill='#303030')
-        draw.text((x + 201, y + 13), f"×{row['quantity']}", font=font(18), fill='#ffffff', anchor='mt')
+        quantity_label = f"×{row['quantity']}"
+        quantity_width = max(40, round(draw.textlength(quantity_label, font=display_font(18))) + 12)
+        draw.rounded_rectangle((x + 217 - quantity_width, y + 12, x + 217, y + 39), radius=5, fill='#303030')
+        draw.text((x + 217 - quantity_width / 2, y + 25), quantity_label, font=display_font(18), fill='#ffffff', anchor='mm')
         if row['signed']:
-            draw.rounded_rectangle((x + 10, y + 12, x + 112, y + 37), radius=5, fill='#ffffff')
-            draw.text((x + 17, y + 15), f"Signed ×{row['signed']}", font=font(15), fill='#000000')
-        clipped(draw, name_text, (x + 13, y + 220), 204, 19, '#ffffff')
+            signed_label = f"Signed ×{row['signed']}"
+            signed_width = round(draw.textlength(signed_label, font=display_font(15))) + 18
+            draw.rounded_rectangle((x + 10, y + 12, x + 10 + signed_width, y + 39), radius=5, fill='#ffffff')
+            draw.text((x + 19, y + 25), signed_label, font=display_font(15), fill='#000000', anchor='lm')
+        clipped(draw, name_text, (x + 13, y + 220), 204, 19, '#ffffff', display=True)
         clipped(draw, ' / '.join(row['conditions']), (x + 13, y + 277), 204, 15, '#aaaaaa', 1)
-    draw.text((35, height - 43), 'CRAXCHARTING', font=font(23), fill='#ffffff')
+    draw.text((35, height - 43), 'CRAXCHARTING', font=display_font(23), fill='#ffffff')
     draw.text((width - 35, height - 41), f'{len(selected)} collection cards', font=font(17), fill='#aaaaaa', anchor='ra')
     output = io.BytesIO()
     canvas.convert('RGB').save(output, 'JPEG', quality=82, optimize=True, subsampling=0)

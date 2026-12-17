@@ -230,7 +230,7 @@ def serve(collector,port):
   def do_GET(self):
    from ebay_webhook import ROUTE,challenge
    from ebay_platform import ROUTE as PLATFORM
-   from locker_preview import LOCKER_PATH,PHOTO_PATH,SHEET_PATH,preview,public_locker,published_photo
+   from locker_preview import LOCKER_PATH,PHOTO_PATH,SHEET_PATH,legacy_redirect,preview,public_locker,published_photo
    sheet=SHEET_PATH.fullmatch(urlsplit(self.path).path)
    if sheet:
     try:
@@ -241,7 +241,10 @@ def serve(collector,port):
      data=render_sheet(snapshot,catalog,ROOT)
     except Exception:self.send_error(503);return
     if not data:self.send_error(404);return
-    self.send_response(200);self.send_header('Content-Type','image/jpeg');self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return
+    self.send_response(200);self.send_header('Content-Type','image/jpeg');self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers()
+    try:self.wfile.write(data)
+    except (BrokenPipeError,ConnectionResetError):pass  # The client closed the image request.
+    return
    photo=PHOTO_PATH.fullmatch(urlsplit(self.path).path)
    if photo:
     try:result=published_photo(public_locker(photo.group(1).lower()),int(photo.group(2)))
@@ -250,6 +253,9 @@ def serve(collector,port):
     kind,data=result;self.send_response(200);self.send_header('Content-Type',kind);self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return
    match=LOCKER_PATH.fullmatch(urlsplit(self.path).path)
    if match:
+    target=legacy_redirect(urlsplit(self.path).path,urlsplit(self.path).query)
+    if target:
+     self.send_response(302);self.send_header('Location',target);self.send_header('Cache-Control','no-store');self.send_header('Content-Length','0');self.end_headers();return
     try:code,data=preview(match.group(1).lower(),ROOT)
     except Exception:code,data=503,b'Shared locker preview unavailable'
     self.send_response(code);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return

@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
-from locker_preview import LOCKER_PATH, PHOTO_PATH, SHEET_PATH, published_photo, render
+from locker_preview import LOCKER_PATH, PHOTO_PATH, SHEET_PATH, legacy_redirect, published_photo, render
 from locker_sheet import dimensions, rank_badge, render_sheet, rows
 
 
@@ -58,6 +58,15 @@ class LockerPreviewTests(unittest.TestCase):
         self.assertIsNone(PHOTO_PATH.fullmatch('/locker/../../status.json/photo/0'))
         self.assertIsNotNone(SHEET_PATH.fullmatch('/locker/12345678-1234-1234-1234-123456789abc/sheet.jpg'))
         self.assertIsNone(SHEET_PATH.fullmatch('/locker/../../status.json/sheet.jpg'))
+
+    def test_old_share_versions_open_current_preview(self):
+        path = '/locker/12345678-1234-1234-1234-123456789abc'
+        latest = 'https://share.craxcharting.com' + path + '?v=4'
+        for query in ('', 'v=1', 'v=2'):
+            self.assertEqual(legacy_redirect(path, query), latest)
+        self.assertIsNone(legacy_redirect(path, 'v=3'))
+        self.assertIsNone(legacy_redirect(path, 'v=4'))
+        self.assertIsNone(legacy_redirect('/locker/../../status.json', 'v=1'))
 
     def test_full_sheet_contains_every_published_card(self):
         catalog = {'items': [{'id': f'figure-{i}' if i else 'figure-1000%', 'name': f'Figure {i}', 'format': 'figure'} for i in range(41)]}

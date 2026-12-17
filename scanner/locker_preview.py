@@ -6,7 +6,7 @@ import html
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
 
 from ebay_review import PUBLIC_KEY, SUPABASE
@@ -18,6 +18,14 @@ SHEET_PATH = re.compile(r'^/locker/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]
 PHOTO_DATA = re.compile(r'^data:image/(png|jpeg|webp);base64,([A-Za-z0-9+/=]+)$')
 SITE = 'https://craxcharting.com/'
 SHARE = 'https://share.craxcharting.com/'
+
+
+def legacy_redirect(path, query):
+    match = LOCKER_PATH.fullmatch(path)
+    version = parse_qs(query).get('v', [None])[0]
+    if match and version in (None, '1', '2'):
+        return SHARE + 'locker/' + match.group(1).lower() + '?v=4'
+    return None
 
 
 def public_locker(locker_id):
@@ -71,12 +79,12 @@ def render(locker_id, snapshot, catalog):
     items = items if isinstance(items, list) else []
     card_count = len(rows(snapshot, catalog))
     width, height, _ = dimensions(card_count)
-    revision = hashlib.sha256(('rank-face-v3:' + str(snapshot.get('updatedAt', '') if isinstance(snapshot, dict) else '')).encode()).hexdigest()[:12]
+    revision = hashlib.sha256(('rank-face-v4:' + str(snapshot.get('updatedAt', '') if isinstance(snapshot, dict) else '')).encode()).hexdigest()[:12]
     sheet_url = SHARE + 'locker/' + locker_id + '/sheet.jpg?v=' + revision
     count = len(items)
     title = f"{name}'s CRAX locker | CraxCharting" if profile else 'Locker unavailable | CraxCharting'
     description = f'{count} shared figures in {name}\'s CraxCharting locker.' if profile else 'This shared locker is unavailable.'
-    share_url = SHARE + 'locker/' + locker_id + '?v=3'
+    share_url = SHARE + 'locker/' + locker_id + '?v=4'
     meta = (f'<meta property="og:image" content="{sheet_url}">'
             f'<meta property="og:image:type" content="image/jpeg">'
             f'<meta property="og:image:width" content="{width}">'
