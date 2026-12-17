@@ -230,7 +230,18 @@ def serve(collector,port):
   def do_GET(self):
    from ebay_webhook import ROUTE,challenge
    from ebay_platform import ROUTE as PLATFORM
-   from locker_preview import LOCKER_PATH,PHOTO_PATH,preview,public_locker,published_photo
+   from locker_preview import LOCKER_PATH,PHOTO_PATH,SHEET_PATH,preview,public_locker,published_photo
+   sheet=SHEET_PATH.fullmatch(urlsplit(self.path).path)
+   if sheet:
+    try:
+     from locker_sheet import render_sheet
+     snapshot=public_locker(sheet.group(1).lower())
+     if not snapshot or not isinstance(snapshot.get('profile'),dict):self.send_error(404);return
+     catalog=json.loads((ROOT/'catalog.json').read_text())
+     data=render_sheet(snapshot,catalog,ROOT)
+    except Exception:self.send_error(503);return
+    if not data:self.send_error(404);return
+    self.send_response(200);self.send_header('Content-Type','image/jpeg');self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return
    photo=PHOTO_PATH.fullmatch(urlsplit(self.path).path)
    if photo:
     try:result=published_photo(public_locker(photo.group(1).lower()),int(photo.group(2)))

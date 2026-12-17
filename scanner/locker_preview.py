@@ -1,6 +1,7 @@
 """Social preview for a published locker; browser visits open the existing site."""
 import base64
 import binascii
+import hashlib
 import html
 import json
 import re
@@ -13,6 +14,7 @@ from ebay_review import PUBLIC_KEY, SUPABASE
 
 LOCKER_PATH = re.compile(r'^/locker/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/?$', re.I)
 PHOTO_PATH = re.compile(r'^/locker/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/photo/([0-9]{1,3})$', re.I)
+SHEET_PATH = re.compile(r'^/locker/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/sheet\.jpg$', re.I)
 PHOTO_DATA = re.compile(r'^data:image/(png|jpeg|webp);base64,([A-Za-z0-9+/=]+)$')
 SITE = 'https://craxcharting.com/'
 SHARE = 'https://share.craxcharting.com/'
@@ -60,33 +62,26 @@ def published_photo(snapshot, index):
 
 
 def render(locker_id, snapshot, catalog):
+    from locker_sheet import dimensions, rows
     destination = SITE + '?locker=' + locker_id
     profile = snapshot.get('profile') if isinstance(snapshot, dict) else None
     profile = profile if isinstance(profile, dict) else None
     name = str(profile.get('name') or 'Collector')[:60] if profile else 'Collector'
     items = profile.get('items') if profile else []
     items = items if isinstance(items, list) else []
-    known = {item['id']: item for item in catalog.get('items', []) if isinstance(item, dict) and isinstance(item.get('id'), str)}
-    images = []
-    for index, item in enumerate(items):
-        toy = known.get(item.get('toyId')) if isinstance(item, dict) else None
-        if published_photo(snapshot, index):
-            source = SHARE + 'locker/' + locker_id + '/photo/' + str(index)
-        elif toy:
-            source = image_url(toy.get('lockerImage')) or image_url(toy.get('image'))
-        else:
-            source = None
-        if source and source not in images:
-            images.append(source)
-        if len(images) == 4:
-            break
-    if not images:
-        images = [SITE + 'assets/og-crax-first.jpg']
+    card_count = len(rows(snapshot, catalog))
+    width, height, _ = dimensions(card_count)
+    revision = hashlib.sha256(str(snapshot.get('updatedAt', '') if isinstance(snapshot, dict) else '').encode()).hexdigest()[:12]
+    sheet_url = SHARE + 'locker/' + locker_id + '/sheet.jpg?v=' + revision
     count = len(items)
     title = f"{name}'s CRAX locker | CraxCharting" if profile else 'Locker unavailable | CraxCharting'
     description = f'{count} shared figures in {name}\'s CraxCharting locker.' if profile else 'This shared locker is unavailable.'
-    share_url = SHARE + 'locker/' + locker_id
-    meta = ''.join(f'<meta property="og:image" content="{html.escape(source, quote=True)}">' for source in images) if profile else ''
+    share_url = SHARE + 'locker/' + locker_id + '?v=2'
+    meta = (f'<meta property="og:image" content="{sheet_url}">'
+            f'<meta property="og:image:type" content="image/jpeg">'
+            f'<meta property="og:image:width" content="{width}">'
+            f'<meta property="og:image:height" content="{height}">'
+            f'<meta property="og:image:alt" content="Full shared locker image with {card_count} figure cards">') if profile and card_count else ''
     fallback = html.escape(destination, quote=True)
     script_url = json.dumps(destination).replace('<', '\\u003c')
     body = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -99,7 +94,7 @@ def render(locker_id, snapshot, catalog):
             f'<meta name="twitter:card" content="summary_large_image">'
             f'<meta name="twitter:title" content="{html.escape(title, quote=True)}">'
             f'<meta name="twitter:description" content="{html.escape(description, quote=True)}">'
-            f'<meta name="twitter:image" content="{html.escape(images[0], quote=True)}">'
+            f'<meta name="twitter:image" content="{html.escape(sheet_url if profile and card_count else SITE + "assets/og-crax-first.jpg", quote=True)}">'
             f'<script>window.location.replace({script_url})</script></head><body>'
             f'<p>Opening the shared locker… <a href="{fallback}">Open locker</a></p></body></html>')
     return (200 if profile else 404), body.encode()

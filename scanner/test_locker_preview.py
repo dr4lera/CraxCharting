@@ -1,17 +1,21 @@
 import sys
+import io
+import tempfile
 import unittest
 from pathlib import Path
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
-from locker_preview import LOCKER_PATH, PHOTO_PATH, published_photo, render
+from locker_preview import LOCKER_PATH, PHOTO_PATH, SHEET_PATH, published_photo, render
+from locker_sheet import dimensions, render_sheet, rows
 
 
 class LockerPreviewTests(unittest.TestCase):
     def test_shared_locker_images_and_existing_destination(self):
         locker_id = '12345678-1234-1234-1234-123456789abc'
         profile = {'profile': {'name': 'Mia <collector>', 'items': [
-            {'toyId': 'first', 'cost': 999, 'photo': 'data:image/png;base64,private'},
-            {'toyId': 'second'},
+            {'toyId': 'first', 'quantity': 1, 'cost': 999, 'photo': 'data:image/png;base64,private'},
+            {'toyId': 'second', 'quantity': 1},
         ]}}
         catalog = {'items': [
             {'id': 'first', 'image': 'assets/first.jpg', 'lockerImage': 'assets/locker/first.webp'},
@@ -20,8 +24,9 @@ class LockerPreviewTests(unittest.TestCase):
         status, data = render(locker_id, profile, catalog)
         page = data.decode()
         self.assertEqual(status, 200)
-        self.assertIn('https://craxcharting.com/assets/locker/first.webp', page)
-        self.assertIn('https://craxcharting.com/assets/second.png', page)
+        self.assertIn('https://share.craxcharting.com/locker/' + locker_id + '/sheet.jpg?v=', page)
+        self.assertIn('Full shared locker image with 2 figure cards', page)
+        self.assertEqual(page.count('property="og:image"'), 1)
         self.assertIn('https://craxcharting.com/?locker=' + locker_id, page)
         self.assertIn('Mia &lt;collector&gt;', page)
         self.assertNotIn('999', page)
@@ -41,7 +46,7 @@ class LockerPreviewTests(unittest.TestCase):
         catalog = {'items': [{'id': 'first', 'image': 'assets/first.jpg'}]}
         status, page = render(locker_id, snapshot, catalog)
         self.assertEqual(status, 200)
-        self.assertIn(('https://share.craxcharting.com/locker/' + locker_id + '/photo/0').encode(), page)
+        self.assertNotIn(b'base64,', page)
         self.assertEqual(published_photo(snapshot, 0), ('image/png', b'\x89PNG\r\n\x1a\n'))
         self.assertIsNone(published_photo(None, 0))
         self.assertIsNone(published_photo({'profile': {'items': [{'photo': 'data:image/png;base64,broken'}]}}, 0))
@@ -51,6 +56,23 @@ class LockerPreviewTests(unittest.TestCase):
         self.assertIsNotNone(LOCKER_PATH.fullmatch('/locker/12345678-1234-1234-1234-123456789abc'))
         self.assertIsNone(LOCKER_PATH.fullmatch('/locker/../../status.json'))
         self.assertIsNone(PHOTO_PATH.fullmatch('/locker/../../status.json/photo/0'))
+        self.assertIsNotNone(SHEET_PATH.fullmatch('/locker/12345678-1234-1234-1234-123456789abc/sheet.jpg'))
+        self.assertIsNone(SHEET_PATH.fullmatch('/locker/../../status.json/sheet.jpg'))
+
+    def test_full_sheet_contains_every_published_card(self):
+        catalog = {'items': [{'id': f'figure-{i}' if i else 'figure-1000%', 'name': f'Figure {i}', 'format': 'figure'} for i in range(41)]}
+        snapshot = {'profile': {'name': 'Mia', 'items': [{'toyId': f'figure-{i}' if i else 'figure-1000%', 'quantity': 1, 'condition': 'sealed', 'cost': 400} for i in range(41)]}}
+        with tempfile.TemporaryDirectory() as folder:
+            thumbs = Path(folder) / 'locker_thumbs'
+            thumbs.mkdir()
+            for toy in catalog['items']:
+                Image.new('RGBA', (100, 100), (220, 0, 0)).save(thumbs / (toy['id'] + '.webp'))
+            data = render_sheet(snapshot, catalog, folder)
+            self.assertEqual(len(rows(snapshot, catalog)), 41)
+            self.assertTrue(data.startswith(b'\xff\xd8\xff'))
+            with Image.open(io.BytesIO(data)) as image:
+                self.assertEqual(image.size, dimensions(41)[:2])
+                self.assertGreater(image.getpixel((1370, 1860))[0], 150)
 
 
 if __name__ == '__main__':
