@@ -1,0 +1,57 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from locker_preview import LOCKER_PATH, PHOTO_PATH, published_photo, render
+
+
+class LockerPreviewTests(unittest.TestCase):
+    def test_shared_locker_images_and_existing_destination(self):
+        locker_id = '12345678-1234-1234-1234-123456789abc'
+        profile = {'profile': {'name': 'Mia <collector>', 'items': [
+            {'toyId': 'first', 'cost': 999, 'photo': 'data:image/png;base64,private'},
+            {'toyId': 'second'},
+        ]}}
+        catalog = {'items': [
+            {'id': 'first', 'image': 'assets/first.jpg', 'lockerImage': 'assets/locker/first.webp'},
+            {'id': 'second', 'image': 'assets/second.png'},
+        ]}
+        status, data = render(locker_id, profile, catalog)
+        page = data.decode()
+        self.assertEqual(status, 200)
+        self.assertIn('https://craxcharting.com/assets/locker/first.webp', page)
+        self.assertIn('https://craxcharting.com/assets/second.png', page)
+        self.assertIn('https://craxcharting.com/?locker=' + locker_id, page)
+        self.assertIn('Mia &lt;collector&gt;', page)
+        self.assertNotIn('999', page)
+        self.assertNotIn('base64,private', page)
+
+    def test_unpublished_locker_has_no_collection_preview(self):
+        locker_id = '12345678-1234-1234-1234-123456789abc'
+        status, data = render(locker_id, None, {'items': []})
+        self.assertEqual(status, 404)
+        self.assertNotIn(b'property="og:image"', data)
+        self.assertIn(b'Locker unavailable', data)
+
+    def test_only_explicitly_published_photo_is_embedded(self):
+        locker_id = '12345678-1234-1234-1234-123456789abc'
+        photo = 'data:image/png;base64,iVBORw0KGgo='
+        snapshot = {'profile': {'name': 'Mia', 'items': [{'toyId': 'first', 'photo': photo}]}}
+        catalog = {'items': [{'id': 'first', 'image': 'assets/first.jpg'}]}
+        status, page = render(locker_id, snapshot, catalog)
+        self.assertEqual(status, 200)
+        self.assertIn(('https://share.craxcharting.com/locker/' + locker_id + '/photo/0').encode(), page)
+        self.assertEqual(published_photo(snapshot, 0), ('image/png', b'\x89PNG\r\n\x1a\n'))
+        self.assertIsNone(published_photo(None, 0))
+        self.assertIsNone(published_photo({'profile': {'items': [{'photo': 'data:image/png;base64,broken'}]}}, 0))
+        self.assertIsNone(published_photo(snapshot, -1))
+
+    def test_only_uuid_locker_paths_are_accepted(self):
+        self.assertIsNotNone(LOCKER_PATH.fullmatch('/locker/12345678-1234-1234-1234-123456789abc'))
+        self.assertIsNone(LOCKER_PATH.fullmatch('/locker/../../status.json'))
+        self.assertIsNone(PHOTO_PATH.fullmatch('/locker/../../status.json/photo/0'))
+
+
+if __name__ == '__main__':
+    unittest.main()

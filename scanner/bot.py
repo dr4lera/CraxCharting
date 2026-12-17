@@ -230,6 +230,18 @@ def serve(collector,port):
   def do_GET(self):
    from ebay_webhook import ROUTE,challenge
    from ebay_platform import ROUTE as PLATFORM
+   from locker_preview import LOCKER_PATH,PHOTO_PATH,preview,public_locker,published_photo
+   photo=PHOTO_PATH.fullmatch(urlsplit(self.path).path)
+   if photo:
+    try:result=published_photo(public_locker(photo.group(1).lower()),int(photo.group(2)))
+    except Exception:result=None
+    if not result:self.send_error(404);return
+    kind,data=result;self.send_response(200);self.send_header('Content-Type',kind);self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return
+   match=LOCKER_PATH.fullmatch(urlsplit(self.path).path)
+   if match:
+    try:code,data=preview(match.group(1).lower(),ROOT)
+    except Exception:code,data=503,b'Shared locker preview unavailable'
+    self.send_response(code);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data);return
    if urlsplit(self.path).path==PLATFORM:
     self.respond(200,{'service':'eBay Platform Notifications','status':'online'});return
    if urlsplit(self.path).path==ROUTE:
