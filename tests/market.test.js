@@ -11,3 +11,25 @@ test('historical log keeps unknown prices and old records without pricing them',
 test('last-sale references exclude hidden offers, bundles and other variants',async()=>{const {estimate}=await import('../market.js');const base={toyId:'ref',condition:'unknown',soldAt:new Date().toISOString(),verified:true,currency:'USD',exactPrice:false,displayedPrice:300,priceStatus:'needs_verification'};const rows=[base,{...base,toyId:'other',displayedPrice:900},{...base,priceStatus:'hidden_offer',displayedPrice:800},{...base,matchStatus:'needs_review',displayedPrice:600}];const v=estimate(rows,{id:'ref',msrp:200},'sealed');assert.equal(v.price,300);assert.equal(v.basis,'unverified');assert.equal(v.count,0);});
 test('research averages are visible history but never individual chart points',async()=>{const {chartSales,estimate}=await import('../market.js');const s={toyId:'aggregate',condition:'unknown',verified:true,currency:'USD',exactPrice:false,price:null,aggregateAverage:500,quantitySold:2,priceStatus:'aggregate',soldAt:new Date().toISOString()};assert.equal(chartSales([s],'aggregate','sealed').length,0);assert.equal(estimate([s],{id:'aggregate',msrp:200},'sealed').basis,'msrp');});
 test('signed sales count without a signature premium',async()=>{const {estimate}=await import('../market.js');const r={toyId:'silver',condition:'unknown',soldAt:new Date().toISOString(),verified:true,currency:'USD',exactPrice:true,price:695,priceStatus:'exact',autographed:true};const v=estimate([r],{id:'silver',msrp:50},'sealed');assert.equal(v.price,695);assert.equal(v.basis,'last-sale');assert.equal(v.count,0);});
+
+test('reviewed Doom Research average prices the regular without inventing four exact sales',async()=>{
+ const {estimate,chartSales,recordedSales}=await import('../market.js');
+ const {mergeLaptopFeed}=await import('../laptop-feed.js');
+ const catalog=[{id:'crax-unidentified'},{id:'doom-crax-regular'},{id:'doom-crax-chase'}];
+ const row={id:'ebay-research:doom',toyId:'crax-unidentified',title:'DOCTOR DOOM CRAX TOYS PRE-ORDER CONFIRMED VINYL FIGURE Chance At Chase Doomsday',condition:'unknown',currency:'USD',verified:true,matchStatus:'needs_review',exactPrice:false,price:null,aggregateAverage:495,quantitySold:4,priceStatus:'aggregate',shipping:16.95,soldAt:'2026-12-18',evidenceType:'eBay Product Research',url:'https://www.ebay.com/sh/research?keywords=crax'};
+ const feed={version:1,ebay:{sales:[row]},marketplace:{sales:[]},researchReviews:[{id:row.id,toyId:'doom-crax-regular',condition:'unknown',status:'approved'}]};
+ const merged=mergeLaptopFeed([],feed,catalog),result=estimate(merged,catalog[1],'sealed');
+ assert.equal(result.price,495);assert.equal(result.basis,'research-average');assert.equal(result.reference.quantitySold,4);assert.equal(result.count,0);
+ assert.equal(estimate(merged,catalog[2],'sealed').price,null);assert.equal(chartSales(merged,'doom-crax-regular','sealed').length,0);assert.equal(recordedSales(merged,'doom-crax-regular','sealed').length,1);
+ assert.equal(mergeLaptopFeed(merged,feed,catalog).length,1);assert.equal(merged[0].exactPrice,false);assert.equal(merged[0].price,null);
+ const p=portfolio([{toyId:'doom-crax-regular',condition:'sealed',quantity:2,cost:100}],merged,catalog);assert.equal(p.total,990);assert.equal(p.referenceTotal,990);assert.equal(p.marketTotal,0);
+});
+test('Research references require reviewed, correctly matched, valid aggregate evidence',async()=>{
+ const {estimate}=await import('../market.js');
+ const row={toyId:'toy',condition:'unknown',soldAt:new Date().toISOString(),currency:'USD',verified:true,matchStatus:'reviewed',evidenceType:'eBay Product Research',priceStatus:'aggregate',exactPrice:false,price:null,quantitySold:4,aggregateAverage:495};
+ assert.equal(estimate([row],{id:'toy'},'sealed').price,495);
+ for(const change of [{matchStatus:'needs_review'},{matchStatus:'rejected'},{matchStatus:undefined},{verified:false},{toyId:'chase'},{condition:'loose'},{currency:'GBP'},{quantitySold:1},{quantitySold:4.5},{aggregateAverage:NaN},{aggregateAverage:-1},{soldAt:'2099-01-01'},{dateBasis:'found'},{evidenceType:'asking price'}])assert.equal(estimate([{...row,...change}],{id:'toy'},'sealed').price,null,JSON.stringify(change));
+ const exact={...row,condition:'sealed',priceStatus:'exact',exactPrice:true,price:400,quantitySold:1};assert.equal(estimate([row,exact],{id:'toy'},'sealed').basis,'market');
+ const historical={...exact,condition:'unknown',soldAt:'2020-01-01'};assert.equal(estimate([row,historical],{id:'toy'},'sealed').basis,'last-sale');
+ const newest={...row,soldAt:'2026-12-17',aggregateAverage:450};assert.equal(estimate([row,newest],{id:'toy'},'sealed').price,495);
+});

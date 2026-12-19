@@ -5,7 +5,7 @@ export const itemKey=h=>[h.boxId,h.toyId,h.condition,!!h.signed].join('|');
 export const freshState=()=>({version:1,wishlist:[],details:{},snapshots:[],events:[],sales:[],sharing:{boxIds:[],showValue:false,showCosts:false,showPhotos:false},lastHoldings:null});
 export function priceConfidence(sales,toy,condition='sealed',now=Date.now()){
  const v=estimate(sales,toy,condition),rows=eligible(sales,toy.aliasOf||toy.id,condition,90,now),last=rows.at(-1)?.soldAt||v.reference?.soldAt;
- return {...v,label:v.basis==='market'?(rows.length>=10?'Strong recent evidence':rows.length>=3?'Some recent evidence':'Limited recent evidence'):v.basis==='msrp'?'MSRP fallback':v.basis==='unpriced'?'No price evidence':'Reference only',count:rows.length,last,ageDays:last?Math.max(0,Math.floor((now-Date.parse(last))/86400000)):null};
+ return {...v,label:v.basis==='market'?(rows.length>=10?'Strong recent evidence':rows.length>=3?'Some recent evidence':'Limited recent evidence'):v.basis==='research-average'?'Research average · '+v.reference.quantitySold+' sold':v.basis==='msrp'?'MSRP fallback':v.basis==='unpriced'?'No price evidence':'Reference only',count:rows.length,last,ageDays:last?Math.max(0,Math.floor((now-Date.parse(last))/86400000)):null};
 }
 export function setProgress(holdings,catalog,series=''){
  const rank=collectionRank(holdings,catalog),missing=new Set(rank.missingAll.map(c=>c.id)),items=catalog.filter(c=>c.format==='figure'&&!c.aliasOf&&c.series!=='Research queue'&&!isUpcoming(c)&&(!series||c.series===series));
