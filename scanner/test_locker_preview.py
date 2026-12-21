@@ -1,5 +1,6 @@
 import sys
 import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,6 +12,21 @@ from locker_sheet import dimensions, rank_badge, render_sheet, rows
 
 
 class LockerPreviewTests(unittest.TestCase):
+    def test_both_doom_variants_have_share_art_and_render(self):
+        root = Path(__file__).parent
+        catalog = json.loads((root.parent / 'data/catalog.json').read_text())
+        ids = ['doom-crax-regular', 'doom-crax-chase']
+        snapshot = {'profile': {'name': 'Doom locker', 'items': [{'toyId': x, 'quantity': 1} for x in ids]}}
+        self.assertEqual(len(rows(snapshot, catalog)), 2)
+        for toy_id in ids:
+            with Image.open(root / 'locker_thumbs' / (toy_id + '.webp')) as image:
+                self.assertGreater(image.width, 100)
+                self.assertGreater(image.height, 100)
+                self.assertIn('A', image.mode)
+        with Image.open(io.BytesIO(render_sheet(snapshot, catalog, root))) as sheet:
+            self.assertEqual(sheet.format, 'JPEG')
+
+
     def test_shared_locker_images_and_existing_destination(self):
         locker_id = '12345678-1234-1234-1234-123456789abc'
         profile = {'profile': {'name': 'Mia <collector>', 'items': [
